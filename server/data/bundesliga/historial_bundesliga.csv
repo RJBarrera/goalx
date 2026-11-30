@@ -1319,3 +1319,12 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1575228,2026-11-21 17:30:00+00:00,Daniel Siebert,FC Schalke 04,VfB Stuttgart,0,0,4,5,9,0,1,1,7,4,14,11,21,15
 1575224,2026-11-22 14:30:00+00:00,Martin Petersen,FC Augsburg,FSV Mainz 05,3,1,6,0,6,1,3,4,9,4,13,3,22,7
 1575227,2026-11-22 16:30:00+00:00,Florian Badstübner,Werder Bremen,Hamburger SV,4,0,1,8,9,3,3,6,7,2,11,15,18,17
+1575237,2026-11-27 19:30:00+00:00,Felix Zwayer,Werder Bremen,Borussia Mönchengladbach,3,3,7,4,11,2,3,5,8,6,12,14,20,20
+1575234,2026-11-28 14:30:00+00:00,Timo Gerach,FSV Mainz 05,Union Berlin,2,1,6,4,10,2,1,3,6,4,11,6,17,10
+1575235,2026-11-28 14:30:00+00:00,Bastian Dankert,Hamburger SV,Bayern München,0,0,4,4,8,3,2,5,3,0,6,11,9,11
+1575238,2026-11-28 14:30:00+00:00,Florian Exner,SC Paderborn 07,FC Schalke 04,8,1,2,3,5,0,2,2,11,3,13,5,24,8
+1575236,2026-11-28 14:30:00+00:00,Sören Storks,1. FC Köln,SV Elversberg,5,0,5,10,15,1,1,2,6,6,13,18,19,24
+1575231,2026-11-28 17:30:00+00:00,Sascha Stegemann,VfB Stuttgart,Eintracht Frankfurt,2,2,6,8,14,4,1,5,5,7,14,13,19,20
+1575233,2026-11-29 14:30:00+00:00,Robin Braun,SC Freiburg,RB Leipzig,2,2,4,4,8,0,3,3,3,6,10,10,13,16
+1575232,2026-11-29 16:30:00+00:00,Matthias Jöllenbeck,1899 Hoffenheim,FC Augsburg,0,4,8,7,15,2,2,4,4,8,9,11,13,19
+1575230,2026-11-29 18:30:00+00:00,Daniel Schlager,Borussia Dortmund,Bayer Leverkusen,1,2,2,5,7,2,1,3,4,7,9,18,13,25
