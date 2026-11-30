@@ -571,7 +571,7 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1438818,2025-08-28 17:30:00+00:00,Daniel Schlager,Universitatea Craiova,Başakşehir,3,1,4,5,9,3,8,11,6,3,8,7,14,10
 1438819,2025-08-28 18:00:00+00:00,Ricardo De Burgos,Fiorentina,Polessya,3,2,6,1,7,0,2,2,6,5,8,0,14,5
 1438820,2025-08-28 18:00:00+00:00,Rohit Saggi,AEK Athens FC,Anderlecht,2,0,7,4,11,1,5,6,6,4,13,9,19,13
-1438821,2025-08-28 18:00:00+00:00,Jeremie Pignard,Rayo Vallecano,Neman,4,0,7,0,7,1,2,3,7,0,6,3,13,3
+1438821,2025-08-28 18:00:00+00:00,Jérémie Pignard,Rayo Vallecano,Neman,4,0,7,0,7,1,2,3,7,0,6,3,13,3
 1438822,2025-08-28 18:00:00+00:00,Nenad Minaković,Brondby,Strasbourg,2,3,5,3,8,5,6,11,3,4,14,5,17,9
 1438823,2025-08-28 18:00:00+00:00,Igor Pajač,Arda Kardzhali,Raków Częstochowa,1,2,3,2,5,8,3,11,3,7,5,5,8,12
 1438824,2025-08-28 18:00:00+00:00,Anastasios Sidiropoulos,Baník Ostrava,Celje,0,2,0,0,0,0,0,0,0,0,0,0,0,0
@@ -592,8 +592,8 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1452158,2025-10-02 16:45:00+00:00,Genc Nuza,Lausanne,Breidablik,3,0,2,7,9,1,1,2,8,2,8,11,16,13
 1451362,2025-10-02 19:00:00+00:00,Paweł Raczkowski,Shelbourne,BK Hacken,0,0,3,5,8,1,2,3,1,3,6,8,7,11
 1451363,2025-10-02 19:00:00+00:00,Duje Strukan,Aberdeen,Shakhtar Donetsk,2,3,4,6,10,4,4,8,5,4,7,7,12,11
-1451364,2025-10-02 19:00:00+00:00,Jeremie Pignard,Legia Warszawa,Samsunspor,0,1,8,2,10,3,4,7,2,2,17,4,19,6
-1451365,2025-10-02 19:00:00+00:00,F. Badstübner,Fiorentina,Sigma Olomouc,2,0,8,0,8,3,1,4,4,4,10,3,14,7
+1451364,2025-10-02 19:00:00+00:00,Jérémie Pignard,Legia Warszawa,Samsunspor,0,1,8,2,10,3,4,7,2,2,17,4,19,6
+1451365,2025-10-02 19:00:00+00:00,Florian Badstübner,Fiorentina,Sigma Olomouc,2,0,8,0,8,3,1,4,4,4,10,3,14,7
 1451366,2025-10-02 19:00:00+00:00,Ishmael Barbara,Raków Częstochowa,Universitatea Craiova,2,0,10,1,11,0,4,4,10,0,12,4,22,4
 1451367,2025-10-02 19:00:00+00:00,Daniel Schlager,AEK Larnaca,AZ Alkmaar,4,0,6,2,8,2,5,7,10,2,13,4,23,6
 1451368,2025-10-02 19:00:00+00:00,Oleksiy Derevinskyi,Celje,AEK Athens FC,3,1,9,4,13,3,4,7,9,5,12,4,21,9
@@ -664,7 +664,7 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1451430,2025-12-11 17:45:00+00:00,Bulat Sariyev,FC Noah,Legia Warszawa,2,1,6,5,11,1,1,2,5,3,16,8,21,11
 1451431,2025-12-11 20:00:00+00:00,Andrei Chivulete,Lech Poznan,FSV Mainz 05,1,1,2,5,7,2,6,8,8,5,12,8,20,13
 1451432,2025-12-11 20:00:00+00:00,Joey Kooij,Rapid Vienna,Omonia Nicosia,0,1,3,1,4,2,2,4,7,2,9,2,16,4
-1451433,2025-12-11 20:00:00+00:00,F. Badstübner,Hamrun Spartans,Shakhtar Donetsk,0,2,3,4,7,2,3,5,2,9,3,9,5,18
+1451433,2025-12-11 20:00:00+00:00,Florian Badstübner,Hamrun Spartans,Shakhtar Donetsk,0,2,3,4,7,2,3,5,2,9,3,9,5,18
 1451434,2025-12-11 20:00:00+00:00,Martin Matoša,Shelbourne,Crystal Palace,0,3,2,9,11,2,0,2,1,10,4,18,5,28
 1451435,2025-12-11 20:00:00+00:00,Andrea Colombo,HNK Rijeka,Celje,3,0,5,2,7,2,3,5,10,3,11,5,21,8
 1451436,2025-12-11 20:00:00+00:00,Bence Csonka,Lincoln Red Imps FC,Sigma Olomouc,2,1,1,3,4,3,2,5,3,3,6,16,9,19
@@ -777,7 +777,7 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1636414,2026-10-15 16:45:00+00:00,Bulat Sariyev,Gent,Aarhus,1,0,11,2,13,2,2,4,4,1,18,3,22,4
 1636419,2026-10-15 16:45:00+00:00,Christian-Petru Ciochirca,HNK Hajduk Split,Ajax,2,1,4,5,9,2,1,3,8,4,6,8,14,12
 1636440,2026-10-15 16:45:00+00:00,Ishmael Barbara,KuPS,Trabzonspor,2,4,9,6,15,3,2,5,8,8,7,14,15,22
-1636445,2026-10-15 16:45:00+00:00,F. Badstübner,FC Lugano,FK Crvena Zvezda,3,2,5,3,8,2,4,6,5,5,13,15,18,20
+1636445,2026-10-15 16:45:00+00:00,Florian Badstübner,FC Lugano,FK Crvena Zvezda,3,2,5,3,8,2,4,6,5,5,13,15,18,20
 1636453,2026-10-15 16:45:00+00:00,Menelaos Antoniou,Mjallby AIF,Inter Club d'Escaldes,2,0,6,3,9,3,1,4,7,1,6,8,13,9
 1636464,2026-10-15 16:45:00+00:00,Bence Csonka,Panathinaikos,Borac Banja Luka,2,1,11,0,11,0,3,3,9,2,22,2,31,4
 1636468,2026-10-15 16:45:00+00:00,Florjan Lata,Riga,Kairat Almaty,1,1,2,3,5,0,3,3,8,4,10,10,18,14
@@ -809,7 +809,7 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1636454,2026-10-22 19:00:00+00:00,Samuel Barrott,Monaco,SC Freiburg,3,0,6,11,17,3,1,4,7,1,4,11,11,12
 1636474,2026-10-22 19:00:00+00:00,Jarred Gillett,FC Thun,HNK Hajduk Split,0,1,2,3,5,2,2,4,4,4,8,7,12,11
 1636448,2026-11-05 17:45:00+00:00,Paweł Raczkowski,FC Midtjylland,Ajax,1,6,1,8,9,5,0,5,4,11,6,13,10,24
-1636376,2026-11-05 T17:45:00+00:00,Florian Badstubner,Aarhus,SC Braga,0,0,2,7,9,2,2,4,5,8,9,18,14,26
+1636376,2026-11-05 17:45:00+00:00,Florian Badstübner,Aarhus,SC Braga,0,0,2,7,9,2,2,4,5,8,9,18,14,26
 1636383,2026-11-05 17:45:00+00:00,Julian Weinberger,Atalanta,Kairat Almaty,1,1,9,2,11,3,4,7,7,3,9,4,16,7
 1636399,2026-11-05 17:45:00+00:00,Henrik Nalbandyan,FK Crvena Zvezda,Inter Club d'Escaldes,2,1,6,3,9,4,7,11,8,3,21,3,29,6
 1636444,2026-11-05 17:45:00+00:00,Patryk Gryckiewicz,Lincoln Red Imps FC,HNK Hajduk Split,1,0,0,8,8,3,4,7,0,1,5,14,5,15
@@ -826,3 +826,21 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1636483,2026-11-05 20:00:00+00:00,Don Robertson,Universitatea Craiova,Egnatia Rrogozhinë,2,0,3,6,9,3,4,7,7,4,9,5,16,9
 1636469,2026-11-05 20:00:00+00:00,Oliver Reitala,St. Truiden,Brann,1,1,2,7,9,1,0,1,4,5,8,4,12,9
 1636466,2026-11-05 20:00:00+00:00,Viktor Kopiievskyi,Riga,FK Jablonec,1,1,4,5,9,1,2,3,1,3,7,6,8,9
+1636435,2026-11-26T15:30:00+00:00,Paweł Raczkowski,Kairat Almaty,Mjallby AIF,1,0,3,5,8,4,0,4,6,6,10,8,16,14
+1636395,2026-11-26T17:45:00+00:00,Matthias Jollenbeck,Brighton,Universitatea Craiova,4,0,9,0,9,2,4,6,10,2,17,2,27,4
+1636381,2026-11-26T17:45:00+00:00,Mikkel Redder,Ajax,FC Thun,4,0,6,5,11,1,2,3,9,4,12,7,21,11
+1636421,2026-11-26T17:45:00+00:00,Daniel Schlager,Heart Of Midlothian,Monaco,2,3,4,7,11,2,4,6,7,6,8,10,15,16
+1636393,2026-11-26T17:45:00+00:00,Menelaos Antoniou,Brann,Aarhus,1,4,3,5,8,0,0,0,3,6,9,8,12,14
+1636431,2026-11-26T17:45:00+00:00,David Šmajc,FK Jablonec,FC Lugano,2,0,6,3,9,3,1,4,4,4,15,11,19,15
+1636405,2026-11-26T17:45:00+00:00,Oscar Johnson,Egnatia Rrogozhinë,Lincoln Red Imps FC,2,1,10,0,10,3,3,6,9,3,11,3,20,6
+1636460,2026-11-26T17:45:00+00:00,Ishmael Barbara,Pafos,FC Midtjylland,0,2,5,5,10,3,2,5,3,9,10,8,13,17
+1636426,2026-11-26T17:45:00+00:00,Horațiu Feșnic,FC Iberia 1999,Getafe,1,0,3,5,8,2,5,7,6,5,6,13,12,18
+1636438,2026-11-26T17:45:00+00:00,Daniyar Sakhi,Kauno Žalgiris,Riga,2,0,4,5,9,1,5,6,7,4,7,7,14,11
+1636410,2026-11-26T20:00:00+00:00,Manfredas Lukjančukas,SC Freiburg,Twente,2,1,2,2,4,4,3,7,4,5,10,5,14,10
+1636389,2026-11-26T20:00:00+00:00,Oleksiy Derevinskyi,SC Braga,KuPS,4,0,7,3,10,1,2,3,10,2,13,2,23,4
+1636457,2026-11-26T20:00:00+00:00,Julian Weinberger,FC Nordsjaelland,Panathinaikos,3,2,5,3,8,2,2,4,2,8,10,9,12,17
+1636420,2026-11-26T20:00:00+00:00,Matteo Marchetti,HNK Hajduk Split,St. Truiden,0,2,6,2,8,3,2,5,4,4,5,5,9,9
+1636412,2026-11-26T20:00:00+00:00,Matteo Marcenaro,Gent,FK Crvena Zvezda,1,1,3,10,13,1,3,4,3,3,7,21,10,24
+1636402,2026-11-26T20:00:00+00:00,Jérémie Pignard,CSKA Sofia,Trabzonspor,1,2,4,1,5,3,3,6,4,6,13,4,17,10
+1636428,2026-11-26T20:00:00+00:00,Matthew De Gabriele,Inter Club d'Escaldes,FC Copenhagen,2,0,1,5,6,1,4,5,2,2,2,3,4,5
+1636386,2026-11-26T20:00:00+00:00,Nathan Verboomen,Borac Banja Luka,Atalanta,2,3,4,6,10,6,2,8,2,7,11,15,13,22
