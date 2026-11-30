@@ -130,6 +130,7 @@ BUNDESLIGA_EQUIVALENCIAS = EQUIVALENCIAS_GENERALES | {
 }
 
 PREMIER_LEAGUE_EQUIVALENCIAS = EQUIVALENCIAS_GENERALES | {
+    "Coventry City": "Coventry",
     "Ipswich Town": "Ipswich",
     "Leeds United": "Leeds",
     "Tottenham Hotspur": "Tottenham",

@@ -1023,11 +1023,11 @@ class MatchHistoryService:
                             else None
                         ),
                         "home": {
-                            "name": str(row.get("home_team") or ""),
+                            "name": self.normalize_team_name(row.get("home_team")),
                             "goals": int(row["_home_goals"]),
                         },
                         "away": {
-                            "name": str(row.get("away_team") or ""),
+                            "name": self.normalize_team_name(row.get("away_team")),
                             "goals": int(row["_away_goals"]),
                         },
                         "total_goals": int(row["_total_goals"]),
