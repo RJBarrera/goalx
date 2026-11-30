@@ -391,9 +391,11 @@
           "highestProbabilityTag": "PLUS FORTE PROBABILITÉ DU MODÈLE",
           "probabilityLabel": "Probabilité",
           "levels": {
+            "veryLow": "Très faible",
+            "low": "Faible",
             "moderate": "Modérée",
             "high": "Élevée",
-            "strong": "Forte"
+            "veryHigh": "Très élevée"
           },
           "readingTitle": "Lecture du match",
           "noTrends": "Aucune tendance extrême supplémentaire détectée parmi les marchés analysés.",

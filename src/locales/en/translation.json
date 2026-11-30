@@ -391,9 +391,11 @@
           "highestProbabilityTag": "HIGHEST MODEL PROBABILITY",
           "probabilityLabel": "Probability",
           "levels": {
+            "veryLow": "Very low",
+            "low": "Low",
             "moderate": "Moderate",
             "high": "High",
-            "strong": "Strong"
+            "veryHigh": "Very high"
           },
           "readingTitle": "Match reading",
           "noTrends": "No additional extreme trend detected among the analyzed markets.",

@@ -391,9 +391,11 @@
           "highestProbabilityTag": "MAYOR PROBABILIDAD DEL MODELO",
           "probabilityLabel": "Probabilidad",
           "levels": {
+            "veryLow": "Muy baja",
+            "low": "Baja",
             "moderate": "Moderada",
             "high": "Alta",
-            "strong": "Fuerte"
+            "veryHigh": "Muy alta"
           },
           "readingTitle": "Lectura del encuentro",
           "noTrends": "No se detecta una tendencia extrema adicional entre los mercados analizados.",

@@ -941,14 +941,15 @@ def calcular_prediccion(request: PrediccionRequest):
                     ]
                 )
 
-                # Multicompetencia, toma la info de otras competencias
-                # _, X_pred = prepare_prediction_features(
-                #     df,
-                #     local,
-                #     visitante,
-                #     runtime.competition["id"],
-                #     runtime.cross_competition_form,
-                # )
+            # Multicompetencia, toma la info de otras competencias
+            # try:
+            #     _, X_pred = prepare_prediction_features(
+            #         df,
+            #         local,
+            #         visitante,
+            #         runtime.competition["id"],
+            #         runtime.cross_competition_form,
+            #     )
 
                 # Prediccion Tarjetas
                 if xgb_model:

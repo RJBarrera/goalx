@@ -4,23 +4,37 @@ import { useTranslation } from "react-i18next";
 const SUMMARY_TRANSLATION_PREFIX = "matchAnalytics.analytics.results.summary";
 
 function getSignalLevel(probability, t) {
-  if (probability >= 75) {
+  if (probability >= 80) {
+    return {
+      label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.veryHigh`),
+      className: "match-summary-signal--very-high",
+    };
+  }
+
+  if (probability >= 60) {
     return {
       label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.high`),
       className: "match-summary-signal--high",
     };
   }
 
-  if (probability >= 65) {
+  if (probability >= 40) {
     return {
-      label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.strong`),
-      className: "match-summary-signal--strong",
+      label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.moderate`),
+      className: "match-summary-signal--moderate",
+    };
+  }
+
+  if (probability > 20) {
+    return {
+      label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.low`),
+      className: "match-summary-signal--low",
     };
   }
 
   return {
-    label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.moderate`),
-    className: "",
+    label: t(`${SUMMARY_TRANSLATION_PREFIX}.levels.veryLow`),
+    className: "match-summary-signal--very-low",
   };
 }
 
@@ -58,9 +72,7 @@ export default function MatchSummary({ resumenProbabilidades, porcentaje }) {
               {featuredSignal.categoria}
             </span>
             <h3>{featuredSignal.seleccion}</h3>
-            {featuredSignal.descripcion && (
-              <p>{featuredSignal.descripcion}</p>
-            )}
+            {featuredSignal.descripcion && <p>{featuredSignal.descripcion}</p>}
             <span className={`match-summary-signal ${featuredLevel.className}`}>
               {featuredLevel.label}
             </span>
@@ -77,9 +89,7 @@ export default function MatchSummary({ resumenProbabilidades, porcentaje }) {
           >
             <div>
               <strong>{featuredProbability.toFixed(1)}%</strong>
-              <span>
-                {t(`${SUMMARY_TRANSLATION_PREFIX}.probabilityLabel`)}
-              </span>
+              <span>{t(`${SUMMARY_TRANSLATION_PREFIX}.probabilityLabel`)}</span>
             </div>
           </div>
         </section>
@@ -140,10 +150,7 @@ export default function MatchSummary({ resumenProbabilidades, porcentaje }) {
 
           {trends.length > 0 ? (
             trends.map((trend, index) => (
-              <div
-                key={`${trend}-${index}`}
-                className="match-summary-insight"
-              >
+              <div key={`${trend}-${index}`} className="match-summary-insight">
                 <span aria-hidden="true" />
                 <p>{trend}</p>
               </div>
@@ -197,9 +204,7 @@ export default function MatchSummary({ resumenProbabilidades, porcentaje }) {
       <aside className="match-summary-disclaimer">
         <span aria-hidden="true">i</span>
         <p>
-          <strong>
-            {t(`${SUMMARY_TRANSLATION_PREFIX}.disclaimerTitle`)}
-          </strong>{" "}
+          <strong>{t(`${SUMMARY_TRANSLATION_PREFIX}.disclaimerTitle`)}</strong>{" "}
           {t(`${SUMMARY_TRANSLATION_PREFIX}.disclaimerText`)}
         </p>
       </aside>

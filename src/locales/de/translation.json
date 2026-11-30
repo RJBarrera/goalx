@@ -391,9 +391,11 @@
           "highestProbabilityTag": "HÖCHSTE MODELLWAHRSCHEINLICHKEIT",
           "probabilityLabel": "Wahrscheinlichkeit",
           "levels": {
+            "veryLow": "Sehr niedrig",
+            "low": "Niedrig",
             "moderate": "Moderat",
             "high": "Hoch",
-            "strong": "Stark"
+            "veryHigh": "Sehr hoch"
           },
           "readingTitle": "Spielanalyse",
           "noTrends": "Keine zusätzlichen extremen Trends in den analysierten Märkten festgestellt.",

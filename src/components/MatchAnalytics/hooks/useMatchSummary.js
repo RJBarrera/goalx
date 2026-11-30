@@ -2,14 +2,29 @@
 import { useMemo } from "react";
 import { useTranslation } from "react-i18next";
 
+const normalizeProbability = (value) => {
+  if (
+    value === null ||
+    value === undefined ||
+    (typeof value === "string" && value.trim() === "")
+  ) {
+    return null;
+  }
+
+  const probability = Number(value);
+  return Number.isFinite(probability) && probability >= 0 && probability <= 1
+    ? probability
+    : null;
+};
+
 // SELECCIONAR LA MAYOR PROBABILIDAD DE UN MERCADO
 const obtenerMayorProbabilidad = (categoria, opciones, descripcion = "") => {
   const validas = opciones
-    .filter((opcion) => Number.isFinite(Number(opcion.probabilidad)))
     .map((opcion) => ({
       ...opcion,
-      probabilidad: Number(opcion.probabilidad),
+      probabilidad: normalizeProbability(opcion.probabilidad),
     }))
+    .filter((opcion) => opcion.probabilidad !== null)
     .sort((a, b) => b.probabilidad - a.probabilidad);
 
   if (validas.length === 0) {
@@ -342,9 +357,9 @@ export default function useMatchSummary(resultado, datosResultado) {
     }
 
     // LIMPIAR
-    const ordenados = candidatos
-      .filter((item) => item.probabilidad >= 0 && item.probabilidad <= 1)
-      .sort((a, b) => b.probabilidad - a.probabilidad);
+    const ordenados = candidatos.sort(
+      (a, b) => b.probabilidad - a.probabilidad,
+    );
 
     const top = ordenados.slice(0, 5);
     const principal = top[0] || null;
@@ -354,8 +369,9 @@ export default function useMatchSummary(resultado, datosResultado) {
       Object.entries(goles?.Top_Scores || {})
         .map(([score, probability]) => ({
           marcador: score,
-          probabilidad: Number(probability),
+          probabilidad: normalizeProbability(probability),
         }))
+        .filter((item) => item.probabilidad !== null)
         .sort((a, b) => b.probabilidad - a.probabilidad)[0] || null;
 
     // MARCADOR EXACTO MAS PROBABLE (XGBOOST IA)
@@ -363,8 +379,9 @@ export default function useMatchSummary(resultado, datosResultado) {
       Object.entries(goles?.Top_Scores_AI || {})
         .map(([score, probability]) => ({
           marcador: score,
-          probabilidad: Number(probability),
+          probabilidad: normalizeProbability(probability),
         }))
+        .filter((item) => item.probabilidad !== null)
         .sort((a, b) => b.probabilidad - a.probabilidad)[0] || null;
 
     // TENDENCIAS (Mantenemos las clasicas y sumamos las de IA)
