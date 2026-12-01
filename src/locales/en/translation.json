@@ -256,7 +256,7 @@
           "classicLabel": "Statistical Model",
           "aiLabel": "Artificial Intelligence (XGBoost)",
           "trendAi": "AI Trend",
-          "descAi": "Most likely scenario based on the form of the last 5 matches."
+          "descAi": "Most likely scenario based on the form of the last {{partidos}} matches."
         },
         "goals": {
           "eyebrow": "Goals Market",

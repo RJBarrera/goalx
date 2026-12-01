@@ -256,7 +256,7 @@
           "classicLabel": "Modèle Statistique",
           "aiLabel": "Intelligence Artificielle (XGBoost)",
           "trendAi": "Tendance IA",
-          "descAi": "Scénario le plus probable selon la forme des 5 derniers matchs."
+          "descAi": "Scénario le plus probable selon la forme des {{partidos}} derniers matchs."
         },
         "goals": {
           "eyebrow": "Marché des buts",

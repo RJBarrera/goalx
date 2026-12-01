@@ -132,9 +132,7 @@ export default function Match1x2({ datosResultado }) {
         {datosResultado.resultado1X2Ai?.[0]?.value > 0 && (
           <section className="match-1x2-model match-1x2-model--ai">
             <header className="match-1x2-model__heading">
-              <h3>
-                {t("matchAnalytics.analytics.results.market1x2.aiLabel")}
-              </h3>
+              <h3>{t("matchAnalytics.analytics.results.market1x2.aiLabel")}</h3>
               <span className="match-1x2-model__type match-1x2-model__type--ai">
                 XGBoost
               </span>
@@ -142,7 +140,9 @@ export default function Match1x2({ datosResultado }) {
             {renderChart(datosResultado.resultado1X2Ai)}
             {renderWinner(
               datosResultado.ganadorAi,
-              t("matchAnalytics.analytics.results.market1x2.descAi"),
+              t("matchAnalytics.analytics.results.market1x2.descAi", {
+                partidos: 10,
+              }),
             )}
           </section>
         )}

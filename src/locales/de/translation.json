@@ -256,7 +256,7 @@
           "classicLabel": "Statistisches Modell",
           "aiLabel": "Künstliche Intelligenz (XGBoost)",
           "trendAi": "KI-Trend",
-          "descAi": "Wahrscheinlichstes Szenario basierend auf der Form der letzten 5 Spiele."
+          "descAi": "Wahrscheinlichstes Szenario basierend auf der Form der letzten {{partidos}} Spiele."
         },
         "goals": {
           "eyebrow": "Tormarkt",

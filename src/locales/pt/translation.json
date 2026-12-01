@@ -256,7 +256,7 @@
           "classicLabel": "Modelo Estatístico",
           "aiLabel": "Inteligência Artificial (XGBoost)",
           "trendAi": "Tendência IA",
-          "descAi": "Cenário mais provável com base na forma dos últimos 5 jogos."
+          "descAi": "Cenário mais provável com base na forma dos últimos {{partidos}} jogos."
         },
         "goals": {
           "eyebrow": "Mercado de Gols",
