@@ -1013,6 +1013,38 @@
           "assists": 0
         }
       }
+    },
+    "1653454": {
+      "fixture_id": 1653454,
+      "date": "2026-12-03T02:00:00+00:00",
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "players": {
+        "toluca|joão paulo dias fernandes": {
+          "name": "João Paulo Dias Fernandes",
+          "team": "Toluca",
+          "goals": 1,
+          "assists": 1
+        },
+        "toluca|nicolás castro": {
+          "name": "Nicolás Castro",
+          "team": "Toluca",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|nicolás ibañez": {
+          "name": "Nicolás Ibañez",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|andrés montaño": {
+          "name": "Andrés Montaño",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
