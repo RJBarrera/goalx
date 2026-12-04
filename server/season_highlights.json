@@ -1045,6 +1045,13 @@
           "assists": 1
         }
       }
+    },
+    "1653453": {
+      "fixture_id": 1653453,
+      "date": "2026-12-04T03:00:00+00:00",
+      "home": "Monterrey",
+      "away": "Guadalajara Chivas",
+      "players": {}
     }
   }
 }
