@@ -224,14 +224,22 @@ def preparar_features_al_vuelo(df):
         how="left",
     )
 
-    # Llenar valores nulos (para los primeros partidos de la temporada)
-    df_ml = df_ml.fillna(0)
+    df_ml[FEATURES_MODELO] = df_ml[FEATURES_MODELO].fillna(0)
 
     return df_ml
 
 
 def _features_para_entrenamiento(df, features_prepared):
     return df if features_prepared else preparar_features_al_vuelo(df)
+
+
+def _entrenar_regresor_con_objetivos_disponibles(X, y, params):
+    target = pd.to_numeric(y, errors="coerce")
+    valid = np.isfinite(target)
+    if not valid.any():
+        raise ValueError(f"No hay objetivos disponibles para {y.name}.")
+
+    return xgb.XGBRegressor(**params).fit(X.loc[valid], target.loc[valid])
 
 
 def entrenar_xgboost_tarjetas(df_crudo, *, features_prepared=False):
@@ -499,13 +507,25 @@ def entrenar_xgboost_tiros(df_crudo, *, features_prepared=False):
         "n_jobs": 1,
     }
 
-    modelo_sot_home = xgb.XGBRegressor(**reg_params).fit(X, df_features["home_sont"])
-    modelo_sot_away = xgb.XGBRegressor(**reg_params).fit(X, df_features["away_sont"])
-    modelo_shots_home = xgb.XGBRegressor(**reg_params).fit(
-        X, df_features["home_shots_total"]
+    modelo_sot_home = _entrenar_regresor_con_objetivos_disponibles(
+        X,
+        df_features["home_sont"],
+        reg_params,
     )
-    modelo_shots_away = xgb.XGBRegressor(**reg_params).fit(
-        X, df_features["away_shots_total"]
+    modelo_sot_away = _entrenar_regresor_con_objetivos_disponibles(
+        X,
+        df_features["away_sont"],
+        reg_params,
+    )
+    modelo_shots_home = _entrenar_regresor_con_objetivos_disponibles(
+        X,
+        df_features["home_shots_total"],
+        reg_params,
+    )
+    modelo_shots_away = _entrenar_regresor_con_objetivos_disponibles(
+        X,
+        df_features["away_shots_total"],
+        reg_params,
     )
 
     return modelo_sot_home, modelo_sot_away, modelo_shots_home, modelo_shots_away

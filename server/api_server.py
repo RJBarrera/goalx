@@ -34,7 +34,7 @@ from competition_config import (
 from competition_manager import CompetitionManager
 from live_service import APIQuotaExceededError, get_quota_status
 from prediccion_ligamx import analizar_h2h
-from ml_models import preparar_features_al_vuelo, calcular_distribucion_tiros
+from ml_models import calcular_distribucion_tiros
 from cross_competition_form import prepare_prediction_features
 from public_chat import router as chat_router, chat_reset_worker
 
@@ -903,53 +903,14 @@ def calcular_prediccion(request: PrediccionRequest):
         ]
 
         if any(modelos_disponibles):
-            df_features = preparar_features_al_vuelo(df)
             try:
-                home_stats = df_features[df_features["home_team"] == local].iloc[-1]
-                away_stats = df_features[df_features["away_team"] == visitante].iloc[-1]
-
-                X_pred = pd.DataFrame(
-                    [
-                        {
-                            "home_avg_gf_10": home_stats["home_avg_gf_10"],
-                            "home_avg_gc_10": home_stats["home_avg_gc_10"],
-                            "home_avg_tarjetas_10": home_stats["home_avg_tarjetas_10"],
-                            "home_avg_corners_10": home_stats["home_avg_corners_10"],
-                            "home_avg_corners_contra_10": home_stats[
-                                "home_avg_corners_contra_10"
-                            ],
-                            "home_puntos_10": home_stats["home_puntos_10"],
-                            "home_dias_descanso": 7.0,  # Valor estándar para partidos futuros
-                            "away_avg_gf_10": away_stats["away_avg_gf_10"],
-                            "away_avg_gc_10": away_stats["away_avg_gc_10"],
-                            "away_avg_tarjetas_10": away_stats["away_avg_tarjetas_10"],
-                            "away_avg_corners_10": away_stats["away_avg_corners_10"],
-                            "away_avg_corners_contra_10": away_stats[
-                                "away_avg_corners_contra_10"
-                            ],
-                            "away_puntos_10": away_stats["away_puntos_10"],
-                            "away_dias_descanso": 7.0,  # Valor estándar para partidos futuros
-                            "home_avg_sot_10": home_stats["home_avg_sot_10"],
-                            "home_avg_shots_total_10": home_stats[
-                                "home_avg_shots_total_10"
-                            ],
-                            "away_avg_sot_10": away_stats["away_avg_sot_10"],
-                            "away_avg_shots_total_10": away_stats[
-                                "away_avg_shots_total_10"
-                            ],
-                        }
-                    ]
+                _, X_pred = prepare_prediction_features(
+                    df,
+                    local,
+                    visitante,
+                    runtime.competition["id"],
+                    runtime.cross_competition_form,
                 )
-
-            # Multicompetencia, toma la info de otras competencias
-            # try:
-            #     _, X_pred = prepare_prediction_features(
-            #         df,
-            #         local,
-            #         visitante,
-            #         runtime.competition["id"],
-            #         runtime.cross_competition_form,
-            #     )
 
                 # Prediccion Tarjetas
                 if xgb_model:
@@ -1071,14 +1032,10 @@ def calcular_prediccion(request: PrediccionRequest):
                         "Away": float(probs_1x2[2]),
                     }
 
-            except IndexError:
-                # cards["xgboost_expected_total"] = None
-                # cards["xgboost_under_4_5"] = None
-                # cards["xgboost_over_4_5"] = None
-
-                # Si un equipo es nuevo o no tiene historial de 5 partidos,
-                # detenemos el calculo IA y dejamos la respuesta clasica.
-                pass
+            except IndexError as exc:
+                raise RuntimeError(
+                    "No se pudieron calcular las variables para los modelos ML."
+                ) from exc
 
         resultado = {
             "success": True,
