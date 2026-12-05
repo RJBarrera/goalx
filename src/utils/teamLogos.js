@@ -1,3 +1,5 @@
+import removeDiacritics from "./removeDiacritics";
+
 // Logo de equipos
 const logoModules = import.meta.glob(
   "../assets/imagenes/**/*.{png,jpg,jpeg,webp,svg}",
@@ -9,9 +11,7 @@ const logoModules = import.meta.glob(
 
 // Normalizar Texto
 const normalizarTexto = (texto = "") => {
-  return String(texto)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "") // Quita tildes
+  return removeDiacritics(texto)
     .replace(/[.,]/g, "") // Elimina puntos
     .replace(/\s*-\s*/g, " ") // Convierte guiones rodeados de espacios en un espacio limpio
     .toLowerCase()
@@ -20,9 +20,7 @@ const normalizarTexto = (texto = "") => {
 
 // Normalizar identificador de liga
 const normalizarLiga = (liga = "") => {
-  return String(liga)
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
+  return removeDiacritics(liga)
     .toLowerCase()
     .trim()
     .replace(/[\s_]+/g, "-");
