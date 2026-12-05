@@ -17,27 +17,6 @@ const normalizeProbability = (value) => {
     : null;
 };
 
-// SELECCIONAR LA MAYOR PROBABILIDAD DE UN MERCADO
-const obtenerMayorProbabilidad = (categoria, opciones, descripcion = "") => {
-  const validas = opciones
-    .map((opcion) => ({
-      ...opcion,
-      probabilidad: normalizeProbability(opcion.probabilidad),
-    }))
-    .filter((opcion) => opcion.probabilidad !== null)
-    .sort((a, b) => b.probabilidad - a.probabilidad);
-
-  if (validas.length === 0) {
-    return null;
-  }
-
-  return {
-    categoria,
-    descripcion,
-    ...validas[0],
-  };
-};
-
 export default function useMatchSummary(resultado, datosResultado) {
   const { t } = useTranslation();
 
@@ -48,20 +27,49 @@ export default function useMatchSummary(resultado, datosResultado) {
     const { local, visitante, arbitro } = resultado.partido;
 
     // Validacion de registros
-    const tieneCorners =
-      (Number(corners?.expected_total) || 0) > 0 ||
-      (Number(corners?.xgboost?.expected_total) || 0) > 0;
+    const tieneCorners = ["Over 9.5", "Under 9.5"].some(
+      (line) =>
+        normalizeProbability(corners?.[line]) !== null ||
+        normalizeProbability(corners?.xgboost?.[line]) !== null,
+    );
 
     const tieneTarjetas =
-      (Number(tarjetas?.expected_total) || 0) > 0 ||
-      (Number(tarjetas?.xgboost_expected_total) || 0) > 0;
+      normalizeProbability(tarjetas?.["Over 4.5"]) !== null ||
+      normalizeProbability(tarjetas?.["Under 4.5"]) !== null ||
+      normalizeProbability(tarjetas?.xgboost_over_4_5) !== null ||
+      normalizeProbability(tarjetas?.xgboost_under_4_5) !== null;
 
-    const candidatos = [];
+    const mercados = [];
 
-    // Funcion auxiliar para eliminar el codigo repetitivo
-    const evaluarMercado = (categoria, opciones, descripcion) => {
-      const mayor = obtenerMayorProbabilidad(categoria, opciones, descripcion);
-      if (mayor) candidatos.push(mayor);
+    // Alinear cada resultado por modelo para comparar el mismo evento.
+    const evaluarMercado = (
+      categoria,
+      opciones,
+      descripcion,
+      opcionesAi = [],
+      config = {},
+    ) => {
+      const probabilitiesBySelection = (items) =>
+        new Map(
+          items.map((item) => [
+            item.seleccion,
+            normalizeProbability(item.probabilidad),
+          ]),
+        );
+      const clasico = probabilitiesBySelection(opciones);
+      const ia = probabilitiesBySelection(opcionesAi);
+      const selections = new Set([...clasico.keys(), ...ia.keys()]);
+      const outcomes = [...selections]
+        .map((seleccion) => ({
+          seleccion,
+          clasico: clasico.get(seleccion) ?? null,
+          ia: ia.get(seleccion) ?? null,
+        }))
+        .filter((outcome) => outcome.clasico !== null || outcome.ia !== null);
+
+      if (outcomes.length > 0) {
+        mercados.push({ categoria, descripcion, outcomes, ...config });
+      }
     };
 
     // 1X2
@@ -91,11 +99,32 @@ export default function useMatchSummary(resultado, datosResultado) {
         },
       ],
       t("matchAnalytics.analytics.results.summaryKeys.finalMatchResultDesc"),
+      [
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.teamWins",
+            { team: local },
+          ),
+          probabilidad: goles?.xgboost_1X2?.Home,
+        },
+        {
+          seleccion: t("matchAnalytics.analytics.results.summaryKeys.draw"),
+          probabilidad: goles?.xgboost_1X2?.Draw,
+        },
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.teamWins",
+            { team: visitante },
+          ),
+          probabilidad: goles?.xgboost_1X2?.Away,
+        },
+      ],
+      { wide: true },
     );
 
-    // GOLES 1.5
+    // LÍNEAS DE GOLES
     evaluarMercado(
-      t("matchAnalytics.analytics.results.summaryKeys.totalGoals15"),
+      t("matchAnalytics.analytics.results.summaryKeys.goalsMarketTitle"),
       [
         {
           seleccion: t(
@@ -103,7 +132,6 @@ export default function useMatchSummary(resultado, datosResultado) {
             { count: "1.5" },
           ),
           probabilidad: goles?.Over_Under?.["Over 1.5"],
-          tipo: "goles",
         },
         {
           seleccion: t(
@@ -111,23 +139,13 @@ export default function useMatchSummary(resultado, datosResultado) {
             { count: "1.5" },
           ),
           probabilidad: goles?.Over_Under?.["Under 1.5"],
-          tipo: "goles",
         },
-      ],
-      t("matchAnalytics.analytics.results.summaryKeys.mainGoalsLineDesc"),
-    );
-
-    // GOLES 2.5
-    evaluarMercado(
-      t("matchAnalytics.analytics.results.summaryKeys.totalGoals25"),
-      [
         {
           seleccion: t(
             "matchAnalytics.analytics.results.summaryKeys.overGoals",
             { count: "2.5" },
           ),
           probabilidad: goles?.Over_Under?.["Over 2.5"],
-          tipo: "goles",
         },
         {
           seleccion: t(
@@ -135,10 +153,39 @@ export default function useMatchSummary(resultado, datosResultado) {
             { count: "2.5" },
           ),
           probabilidad: goles?.Over_Under?.["Under 2.5"],
-          tipo: "goles",
         },
       ],
-      t("matchAnalytics.analytics.results.summaryKeys.mainGoalsLineDesc"),
+      t("matchAnalytics.analytics.results.summaryKeys.goalsLinesDesc"),
+      [
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.overGoals",
+            { count: "1.5" },
+          ),
+          probabilidad: goles?.xgboost_mercados?.["Over 1.5"],
+        },
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.underGoals",
+            { count: "1.5" },
+          ),
+          probabilidad: goles?.xgboost_mercados?.["Under 1.5"],
+        },
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.overGoals",
+            { count: "2.5" },
+          ),
+          probabilidad: goles?.xgboost_mercados?.["Over 2.5"],
+        },
+        {
+          seleccion: t(
+            "matchAnalytics.analytics.results.summaryKeys.underGoals",
+            { count: "2.5" },
+          ),
+          probabilidad: goles?.xgboost_mercados?.["Under 2.5"],
+        },
+      ],
     );
 
     // BTTS
@@ -157,6 +204,16 @@ export default function useMatchSummary(resultado, datosResultado) {
         },
       ],
       t("matchAnalytics.analytics.results.summaryKeys.bttsMarketDesc"),
+      [
+        {
+          seleccion: t("matchAnalytics.analytics.results.summaryKeys.bttsYes"),
+          probabilidad: goles?.xgboost_mercados?.BTTS_Yes,
+        },
+        {
+          seleccion: t("matchAnalytics.analytics.results.summaryKeys.bttsNo"),
+          probabilidad: goles?.xgboost_mercados?.BTTS_No,
+        },
+      ],
     );
 
     // CÓRNERS TOTALES
@@ -182,6 +239,22 @@ export default function useMatchSummary(resultado, datosResultado) {
           },
         ],
         t("matchAnalytics.analytics.results.summaryKeys.cornersMarketDesc"),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.overCorners",
+              { count: "9.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Over 9.5"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.underCorners",
+              { count: "9.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Under 9.5"],
+          },
+        ],
       );
 
       // CÓRNERS PRIMERA MITAD
@@ -206,6 +279,22 @@ export default function useMatchSummary(resultado, datosResultado) {
           },
         ],
         t("matchAnalytics.analytics.results.summaryKeys.cornersMarketDesc1T"),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.overCorners",
+              { count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Over 4.5 1H"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.underCorners",
+              { count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Under 4.5 1H"],
+          },
+        ],
       );
 
       // CÓRNERS LOCAL 4.5
@@ -234,6 +323,22 @@ export default function useMatchSummary(resultado, datosResultado) {
         t(
           "matchAnalytics.analytics.results.summaryKeys.homeIndividualMarketDesc",
         ),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamOverCorners",
+              { team: local, count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Home_Over_4.5"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamUnderCorners",
+              { team: local, count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Home_Under_4.5"],
+          },
+        ],
       );
 
       // CÓRNERS LOCAL 5.5
@@ -263,6 +368,22 @@ export default function useMatchSummary(resultado, datosResultado) {
         t(
           "matchAnalytics.analytics.results.summaryKeys.homeIndividualMarketDesc",
         ),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamOverCorners",
+              { team: local, count: "5.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Home_Over_5.5"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamUnderCorners",
+              { team: local, count: "5.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Home_Under_5.5"],
+          },
+        ],
       );
 
       // CÓRNERS VISITANTE 3.5
@@ -291,6 +412,22 @@ export default function useMatchSummary(resultado, datosResultado) {
         t(
           "matchAnalytics.analytics.results.summaryKeys.awayIndividualMarketDesc",
         ),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamOverCorners",
+              { team: visitante, count: "3.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Away_Over_3.5"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamUnderCorners",
+              { team: visitante, count: "3.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Away_Under_3.5"],
+          },
+        ],
       );
 
       // CÓRNERS VISITANTE 4.5
@@ -320,6 +457,22 @@ export default function useMatchSummary(resultado, datosResultado) {
         t(
           "matchAnalytics.analytics.results.summaryKeys.awayIndividualMarketDesc",
         ),
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamOverCorners",
+              { team: visitante, count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Away_Over_4.5"],
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.teamUnderCorners",
+              { team: visitante, count: "4.5" },
+            ),
+            probabilidad: corners?.xgboost?.["Away_Under_4.5"],
+          },
+        ],
       );
     }
 
@@ -350,19 +503,131 @@ export default function useMatchSummary(resultado, datosResultado) {
             tipo: "tarjetas",
           },
         ],
-        t("matchAnalytics.analytics.results.summaryKeys.refereeAdjustedDesc", {
-          referee: refereeName,
-        }),
+        "",
+        [
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.overCards",
+              { count: "4.5" },
+            ),
+            probabilidad: tarjetas?.xgboost_over_4_5,
+          },
+          {
+            seleccion: t(
+              "matchAnalytics.analytics.results.summaryKeys.underCards",
+              { count: "4.5" },
+            ),
+            probabilidad: tarjetas?.xgboost_under_4_5,
+          },
+        ],
+        {
+          notas: {
+            clasico: t(
+              "matchAnalytics.analytics.results.summaryKeys.refereeAdjustedDesc",
+              { referee: refereeName },
+            ),
+          },
+        },
       );
     }
 
-    // LIMPIAR
-    const ordenados = candidatos.sort(
-      (a, b) => b.probabilidad - a.probabilidad,
+    const primaryMarketLabels = new Set([
+      t("matchAnalytics.analytics.results.summaryKeys.matchResult"),
+      t("matchAnalytics.analytics.results.summaryKeys.goalsMarketTitle"),
+      t("matchAnalytics.analytics.results.summaryKeys.btts"),
+      t("matchAnalytics.analytics.results.summaryKeys.corners"),
+      t("matchAnalytics.analytics.results.summaryKeys.cards"),
+    ]);
+    const mercadosPrincipales = mercados.filter((market) =>
+      primaryMarketLabels.has(market.categoria),
+    );
+    const mercadosSecundarios = mercados.filter(
+      (market) => !primaryMarketLabels.has(market.categoria),
     );
 
-    const top = ordenados.slice(0, 5);
-    const principal = top[0] || null;
+    const elegirMejorResultado = (market, model) =>
+      market.outcomes.reduce((best, outcome) => {
+        if (outcome[model] === null) return best;
+        return best === null || outcome[model] > best[model] ? outcome : best;
+      }, null);
+
+    const mejoresPorMercado = mercados.map((market) => ({
+      market,
+      clasico: elegirMejorResultado(market, "clasico"),
+      ia: elegirMejorResultado(market, "ia"),
+    }));
+
+    const consensusKey = (categoria, seleccion) => `${categoria}::${seleccion}`;
+    const consensusPicks = mejoresPorMercado
+      .filter(
+        ({ clasico, ia }) =>
+          clasico && ia && clasico.seleccion === ia.seleccion,
+      )
+      .map(({ market, clasico, ia }) => ({
+        key: consensusKey(market.categoria, clasico.seleccion),
+        categoria: market.categoria,
+        seleccion: clasico.seleccion,
+        clasico: clasico.clasico,
+        ia: ia.ia,
+        tipo: "consensus",
+      }))
+      .sort((a, b) => Math.min(b.clasico, b.ia) - Math.min(a.clasico, a.ia));
+
+    const destacados = consensusPicks.slice(0, 6);
+    const selectedKeys = new Set(destacados.map((pick) => pick.key));
+    const fallbacks = {
+      clasico: mejoresPorMercado
+        .filter(({ clasico }) => clasico !== null)
+        .map(({ market, clasico }) => ({
+          key: consensusKey(market.categoria, clasico.seleccion),
+          categoria: market.categoria,
+          seleccion: clasico.seleccion,
+          clasico: clasico.clasico,
+          ia: clasico.ia,
+          tipo: "clasico",
+          rankingProbability: clasico.clasico,
+        }))
+        .filter((pick) => !selectedKeys.has(pick.key))
+        .sort((a, b) => b.rankingProbability - a.rankingProbability),
+      ia: mejoresPorMercado
+        .filter(({ ia }) => ia !== null)
+        .map(({ market, ia }) => ({
+          key: consensusKey(market.categoria, ia.seleccion),
+          categoria: market.categoria,
+          seleccion: ia.seleccion,
+          clasico: ia.clasico,
+          ia: ia.ia,
+          tipo: "ia",
+          rankingProbability: ia.ia,
+        }))
+        .filter((pick) => !selectedKeys.has(pick.key))
+        .sort((a, b) => b.rankingProbability - a.rankingProbability),
+    };
+
+    let nextModel =
+      (fallbacks.clasico[0]?.rankingProbability ?? -1) >=
+      (fallbacks.ia[0]?.rankingProbability ?? -1)
+        ? "clasico"
+        : "ia";
+
+    while (destacados.length < 6) {
+      let candidate = fallbacks[nextModel].find(
+        (pick) => !selectedKeys.has(pick.key),
+      );
+
+      if (!candidate) {
+        nextModel = nextModel === "clasico" ? "ia" : "clasico";
+        candidate = fallbacks[nextModel].find(
+          (pick) => !selectedKeys.has(pick.key),
+        );
+      }
+
+      if (!candidate) break;
+
+      selectedKeys.add(candidate.key);
+      destacados.push(candidate);
+      nextModel = nextModel === "clasico" ? "ia" : "clasico";
+    }
 
     // MARCADOR EXACTO MÁS PROBABLE (Clasico)
     const marcador =
@@ -459,6 +724,21 @@ export default function useMatchSummary(resultado, datosResultado) {
       );
     }
 
-    return { top, principal, marcador, marcadorAi, tendencias };
+    return {
+      destacados: destacados.map(
+        ({ categoria, seleccion, clasico, ia, tipo }) => ({
+          categoria,
+          seleccion,
+          clasico,
+          ia,
+          tipo,
+        }),
+      ),
+      mercadosPrincipales,
+      mercadosSecundarios,
+      marcador,
+      marcadorAi,
+      tendencias,
+    };
   }, [resultado, datosResultado, t]);
 }
