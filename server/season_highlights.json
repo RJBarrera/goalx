@@ -1052,6 +1052,38 @@
       "home": "Monterrey",
       "away": "Guadalajara Chivas",
       "players": {}
+    },
+    "1653455": {
+      "fixture_id": 1653455,
+      "date": "2026-12-06T03:00:00+00:00",
+      "home": "Cruz Azul",
+      "away": "Toluca",
+      "players": {
+        "cruz azul|gabriel fernández": {
+          "name": "Gabriel Fernández",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|carlos rotondi": {
+          "name": "Carlos Rotondi",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        },
+        "cruz azul|josé paradela": {
+          "name": "José Paradela",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|carlos rodriguez": {
+          "name": "Carlos Rodriguez",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
