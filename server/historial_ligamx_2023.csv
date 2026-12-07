@@ -1512,4 +1512,5 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1651508,2026-11-30 03:00:00+00:00,Adonai Escobedo,Cruz Azul,León,2,2,8,3,11,1,3,4,4,5,13,8,17,13
 1653454,2026-12-03 02:00:00+00:00,Victor Cáceres,Toluca,Cruz Azul,2,1,3,1,4,5,3,8,6,2,10,18,16,20
 1653453,2026-12-04 03:00:00+00:00,César Ramos,Monterrey,Guadalajara Chivas,0,0,6,5,11,3,2,5,5,5,12,12,17,17
-1653455,2026-12-06T03:00:00+00:00,Luis Enrique Santander Aguirre,Cruz Azul,Toluca,2,0,1,2,3,3,2,5,8,6,4,6,12,12
+1653455,2026-12-06 03:00:00+00:00,Luis Santander,Cruz Azul,Toluca,2,0,1,2,3,3,2,5,9,5,3,7,12,12
+1653456,2026-12-07 02:07:00+00:00,Fernando Hernández,Guadalajara Chivas,Monterrey,1,1,7,2,9,3,8,11,4,1,12,5,16,6

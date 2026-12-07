@@ -1661,3 +1661,11 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1570561,2026-12-02 18:00:00+00:00,José Sánchez,Real Sociedad,Real Madrid,0,4,4,12,16,3,1,4,3,9,5,7,8,16
 1570555,2026-12-02 20:30:00+00:00,José Munuera,Barcelona,Atletico Madrid,2,1,5,7,12,3,1,4,7,5,6,5,13,10
 1570473,2026-12-04 20:00:00+00:00,Alejandro Hernández,Alaves,Espanyol,2,2,9,7,16,4,4,8,5,4,14,11,19,15
+1570479,2026-12-05 13:00:00+00:00,Ricardo De Burgos,Racing Santander,Deportivo La Coruna,1,2,7,11,18,1,2,3,6,5,15,8,21,13
+1570480,2026-12-05 15:15:00+00:00,Jesús Gil,Rayo Vallecano,Levante,2,1,10,6,16,2,0,2,7,4,17,10,24,14
+1570482,2026-12-05 17:30:00+00:00,José Munuera,Villarreal,Real Sociedad,3,1,8,6,14,1,1,2,7,2,12,10,19,12
+1570476,2026-12-05 20:00:00+00:00,José Sánchez,Barcelona,Celta Vigo,4,1,2,3,5,1,5,6,6,5,15,3,21,8
+1570478,2026-12-06 13:00:00+00:00,Mateo Busquets,Osasuna,Elche,2,0,1,11,12,1,1,2,4,4,7,11,11,15
+1570474,2026-12-06 15:15:00+00:00,Víctor García,Athletic Club,Real Madrid,1,1,8,4,12,6,4,10,5,3,13,6,18,9
+1570477,2026-12-06 17:30:00+00:00,Manuel Jesús Orellana,Getafe,Valencia,0,3,6,1,7,4,1,5,4,3,15,2,19,5
+1570475,2026-12-06 20:00:00+00:00,Adrián Cordero,Atletico Madrid,Real Betis,5,6,8,3,11,0,2,2,7,9,8,4,15,13
