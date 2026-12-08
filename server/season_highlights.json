@@ -1084,6 +1084,38 @@
           "assists": 1
         }
       }
+    },
+    "1653456": {
+      "fixture_id": 1653456,
+      "date": "2026-12-07T02:07:00+00:00",
+      "home": "Guadalajara Chivas",
+      "away": "Monterrey",
+      "players": {
+        "monterrey|stefan medina": {
+          "name": "Stefan Medina",
+          "team": "Monterrey",
+          "goals": 1,
+          "assists": 0
+        },
+        "monterrey|lucas orellano": {
+          "name": "Lucas Orellano",
+          "team": "Monterrey",
+          "goals": 0,
+          "assists": 1
+        },
+        "guadalajara chivas|jose castillo": {
+          "name": "Jose Castillo",
+          "team": "Guadalajara Chivas",
+          "goals": 1,
+          "assists": 0
+        },
+        "guadalajara chivas|ángel sepúlveda": {
+          "name": "Ángel Sepúlveda",
+          "team": "Guadalajara Chivas",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
