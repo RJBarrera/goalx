@@ -151,6 +151,7 @@ CONFERENCE_EQUIVALENCIAS = EQUIVALENCIAS_GENERALES | {
     "FK Jablonec": "Jablonec",
     "Gent": "KAA Gent",
     "Heart Of Midlothian": "Hearts",
+    "Heart of Midlothian": "Hearts",
     "HNK Hajduk Split": "Hajduk Split",
     "Inter Club d'Escaldes": "Inter Escaldes",
     "Kairat Almaty": "Kairat",
@@ -164,6 +165,7 @@ EUROPA_LEAGUE_EQUIVALENCIAS = EQUIVALENCIAS_GENERALES | {
     "Beşiktaş": "Besiktas",
     "Omonoia Nicosia": "Omonia Nicosia",
     "Lillestrøm": "Lillestrom",
+    "Viktoria Plzeň": "Plzen",
 }
 
 
@@ -184,6 +186,7 @@ CHAMPIONS_EQUIVALENCIAS = EQUIVALENCIAS_GENERALES | {
     "Raków Częstochowa": "Rakow Czestochowa",
     "Sabah FA": "Sabah",
     "SC Braga": "Braga",
+    "Slavia Prague": "Slavia Praha",
 }
 
 
