@@ -1661,3 +1661,10 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1550226,2026-12-07 17:30:00+00:00,Daniele Doveri,Venezia,Sassuolo,2,1,8,3,11,5,4,9,8,3,22,7,30,10
 1550219,2026-12-07 19:45:00+00:00,Kevin Bonacina,Fiorentina,Cagliari,3,1,8,3,11,1,4,5,11,3,16,2,27,5
 1550236,2026-12-11 19:45:00+00:00,Andrea Calzavara,Udinese,Frosinone,2,3,6,6,12,2,5,7,5,11,14,8,19,19
+1550228,2026-12-12 14:00:00+00:00,Ermanno Feliciani,Cagliari,Venezia,0,0,6,6,12,1,2,3,4,1,12,10,16,11
+1550233,2026-12-12 17:00:00+00:00,Maurizio Mariani,Lecce,Sassuolo,0,1,5,4,9,3,3,6,3,2,12,9,15,11
+1550229,2026-12-12 19:45:00+00:00,Marco Guida,Como,Bologna,2,1,7,3,10,1,3,4,5,3,10,9,15,12
+1550232,2026-12-13 11:30:00+00:00,Fabio Maresca,Lazio,AS Roma,2,1,2,13,15,4,6,10,2,2,4,16,6,18
+1550230,2026-12-13 14:00:00+00:00,Luca Zufferli,Inter,Torino,3,3,9,6,15,1,4,5,7,5,17,7,24,12
+1550235,2026-12-13 17:00:00+00:00,Davide Massa,Parma,Fiorentina,1,0,4,3,7,5,2,7,2,3,11,18,13,21
+1550234,2026-12-13 19:45:00+00:00,Matteo Marcenaro,Napoli,AC Milan,1,1,3,5,8,1,2,3,8,7,5,6,13,13

@@ -1649,7 +1649,7 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1570456,2026-11-22 20:00:00+00:00,Jesús Gil,Getafe,Atletico Madrid,0,3,2,7,9,4,2,6,1,10,10,10,11,20
 1570457,2026-11-23 20:00:00+00:00,Francisco Hernández,Levante,Elche,1,1,5,1,6,4,1,5,2,2,16,2,18,4
 1570468,2026-11-27 20:00:00+00:00,Miguel Sesma,Levante,Racing Santander,1,3,9,5,14,2,2,4,3,8,20,7,23,15
-1570463,2026-11-28 13:00:00+00:00,Luis Bestard Servera,Real Betis,Rayo Vallecano,0,1,9,2,11,4,2,6,5,4,9,9,14,13
+1570463,2026-11-28 13:00:00+00:00,Luis Bestard,Real Betis,Rayo Vallecano,0,1,9,2,11,4,2,6,5,4,9,9,14,13
 1570469,2026-11-28 15:15:00+00:00,Miguel Ortiz,Malaga,Athletic Club,3,4,9,5,14,1,3,4,5,8,13,7,18,15
 1570466,2026-11-28 17:30:00+00:00,Alejandro Quintero,Elche,Atletico Madrid,2,3,5,1,6,3,3,6,5,4,5,10,10,14
 1570470,2026-11-28 20:00:00+00:00,César Soto,Real Madrid,Alaves,1,2,13,1,14,4,3,7,7,2,17,6,24,8
@@ -1672,3 +1672,11 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1570481,2026-12-07 20:00:00+00:00,Francisco Hernández,Sevilla,Malaga,6,1,5,4,9,2,3,5,9,1,8,8,17,9
 1570410,2026-12-09 19:00:00+00:00,José Sánchez,Rayo Vallecano,Athletic Club,0,5,3,7,10,1,2,3,6,6,9,3,15,9
 1570486,2026-12-11 20:00:00+00:00,Jon Ander González,Elche,Sevilla,0,0,6,1,7,2,1,3,2,3,12,6,14,9
+1570488,2026-12-12 13:00:00+00:00,Mateo Busquets,Levante,Alaves,3,3,2,2,4,6,4,10,5,4,10,5,15,9
+1570492,2026-12-12 15:15:00+00:00,Javier Alberola,Villarreal,Rayo Vallecano,2,0,9,5,14,2,4,6,7,2,16,11,23,13
+1570489,2026-12-12 17:30:00+00:00,Miguel Sesma,Malaga,Barcelona,0,6,2,5,7,4,0,4,2,12,5,9,7,21
+1570484,2026-12-12 20:00:00+00:00,Miguel Ortiz Arias,Real Betis,Racing Santander,1,1,7,2,9,0,1,1,6,4,17,4,23,8
+1570483,2026-12-13 13:00:00+00:00,Isidro Díaz de Mera,Atletico Madrid,Valencia,2,2,3,2,5,3,3,6,2,3,10,1,12,4
+1570485,2026-12-13 15:15:00+00:00,Carlos Muñiz,Deportivo La Coruna,Athletic Club,1,1,2,8,10,2,1,3,1,4,3,21,4,25
+1570491,2026-12-13 17:30:00+00:00,Luis Bestard,Real Sociedad,Getafe,2,0,10,3,13,5,5,10,5,3,8,9,13,12
+1570490,2026-12-13 20:00:00+00:00,Alejandro Quintero,Real Madrid,Osasuna,5,0,10,0,10,1,2,3,10,0,19,7,29,7
