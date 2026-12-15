@@ -1668,3 +1668,5 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1550230,2026-12-13 14:00:00+00:00,Luca Zufferli,Inter,Torino,3,3,9,6,15,1,4,5,7,5,17,7,24,12
 1550235,2026-12-13 17:00:00+00:00,Davide Massa,Parma,Fiorentina,1,0,4,3,7,5,2,7,2,3,11,18,13,21
 1550234,2026-12-13 19:45:00+00:00,Matteo Marcenaro,Napoli,AC Milan,1,1,3,5,8,1,2,3,8,7,5,6,13,13
+1550227,2026-12-14 17:30:00+00:00,Luca Pairetto,Atalanta,Genoa,3,0,5,3,8,1,1,2,8,3,12,9,20,12
+1550231,2026-12-14 19:45:00+00:00,Matteo Marchetti,Juventus,Monza,1,2,3,2,5,1,2,3,3,2,10,3,13,5
