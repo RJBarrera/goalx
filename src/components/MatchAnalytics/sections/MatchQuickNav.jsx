@@ -16,62 +16,108 @@ export default function MatchQuickNav({
     opacity: 0,
   });
 
-  const trackRef = useRef(null);
   const buttonsRef = useRef({});
   const isClickingRef = useRef(false);
   const clickTimeoutRef = useRef(null);
+  const animationFrameRef = useRef(null);
 
-  // Para detectar la sección activa
+  // Detectar la sección que cruza la línea de activación bajo el navbar.
   useEffect(() => {
-    if (!items.length) return;
+    if (!items?.length) return undefined;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (isClickingRef.current) return;
+    const actualizarSeccionActiva = () => {
+      animationFrameRef.current = null;
+      if (isClickingRef.current) return;
 
-        const visibles = entries.filter((entry) => entry.isIntersecting);
-        if (visibles.length > 0) {
-          const primero = visibles.sort(
-            (a, b) => a.boundingClientRect.top - b.boundingClientRect.top,
-          )[0];
-          setActiveId(primero.target.id);
+      const activationLine = Math.min(140, window.innerHeight * 0.35);
+      let activeItem = items[0];
+
+      for (const item of items) {
+        const element = document.getElementById(item.id);
+        if (element && element.getBoundingClientRect().top <= activationLine) {
+          activeItem = item;
         }
-      },
-      {
-        root: null,
-        rootMargin: "-25% 0px -60% 0px",
-        threshold: 0,
-      },
-    );
+      }
 
+      setActiveId(activeItem.id);
+    };
+
+    const programarActualizacion = () => {
+      if (animationFrameRef.current !== null) return;
+      animationFrameRef.current = window.requestAnimationFrame(
+        actualizarSeccionActiva,
+      );
+    };
+
+    const liberarSeleccionManual = () => {
+      isClickingRef.current = false;
+      if (clickTimeoutRef.current) {
+        clearTimeout(clickTimeoutRef.current);
+        clickTimeoutRef.current = null;
+      }
+      programarActualizacion();
+    };
+
+    const manejarScroll = () => {
+      if (isClickingRef.current) {
+        if (clickTimeoutRef.current) clearTimeout(clickTimeoutRef.current);
+        clickTimeoutRef.current = setTimeout(liberarSeleccionManual, 180);
+        return;
+      }
+
+      programarActualizacion();
+    };
+
+    const manejarIntencionDeScroll = () => {
+      if (isClickingRef.current) liberarSeleccionManual();
+    };
+
+    const resizeObserver =
+      typeof ResizeObserver === "undefined"
+        ? null
+        : new ResizeObserver(programarActualizacion);
+
+    const results = document.querySelector(".match-results");
+    if (results) resizeObserver?.observe(results);
     items.forEach((item) => {
-      const el = document.getElementById(item.id);
-      if (el) observer.observe(el);
+      const element = document.getElementById(item.id);
+      if (element) resizeObserver?.observe(element);
     });
 
-    return () => observer.disconnect();
+    window.addEventListener("scroll", manejarScroll, { passive: true });
+    window.addEventListener("resize", programarActualizacion);
+    window.addEventListener("wheel", manejarIntencionDeScroll, {
+      passive: true,
+    });
+    window.addEventListener("touchstart", manejarIntencionDeScroll, {
+      passive: true,
+    });
+    document.addEventListener("scrollend", liberarSeleccionManual);
+    programarActualizacion();
+
+    return () => {
+      window.removeEventListener("scroll", manejarScroll);
+      window.removeEventListener("resize", programarActualizacion);
+      window.removeEventListener("wheel", manejarIntencionDeScroll);
+      window.removeEventListener("touchstart", manejarIntencionDeScroll);
+      document.removeEventListener("scrollend", liberarSeleccionManual);
+      resizeObserver?.disconnect();
+      if (clickTimeoutRef.current) clearTimeout(clickTimeoutRef.current);
+      if (animationFrameRef.current !== null) {
+        window.cancelAnimationFrame(animationFrameRef.current);
+      }
+    };
   }, [items]);
 
-  // Posicionamiento de la pastilla deslizante
+  // Posicionamiento de la pastilla deslizante sin mover la pista al hacer scroll.
   useLayoutEffect(() => {
     const botonActivo = buttonsRef.current[activeId];
-    const track = trackRef.current;
 
-    if (botonActivo && track) {
+    if (botonActivo) {
       setIndicatorStyle({
         left: botonActivo.offsetLeft,
         width: botonActivo.offsetWidth,
         opacity: 1,
-      });
-
-      const targetScrollLeft =
-        botonActivo.offsetLeft -
-        track.clientWidth / 2 +
-        botonActivo.offsetWidth / 2;
-
-      track.scrollTo({
-        left: targetScrollLeft,
-        behavior: "smooth",
       });
     }
   }, [activeId, items]);
@@ -80,9 +126,11 @@ export default function MatchQuickNav({
     isClickingRef.current = true;
     if (clickTimeoutRef.current) clearTimeout(clickTimeoutRef.current);
 
+    // Margen para que empiece el scroll diferido por el componente padre.
     clickTimeoutRef.current = setTimeout(() => {
       isClickingRef.current = false;
-    }, 850);
+      clickTimeoutRef.current = null;
+    }, 500);
 
     setActiveId(item.id);
     onSelect(item);
@@ -97,7 +145,7 @@ export default function MatchQuickNav({
         aria-label="Navegación de mercados y estadísticas"
       >
         {/* Pista de secciones */}
-        <div className="match-quick-nav__track" ref={trackRef}>
+        <div className="match-quick-nav__track">
           <span
             className="match-quick-nav__indicator"
             style={{

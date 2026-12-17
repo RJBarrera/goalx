@@ -1,6 +1,7 @@
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 
 import { getTeamLogo } from "../../utils/teamLogos";
+import removeDiacritics from "../../utils/removeDiacritics";
 
 import { useTranslation } from "react-i18next";
 import "./SportsSelect.css";
@@ -11,6 +12,9 @@ const TEAM_DISPLAY_NAMES = {
 const getDisplayName = (option) => {
   return TEAM_DISPLAY_NAMES[option] || option;
 };
+
+const normalizeSearchText = (value) =>
+  removeDiacritics(value).toLocaleLowerCase("es-MX").trim();
 
 function SportsSelect({
   label,
@@ -44,18 +48,15 @@ function SportsSelect({
 
   // Filtrar
   const filteredOptions = useMemo(() => {
-    const term = search.trim().toLocaleLowerCase("es-MX");
+    const term = normalizeSearchText(search);
 
     if (!term) {
       return options;
     }
 
     return options.filter((option) => {
-      const realName = String(option).toLocaleLowerCase("es-MX");
-
-      const displayName = String(getDisplayName(option)).toLocaleLowerCase(
-        "es-MX",
-      );
+      const realName = normalizeSearchText(option);
+      const displayName = normalizeSearchText(getDisplayName(option));
 
       return realName.includes(term) || displayName.includes(term);
     });
