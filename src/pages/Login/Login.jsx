@@ -22,7 +22,14 @@ function Login() {
   const [error, setError] = useState("");
 
   const params = new URLSearchParams(location.search);
-  const next = params.get("next");
+  const expired = params.get("expired") === "1";
+  const requestedNext = params.get("next");
+  const next =
+    requestedNext?.startsWith("/") &&
+    !requestedNext.startsWith("//") &&
+    !requestedNext.includes("\\")
+      ? requestedNext
+      : null;
 
   useEffect(() => {
     if (loading || !user) {
@@ -34,7 +41,7 @@ function Login() {
       return;
     }
 
-    navigate(user.role === "ADMIN" ? "/admin/transmisiones" : "/", {
+    navigate(user.role === "ADMIN" ? "/admin/partidos" : "/", {
       replace: true,
     });
   }, [loading, navigate, next, user]);
@@ -57,7 +64,7 @@ function Login() {
       if (next) {
         navigate(next, { replace: true });
       } else {
-        navigate(nextUser?.role === "ADMIN" ? "/admin/transmisiones" : "/", {
+        navigate(nextUser?.role === "ADMIN" ? "/admin/partidos" : "/", {
           replace: true,
         });
       }
@@ -112,7 +119,11 @@ function Login() {
                 />
               </label>
 
-              {error && <div className="goalx-login-error">{error}</div>}
+              {(error || expired) && (
+                <div className="goalx-login-error" role="alert">
+                  {error || t("adminMatches.sessionExpired")}
+                </div>
+              )}
 
               <button type="submit" disabled={submitting}>
                 {submitting

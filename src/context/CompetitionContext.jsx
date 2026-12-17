@@ -14,7 +14,10 @@ const STORAGE_KEY = "goalx_selected_competition";
 const CompetitionContext = createContext(null);
 
 const getCompetitionFromUrl = () => {
-  if (typeof window === "undefined") {
+  if (
+    typeof window === "undefined" ||
+    window.location.pathname === "/admin/partidos"
+  ) {
     return "";
   }
 

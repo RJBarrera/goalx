@@ -36,6 +36,7 @@ from live_service import APIQuotaExceededError, get_quota_status
 from prediccion_ligamx import analizar_h2h
 from ml_models import calcular_distribucion_tiros
 from cross_competition_form import prepare_prediction_features
+from manual_registration import create_manual_matches_router
 from public_chat import router as chat_router, chat_reset_worker
 
 ## Configuración
@@ -625,6 +626,9 @@ app = FastAPI(
 )
 
 app.include_router(chat_router)
+app.include_router(
+    create_manual_matches_router(_runtime_or_http, _require_admin, ensure_models_fresh)
+)
 
 ## CORS
 app.add_middleware(

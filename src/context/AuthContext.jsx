@@ -15,6 +15,7 @@ const AuthContext = createContext(null);
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [sessionExpired, setSessionExpired] = useState(false);
 
   const refreshSession = useCallback(async () => {
     try {
@@ -46,6 +47,7 @@ export function AuthProvider({ children }) {
       },
     );
 
+    setSessionExpired(false);
     setUser(data?.user || null);
 
     return data;
@@ -61,8 +63,14 @@ export function AuthProvider({ children }) {
         },
       );
     } finally {
+      setSessionExpired(false);
       setUser(null);
     }
+  }, []);
+
+  const clearSession = useCallback(() => {
+    setSessionExpired(true);
+    setUser(null);
   }, []);
 
   const value = useMemo(
@@ -73,8 +81,10 @@ export function AuthProvider({ children }) {
       login,
       logout,
       refreshSession,
+      clearSession,
+      sessionExpired,
     }),
-    [user, loading, login, logout, refreshSession],
+    [user, loading, login, logout, refreshSession, clearSession, sessionExpired],
   );
 
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
