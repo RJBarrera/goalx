@@ -720,16 +720,16 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1540873,2026-05-07 19:00:00+00:00,Glenn Nyberg,Aston Villa,Nottingham Forest,4,0,6,3,9,0,2,2,10,2,8,5,18,7
 1540874,2026-05-07 19:00:00+00:00,Davide Massa,SC Freiburg,SC Braga,3,1,4,8,12,0,6,6,8,5,11,9,19,14
 1544596,2026-05-20 19:00:00+00:00,François Letexier,SC Freiburg,Aston Villa,0,3,1,8,9,1,3,4,2,6,2,11,4,17
-1623435,2026-08-20 15:00:00+00:00,Chris Kavanagh,Kairat Almaty,Anderlecht,0,3,2,8,10,3,4,7,2,4,-2,-4,0,0
-1623434,2026-08-20 16:00:00+00:00,Ricardo De Burgos,Jagiellonia,FC Iberia 1999,4,0,4,6,10,1,5,6,8,7,-8,-7,0,0
+1623435,2026-08-20 15:00:00+00:00,Chris Kavanagh,Kairat Almaty,Anderlecht,0,3,2,8,10,3,4,7,2,4,2,2,4,6
+1623434,2026-08-20 16:00:00+00:00,Ricardo De Burgos,Jagiellonia,FC Iberia 1999,4,0,4,6,10,1,5,6,8,7,7,4,15,11
 1623436,2026-08-20 16:00:00+00:00,Mykola Balakin,Mjallby AIF,Red Bull Salzburg,0,1,2,6,8,1,0,1,1,8,9,16,10,24
 1623432,2026-08-20 17:00:00+00:00,Tobias Stieler,Beşiktaş,Kauno Žalgiris,3,0,15,2,17,1,4,5,6,0,15,3,21,3
-1623433,2026-08-20 17:00:00+00:00,Willy Delajod,Egnatia Rrogozhinë,Lillestrom,0,0,6,4,10,1,1,2,4,2,-4,-2,0,0
+1623433,2026-08-20 17:00:00+00:00,Willy Delajod,Egnatia Rrogozhinë,Lillestrom,0,0,6,4,10,1,1,2,4,2,6,2,10,4
 1623439,2026-08-20 17:00:00+00:00,Igor Pajač,Trabzonspor,Ferencvarosi TC,0,1,7,5,12,2,5,7,3,4,21,7,24,11
-1623440,2026-08-20 17:00:00+00:00,Nicholas Walsh,Universitatea Craiova,Ararat-Armenia,1,1,8,4,12,4,0,4,7,2,-7,-2,0,0
+1623440,2026-08-20 17:00:00+00:00,Nicholas Walsh,Universitatea Craiova,Ararat-Armenia,1,1,8,4,12,4,0,4,7,2,7,4,14,6
 1627595,2026-08-20 17:00:00+00:00,Sebastian Gishamer,Lech Poznan,FC Thun,7,0,5,3,8,1,2,3,11,4,9,5,20,9
-1622632,2026-08-20 18:00:00+00:00,Espen Eskås,FK Crvena Zvezda,Plzen,3,0,1,2,3,2,4,6,7,5,-7,-5,0,0
-1623437,2026-08-20 18:00:00+00:00,Srđan Jovanović,OFI,CSKA Sofia,3,0,1,4,5,0,5,5,4,6,-4,-6,0,0
+1622632,2026-08-20 18:00:00+00:00,Espen Eskås,FK Crvena Zvezda,Plzen,3,0,1,2,3,2,4,6,7,5,5,1,12,6
+1623437,2026-08-20 18:00:00+00:00,Srđan Jovanović,OFI,CSKA Sofia,3,0,1,4,5,0,5,5,4,6,2,5,6,11
 1623438,2026-08-20 18:00:00+00:00,Georgi Kabakov,St. Truiden,Omonia Nicosia,1,0,6,1,7,1,2,3,3,2,14,6,17,8
 1623431,2026-08-20 19:00:00+00:00,Marco Guida,Benfica,Aarhus,3,1,11,1,12,2,1,3,13,1,19,2,32,3
 1623443,2026-08-27 16:00:00+00:00,Donatas Rumšas,Ararat-Armenia,Universitatea Craiova,1,0,3,7,10,3,6,9,2,7,3,15,5,22
@@ -737,11 +737,13 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1623447,2026-08-27 17:00:00+00:00,Jesús Gil Manzano,Kauno Žalgiris,Beşiktaş,1,0,2,5,7,1,1,2,2,4,6,8,8,12
 1623449,2026-08-27 17:00:00+00:00,Damian Sylwestrzak,Omonia Nicosia,St. Truiden,4,2,5,6,11,1,5,6,5,5,14,10,19,15
 1623450,2026-08-27 17:00:00+00:00,Irfan Peljto,Red Bull Salzburg,Mjallby AIF,3,0,7,0,7,0,3,3,7,2,9,1,16,3
+1623448,2026-08-27 17:00:00+00:00,João Pinheiro,Lillestrom,Egnatia Rrogozhinë,2,1,9,8,17,3,2,5,3,3,7,5,10,8
+1622633,2026-08-27 17:00:00+00:00,Danny Makkelie,Plzen,FK Crvena Zvezda,5,1,5,3,8,1,9,10,11,2,12,2,23,4
 1623441,2026-08-27 18:00:00+00:00,Daniel Siebert,Aarhus,Benfica,1,3,3,5,8,2,0,2,3,8,5,7,8,15
 1623444,2026-08-27 18:00:00+00:00,Ivan Kružliak,CSKA Sofia,OFI,0,2,7,5,12,3,1,4,6,7,13,9,19,16
 1627596,2026-08-27 18:00:00+00:00,Halil Umut Meler,FC Thun,Lech Poznan,2,2,6,3,9,2,3,5,3,3,7,10,10,13
 1623442,2026-08-27 18:30:00+00:00,Espen Eskås,Anderlecht,Kairat Almaty,3,0,7,3,10,2,4,6,8,3,7,3,15,6
-1623445,2026-08-27 18:30:00+00:00,Rade Obrenović,Ferencvarosi TC,Trabzonspor,4,0,9,4,13,1,7,8,11,2,-11,-2,0,0
+1623445,2026-08-27 18:30:00+00:00,Rade Obrenović,Ferencvarosi TC,Trabzonspor,4,0,9,4,13,1,7,8,11,2,11,3,22,5
 1636217,2026-09-16 16:45:00+00:00,Mohammed Al-Hakim,Ararat-Armenia,Sparta Praha,1,4,2,13,15,3,0,3,2,8,11,15,13,23
 1636312,2026-09-16 16:45:00+00:00,Balázs Berke,Omonia Nicosia,Celta Vigo,1,0,3,12,15,0,1,1,4,5,6,14,10,19
 1636207,2026-09-16 19:00:00+00:00,Jarred Gillett,AC Milan,Benfica,0,2,10,1,11,1,5,6,4,4,13,7,17,11
