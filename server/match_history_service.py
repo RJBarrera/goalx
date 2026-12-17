@@ -154,6 +154,7 @@ class MatchHistoryService:
         self.postgres_repository = None
         if self.history_backend == "postgres":
             from postgres_history_repository import PostgresHistoryRepository
+
             self.postgres_repository = PostgresHistoryRepository(self.competition_id)
 
         self.seed_history_path = SERVER_DIR / self.competition["seed_history_filename"]
@@ -239,7 +240,8 @@ class MatchHistoryService:
             if (
                 not self.highlights_path.exists()
                 and self.seed_highlights_path.exists()
-                and self.highlights_path.resolve() != self.seed_highlights_path.resolve()
+                and self.highlights_path.resolve()
+                != self.seed_highlights_path.resolve()
             ):
                 shutil.copy2(self.seed_highlights_path, self.highlights_path)
 
@@ -258,9 +260,7 @@ class MatchHistoryService:
 
         missing = [column for column in HISTORY_COLUMNS if column not in columns]
         missing_shots = [column for column in missing if column in SHOT_COLUMNS]
-        missing_required = [
-            column for column in missing if column not in SHOT_COLUMNS
-        ]
+        missing_required = [column for column in missing if column not in SHOT_COLUMNS]
 
         if missing_required:
 
@@ -882,12 +882,9 @@ class MatchHistoryService:
                 df = self._read_history()
                 existing_columns = list(df.columns)
                 new_row = {
-                    column: row.get(column, pd.NA)
-                    for column in existing_columns
+                    column: row.get(column, pd.NA) for column in existing_columns
                 }
-                df = pd.concat(
-                    [df, pd.DataFrame([new_row])], ignore_index=True
-                )
+                df = pd.concat([df, pd.DataFrame([new_row])], ignore_index=True)
                 temp_path = self.history_path.with_suffix(".csv.tmp")
                 df.to_csv(temp_path, index=False)
                 os.replace(temp_path, self.history_path)
@@ -1006,11 +1003,11 @@ class MatchHistoryService:
                             else None
                         ),
                         "home": {
-                            "name": str(row.get("home_team") or ""),
+                            "name": self.normalize_team_name(row.get("home_team")),
                             "goals": int(row["_home_goals"]),
                         },
                         "away": {
-                            "name": str(row.get("away_team") or ""),
+                            "name": self.normalize_team_name(row.get("away_team")),
                             "goals": int(row["_away_goals"]),
                         },
                         "total_goals": int(row["_total_goals"]),
@@ -1123,7 +1120,9 @@ class MatchHistoryService:
                 return True
             if self.history_backend == "postgres":
                 # Detectar inserciones directas en PostgreSQL, además de este servicio.
-                return self.postgres_repository.revision() != state.get("postgres_revision")
+                return self.postgres_repository.revision() != state.get(
+                    "postgres_revision"
+                )
             return False
 
     def mark_dataset_dirty(self):
@@ -1182,7 +1181,9 @@ class MatchHistoryService:
                 "last_result": state.get("last_result"),
                 "records_added_total": state.get("records_added_total", 0),
                 "model_last_refresh": state.get("model_last_refresh"),
-                "pending_fixtures": list((state.get("pending_fixtures") or {}).values()),
+                "pending_fixtures": list(
+                    (state.get("pending_fixtures") or {}).values()
+                ),
             }
 
     # OBTENER PARTIDOS PENDIENTES

@@ -450,6 +450,876 @@
           "assists": 1
         }
       }
+    },
+    "1635641": {
+      "fixture_id": 1635641,
+      "date": "2026-11-24T17:45:00+00:00",
+      "home": "Bodo/Glimt",
+      "away": "LASK",
+      "players": {}
+    },
+    "1635667": {
+      "fixture_id": 1635667,
+      "date": "2026-11-24T17:45:00+00:00",
+      "home": "Galatasaray",
+      "away": "Aston Villa",
+      "players": {
+        "galatasaray|d. gul": {
+          "name": "D. Gul",
+          "team": "Galatasaray",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635611": {
+      "fixture_id": 1635611,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Arsenal",
+      "away": "Borussia Dortmund",
+      "players": {
+        "arsenal|viktor gyökeres": {
+          "name": "Viktor Gyökeres",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|noni madueke": {
+          "name": "Noni Madueke",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        },
+        "borussia dortmund|maximilian beier": {
+          "name": "Maximilian Beier",
+          "team": "Borussia Dortmund",
+          "goals": 1,
+          "assists": 0
+        },
+        "borussia dortmund|joane gadou": {
+          "name": "Joane Gadou",
+          "team": "Borussia Dortmund",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635649": {
+      "fixture_id": 1635649,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Como",
+      "away": "AEK Athens",
+      "players": {
+        "como|l. milla": {
+          "name": "L. Milla",
+          "team": "Como",
+          "goals": 1,
+          "assists": 0
+        },
+        "como|m. baturina": {
+          "name": "M. Baturina",
+          "team": "Como",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635663": {
+      "fixture_id": 1635663,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Feyenoord",
+      "away": "Porto",
+      "players": {}
+    },
+    "1635692": {
+      "fixture_id": 1635692,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Manchester City",
+      "away": "Napoli",
+      "players": {
+        "napoli|r. hojlund": {
+          "name": "R. Hojlund",
+          "team": "Napoli",
+          "goals": 1,
+          "assists": 0
+        },
+        "napoli|b. gilmour": {
+          "name": "B. Gilmour",
+          "team": "Napoli",
+          "goals": 0,
+          "assists": 1
+        },
+        "manchester city|a. bouaddi": {
+          "name": "A. Bouaddi",
+          "team": "Manchester City",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester city|j. doku": {
+          "name": "J. Doku",
+          "team": "Manchester City",
+          "goals": 0,
+          "assists": 1
+        },
+        "napoli|n. lang": {
+          "name": "N. Lang",
+          "team": "Napoli",
+          "goals": 1,
+          "assists": 0
+        },
+        "napoli|l. spinazzola": {
+          "name": "L. Spinazzola",
+          "team": "Napoli",
+          "goals": 0,
+          "assists": 1
+        },
+        "manchester city|r. cherki": {
+          "name": "R. Cherki",
+          "team": "Manchester City",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester city|i. ndiaye": {
+          "name": "I. Ndiaye",
+          "team": "Manchester City",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635713": {
+      "fixture_id": 1635713,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "RB Leipzig",
+      "away": "Lens",
+      "players": {
+        "rb leipzig|d. raum": {
+          "name": "D. Raum",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|a. nusa": {
+          "name": "A. Nusa",
+          "team": "RB Leipzig",
+          "goals": 2,
+          "assists": 0
+        },
+        "lens|m. udol": {
+          "name": "M. Udol",
+          "team": "Lens",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|c. nkunku": {
+          "name": "C. Nkunku",
+          "team": "RB Leipzig",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635715": {
+      "fixture_id": 1635715,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Real Madrid",
+      "away": "PSV Eindhoven",
+      "players": {
+        "psv eindhoven|i. perisic": {
+          "name": "I. Perisic",
+          "team": "PSV Eindhoven",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|f. valverde": {
+          "name": "F. Valverde",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|a. guler": {
+          "name": "A. Guler",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 2
+        },
+        "real madrid|j. bellingham": {
+          "name": "J. Bellingham",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 1
+        },
+        "real madrid|k. mbappe": {
+          "name": "K. Mbappe",
+          "team": "Real Madrid",
+          "goals": 2,
+          "assists": 1
+        },
+        "real madrid|b. diaz": {
+          "name": "B. Diaz",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|vinicius junior": {
+          "name": "Vinicius Junior",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635731": {
+      "fixture_id": 1635731,
+      "date": "2026-11-24T20:00:00+00:00",
+      "home": "Slovan Bratislava",
+      "away": "Real Betis",
+      "players": {
+        "real betis|c. hernandez": {
+          "name": "C. Hernandez",
+          "team": "Real Betis",
+          "goals": 2,
+          "assists": 0
+        },
+        "real betis|a. ortiz": {
+          "name": "A. Ortiz",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        },
+        "real betis|isco": {
+          "name": "Isco",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635744": {
+      "fixture_id": 1635744,
+      "date": "2026-12-08T17:45:00+00:00",
+      "home": "Viking",
+      "away": "Feyenoord",
+      "players": {
+        "viking|kristoffer askildsen": {
+          "name": "Kristoffer Askildsen",
+          "team": "Viking",
+          "goals": 1,
+          "assists": 0
+        },
+        "viking|peter christiansen": {
+          "name": "Peter Christiansen",
+          "team": "Viking",
+          "goals": 1,
+          "assists": 0
+        },
+        "viking|henrik bjørdal": {
+          "name": "Henrik Bjørdal",
+          "team": "Viking",
+          "goals": 0,
+          "assists": 1
+        },
+        "feyenoord|givairo read": {
+          "name": "Givairo Read",
+          "team": "Feyenoord",
+          "goals": 1,
+          "assists": 0
+        },
+        "feyenoord|jerayno schaken": {
+          "name": "Jerayno Schaken",
+          "team": "Feyenoord",
+          "goals": 0,
+          "assists": 1
+        },
+        "viking|gianni stensness": {
+          "name": "Gianni Stensness",
+          "team": "Viking",
+          "goals": 1,
+          "assists": 0
+        },
+        "viking|zlatko tripić": {
+          "name": "Zlatko Tripić",
+          "team": "Viking",
+          "goals": 0,
+          "assists": 1
+        },
+        "feyenoord|luciano valente": {
+          "name": "Luciano Valente",
+          "team": "Feyenoord",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635749": {
+      "fixture_id": 1635749,
+      "date": "2026-12-08T17:45:00+00:00",
+      "home": "Villarreal",
+      "away": "Sabah",
+      "players": {
+        "villarreal|ayoze pérez": {
+          "name": "Ayoze Pérez",
+          "team": "Villarreal",
+          "goals": 2,
+          "assists": 0
+        },
+        "villarreal|nicolas pépé": {
+          "name": "Nicolas Pépé",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        },
+        "villarreal|gerard moreno": {
+          "name": "Gerard Moreno",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        },
+        "sabah|veljko simić": {
+          "name": "Veljko Simić",
+          "team": "Sabah",
+          "goals": 1,
+          "assists": 0
+        },
+        "sabah|ivan lepinjica": {
+          "name": "Ivan Lepinjica",
+          "team": "Sabah",
+          "goals": 0,
+          "assists": 1
+        },
+        "sabah|steve solvet": {
+          "name": "Steve Solvet",
+          "team": "Sabah",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|pape gueye": {
+          "name": "Pape Gueye",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|georges mikautadze": {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 1
+        }
+      }
+    },
+    "1635615": {
+      "fixture_id": 1635615,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "AS Roma",
+      "away": "Sporting CP",
+      "players": {}
+    },
+    "1635618": {
+      "fixture_id": 1635618,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Aston Villa",
+      "away": "PSG",
+      "players": {
+        "aston villa|leon goretzka": {
+          "name": "Leon Goretzka",
+          "team": "Aston Villa",
+          "goals": 1,
+          "assists": 0
+        },
+        "aston villa|johan manzambi": {
+          "name": "Johan Manzambi",
+          "team": "Aston Villa",
+          "goals": 0,
+          "assists": 1
+        },
+        "psg|willian pacho": {
+          "name": "Willian Pacho",
+          "team": "PSG",
+          "goals": 1,
+          "assists": 0
+        },
+        "psg|vitinha": {
+          "name": "Vitinha",
+          "team": "PSG",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635626": {
+      "fixture_id": 1635626,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Manchester City",
+      "players": {
+        "barcelona|fermín lópez": {
+          "name": "Fermín López",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester city|erling haaland": {
+          "name": "Erling Haaland",
+          "team": "Manchester City",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|raphael dias belloli": {
+          "name": "Raphael Dias Belloli",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|daniel olmo carvajal": {
+          "name": "Daniel Olmo Carvajal",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635633": {
+      "fixture_id": 1635633,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Bayern München",
+      "away": "Slavia Praha",
+      "players": {
+        "bayern münchen|hiroki ito": {
+          "name": "Hiroki Ito",
+          "team": "Bayern München",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayern münchen|aleksandar pavlović": {
+          "name": "Aleksandar Pavlović",
+          "team": "Bayern München",
+          "goals": 0,
+          "assists": 2
+        },
+        "slavia praha|david jurasek": {
+          "name": "David Jurasek",
+          "team": "Slavia Praha",
+          "goals": 2,
+          "assists": 2
+        },
+        "slavia praha|wiktor nowak": {
+          "name": "Wiktor Nowak",
+          "team": "Slavia Praha",
+          "goals": 0,
+          "assists": 1
+        },
+        "slavia praha|oskar kubiak": {
+          "name": "Oskar Kubiak",
+          "team": "Slavia Praha",
+          "goals": 2,
+          "assists": 0
+        },
+        "slavia praha|michal sadílek": {
+          "name": "Michal Sadílek",
+          "team": "Slavia Praha",
+          "goals": 0,
+          "assists": 1
+        },
+        "bayern münchen|lennart karl": {
+          "name": "Lennart Karl",
+          "team": "Bayern München",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayern münchen|michael olise": {
+          "name": "Michael Olise",
+          "team": "Bayern München",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayern münchen|joshua kimmich": {
+          "name": "Joshua Kimmich",
+          "team": "Bayern München",
+          "goals": 0,
+          "assists": 1
+        },
+        "slavia praha|mubarak suleiman": {
+          "name": "Mubarak Suleiman",
+          "team": "Slavia Praha",
+          "goals": 1,
+          "assists": 0
+        },
+        "slavia praha|emmanuel ayaosi": {
+          "name": "Emmanuel Ayaosi",
+          "team": "Slavia Praha",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635696": {
+      "fixture_id": 1635696,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Manchester United",
+      "away": "RB Leipzig",
+      "players": {
+        "manchester united|mason mount": {
+          "name": "Mason Mount",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester united|joshua zirkzee": {
+          "name": "Joshua Zirkzee",
+          "team": "Manchester United",
+          "goals": 0,
+          "assists": 1
+        },
+        "rb leipzig|ridle baku": {
+          "name": "Ridle Baku",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|brajan gruda": {
+          "name": "Brajan Gruda",
+          "team": "RB Leipzig",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635699": {
+      "fixture_id": 1635699,
+      "date": "2026-12-08T20:00:00+00:00",
+      "home": "Napoli",
+      "away": "Club Brugge",
+      "players": {
+        "napoli|rasmus hojlund": {
+          "name": "Rasmus Hojlund",
+          "team": "Napoli",
+          "goals": 1,
+          "assists": 0
+        },
+        "napoli|noa lang": {
+          "name": "Noa Lang",
+          "team": "Napoli",
+          "goals": 0,
+          "assists": 1
+        },
+        "club brugge|nicolo tresoldi": {
+          "name": "Nicolo Tresoldi",
+          "team": "Club Brugge",
+          "goals": 1,
+          "assists": 0
+        },
+        "club brugge|carlos forbs": {
+          "name": "Carlos Forbs",
+          "team": "Club Brugge",
+          "goals": 0,
+          "assists": 1
+        },
+        "napoli|kevin de bruyne": {
+          "name": "Kevin De Bruyne",
+          "team": "Napoli",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635637": {
+      "fixture_id": 1635637,
+      "date": "2026-12-09T17:45:00+00:00",
+      "home": "Real Betis",
+      "away": "Como",
+      "players": {}
+    },
+    "1635732": {
+      "fixture_id": 1635732,
+      "date": "2026-12-09T17:45:00+00:00",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk",
+      "players": {
+        "shakhtar donetsk|alisson": {
+          "name": "Alisson",
+          "team": "Shakhtar Donetsk",
+          "goals": 1,
+          "assists": 0
+        },
+        "shakhtar donetsk|marlon gomes": {
+          "name": "Marlon Gomes",
+          "team": "Shakhtar Donetsk",
+          "goals": 1,
+          "assists": 1
+        },
+        "shakhtar donetsk|egor nazaryna": {
+          "name": "Egor Nazaryna",
+          "team": "Shakhtar Donetsk",
+          "goals": 0,
+          "assists": 1
+        },
+        "shakhtar donetsk|luca meirelles": {
+          "name": "Luca Meirelles",
+          "team": "Shakhtar Donetsk",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635610": {
+      "fixture_id": 1635610,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "Arsenal",
+      "away": "Real Madrid",
+      "players": {
+        "real madrid|kylian mbappé": {
+          "name": "Kylian Mbappé",
+          "team": "Real Madrid",
+          "goals": 2,
+          "assists": 0
+        },
+        "real madrid|yan diomande": {
+          "name": "Yan Diomande",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 1
+        },
+        "real madrid|eduardo camavinga": {
+          "name": "Eduardo Camavinga",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "arsenal|martin odegaard": {
+          "name": "Martin Odegaard",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|myles lewis-skelly": {
+          "name": "Myles Lewis-Skelly",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|federico valverde": {
+          "name": "Federico Valverde",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "arsenal|viktor gyökeres": {
+          "name": "Viktor Gyökeres",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|declan rice": {
+          "name": "Declan Rice",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|jude bellingham": {
+          "name": "Jude Bellingham",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|dean huijsen": {
+          "name": "Dean Huijsen",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635676": {
+      "fixture_id": 1635676,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "LASK",
+      "away": "Fenerbahce",
+      "players": {
+        "fenerbahce|mattéo guendouzi": {
+          "name": "Mattéo Guendouzi",
+          "team": "Fenerbahce",
+          "goals": 1,
+          "assists": 0
+        },
+        "lask|samuel adeniran": {
+          "name": "Samuel Adeniran",
+          "team": "LASK",
+          "goals": 1,
+          "assists": 0
+        },
+        "lask|robert ljubicic": {
+          "name": "Robert Ljubicic",
+          "team": "LASK",
+          "goals": 0,
+          "assists": 1
+        },
+        "fenerbahce|mason greenwood": {
+          "name": "Mason Greenwood",
+          "team": "Fenerbahce",
+          "goals": 1,
+          "assists": 0
+        },
+        "fenerbahce|archie brown": {
+          "name": "Archie Brown",
+          "team": "Fenerbahce",
+          "goals": 0,
+          "assists": 1
+        },
+        "lask|christoph lang": {
+          "name": "Christoph Lang",
+          "team": "LASK",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635680": {
+      "fixture_id": 1635680,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "Lens",
+      "away": "Bodo/Glimt",
+      "players": {
+        "lens|florian thauvin": {
+          "name": "Florian Thauvin",
+          "team": "Lens",
+          "goals": 2,
+          "assists": 2
+        },
+        "lens|florian sotoca": {
+          "name": "Florian Sotoca",
+          "team": "Lens",
+          "goals": 0,
+          "assists": 1
+        },
+        "lens|franjo ivanovic": {
+          "name": "Franjo Ivanovic",
+          "team": "Lens",
+          "goals": 1,
+          "assists": 0
+        },
+        "lens|andrija bulatović": {
+          "name": "Andrija Bulatović",
+          "team": "Lens",
+          "goals": 1,
+          "assists": 0
+        },
+        "lens|matthieu marc udol": {
+          "name": "Matthieu Marc Udol",
+          "team": "Lens",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635687": {
+      "fixture_id": 1635687,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "Liverpool",
+      "away": "Porto",
+      "players": {
+        "liverpool|florian wirtz": {
+          "name": "Florian Wirtz",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|bradley barcola": {
+          "name": "Bradley Barcola",
+          "team": "Liverpool",
+          "goals": 0,
+          "assists": 1
+        },
+        "porto|eduardo gabriel aquino cossa": {
+          "name": "Eduardo Gabriel Aquino Cossa",
+          "team": "Porto",
+          "goals": 1,
+          "assists": 0
+        },
+        "porto|borja sainz": {
+          "name": "Borja Sainz",
+          "team": "Porto",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635706": {
+      "fixture_id": 1635706,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "PSV Eindhoven",
+      "away": "Atletico Madrid",
+      "players": {
+        "atletico madrid|alejandro grimaldo": {
+          "name": "Alejandro Grimaldo",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "psv eindhoven|ricardo pepi": {
+          "name": "Ricardo Pepi",
+          "team": "PSV Eindhoven",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1635740": {
+      "fixture_id": 1635740,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "VfB Stuttgart",
+      "away": "Lille",
+      "players": {
+        "lille|ayase ueda": {
+          "name": "Ayase Ueda",
+          "team": "Lille",
+          "goals": 1,
+          "assists": 0
+        },
+        "lille|soriba diaoune": {
+          "name": "Soriba Diaoune",
+          "team": "Lille",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1635650": {
+      "fixture_id": 1635650,
+      "date": "2026-12-09T20:00:00+00:00",
+      "home": "Borussia Dortmund",
+      "away": "Inter",
+      "players": {
+        "inter|federico dimarco": {
+          "name": "Federico Dimarco",
+          "team": "Inter",
+          "goals": 1,
+          "assists": 0
+        },
+        "inter|lautaro martínez": {
+          "name": "Lautaro Martínez",
+          "team": "Inter",
+          "goals": 0,
+          "assists": 1
+        },
+        "borussia dortmund|serhou guirassy": {
+          "name": "Serhou Guirassy",
+          "team": "Borussia Dortmund",
+          "goals": 1,
+          "assists": 0
+        },
+        "borussia dortmund|maximilian beier": {
+          "name": "Maximilian Beier",
+          "team": "Borussia Dortmund",
+          "goals": 1,
+          "assists": 0
+        },
+        "borussia dortmund|fábio silva": {
+          "name": "Fábio Silva",
+          "team": "Borussia Dortmund",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }

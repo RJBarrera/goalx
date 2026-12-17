@@ -735,6 +735,387 @@
           "assists": 1
         }
       }
+    },
+    "1550951": {
+      "fixture_id": 1550951,
+      "date": "2026-11-14T23:00:00+00:00",
+      "home": "Club Queretaro",
+      "away": "Monterrey",
+      "players": {
+        "monterrey|diego rossi": {
+          "name": "Diego Rossi",
+          "team": "Monterrey",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1551039": {
+      "fixture_id": 1551039,
+      "date": "2026-11-21T01:00:00+00:00",
+      "home": "Puebla",
+      "away": "Atletico San Luis",
+      "players": {
+        "puebla|mathías adrián tomás borges": {
+          "name": "Mathías Adrián Tomás Borges",
+          "team": "Puebla",
+          "goals": 1,
+          "assists": 0
+        },
+        "puebla|kevin velasco": {
+          "name": "Kevin Velasco",
+          "team": "Puebla",
+          "goals": 0,
+          "assists": 1
+        },
+        "atletico san luis|felipe mora": {
+          "name": "Felipe Mora",
+          "team": "Atletico San Luis",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico san luis|anderson duarte": {
+          "name": "Anderson Duarte",
+          "team": "Atletico San Luis",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1551040": {
+      "fixture_id": 1551040,
+      "date": "2026-11-21T03:00:00+00:00",
+      "home": "FC Juarez",
+      "away": "Atlas",
+      "players": {
+        "atlas|víctor ríos": {
+          "name": "Víctor Ríos",
+          "team": "Atlas",
+          "goals": 1,
+          "assists": 0
+        },
+        "atlas|kevin zenon": {
+          "name": "Kevin Zenon",
+          "team": "Atlas",
+          "goals": 0,
+          "assists": 2
+        },
+        "fc juarez|oscar estupiñan": {
+          "name": "Oscar Estupiñan",
+          "team": "FC Juarez",
+          "goals": 1,
+          "assists": 0
+        },
+        "fc juarez|guilherme castilho": {
+          "name": "Guilherme Castilho",
+          "team": "FC Juarez",
+          "goals": 0,
+          "assists": 2
+        },
+        "fc juarez|luca dupuy": {
+          "name": "Luca Dupuy",
+          "team": "FC Juarez",
+          "goals": 1,
+          "assists": 0
+        },
+        "atlas|juan sánchez": {
+          "name": "Juan Sánchez",
+          "team": "Atlas",
+          "goals": 1,
+          "assists": 0
+        },
+        "atlas|luís andré leite esteves": {
+          "name": "Luís André Leite Esteves",
+          "team": "Atlas",
+          "goals": 0,
+          "assists": 1
+        },
+        "atlas|elías montiel": {
+          "name": "Elías Montiel",
+          "team": "Atlas",
+          "goals": 1,
+          "assists": 0
+        },
+        "fc juarez|josé luis rodríguez": {
+          "name": "José Luis Rodríguez",
+          "team": "FC Juarez",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1551038": {
+      "fixture_id": 1551038,
+      "date": "2026-11-21T03:10:00+00:00",
+      "home": "Club Tijuana",
+      "away": "Atlante",
+      "players": {
+        "club tijuana|gilberto mora": {
+          "name": "Gilberto Mora",
+          "team": "Club Tijuana",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1551041": {
+      "fixture_id": 1551041,
+      "date": "2026-11-21T22:50:00+00:00",
+      "home": "CF Pachuca",
+      "away": "Toluca",
+      "players": {
+        "cf pachuca|alan bautista": {
+          "name": "Alan Bautista",
+          "team": "CF Pachuca",
+          "goals": 1,
+          "assists": 0
+        },
+        "cf pachuca|salomón rondón": {
+          "name": "Salomón Rondón",
+          "team": "CF Pachuca",
+          "goals": 1,
+          "assists": 1
+        }
+      }
+    },
+    "1551042": {
+      "fixture_id": 1551042,
+      "date": "2026-11-21T23:00:00+00:00",
+      "home": "Santos Laguna",
+      "away": "Leon",
+      "players": {
+        "santos laguna|ramiro sordo": {
+          "name": "Ramiro Sordo",
+          "team": "Santos Laguna",
+          "goals": 1,
+          "assists": 0
+        },
+        "leon|ismael díaz": {
+          "name": "Ismael Díaz",
+          "team": "Leon",
+          "goals": 1,
+          "assists": 0
+        },
+        "leon|daniel arcila": {
+          "name": "Daniel Arcila",
+          "team": "Leon",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1551043": {
+      "fixture_id": 1551043,
+      "date": "2026-11-22T01:00:00+00:00",
+      "home": "U.N.A.M. - Pumas",
+      "away": "Monterrey",
+      "players": {
+        "monterrey|lucas orellano": {
+          "name": "Lucas Orellano",
+          "team": "Monterrey",
+          "goals": 2,
+          "assists": 0
+        },
+        "monterrey|orbelín pineda": {
+          "name": "Orbelín Pineda",
+          "team": "Monterrey",
+          "goals": 0,
+          "assists": 1
+        },
+        "monterrey|óliver torres": {
+          "name": "Óliver Torres",
+          "team": "Monterrey",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1551044": {
+      "fixture_id": 1551044,
+      "date": "2026-11-22T03:00:00+00:00",
+      "home": "Tigres UANL",
+      "away": "Club America",
+      "players": {
+        "tigres uanl|juan brunetta": {
+          "name": "Juan Brunetta",
+          "team": "Tigres UANL",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1551045": {
+      "fixture_id": 1551045,
+      "date": "2026-11-22T23:07:00+00:00",
+      "home": "Guadalajara Chivas",
+      "away": "Cruz Azul",
+      "players": {
+        "guadalajara chivas|efrain alvarez": {
+          "name": "Efrain Alvarez",
+          "team": "Guadalajara Chivas",
+          "goals": 1,
+          "assists": 0
+        },
+        "guadalajara chivas|richard ledezma": {
+          "name": "Richard Ledezma",
+          "team": "Guadalajara Chivas",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1551046": {
+      "fixture_id": 1551046,
+      "date": "2026-11-23T01:10:00+00:00",
+      "home": "Club Queretaro",
+      "away": "Necaxa",
+      "players": {
+        "club queretaro|ali ávila": {
+          "name": "Ali Ávila",
+          "team": "Club Queretaro",
+          "goals": 1,
+          "assists": 0
+        },
+        "club queretaro|mateo coronel": {
+          "name": "Mateo Coronel",
+          "team": "Club Queretaro",
+          "goals": 0,
+          "assists": 1
+        },
+        "necaxa|miguel rodriguez": {
+          "name": "Miguel Rodriguez",
+          "team": "Necaxa",
+          "goals": 1,
+          "assists": 0
+        },
+        "necaxa|diego ochoa": {
+          "name": "Diego Ochoa",
+          "team": "Necaxa",
+          "goals": 0,
+          "assists": 1
+        },
+        "club queretaro|enzo giménez": {
+          "name": "Enzo Giménez",
+          "team": "Club Queretaro",
+          "goals": 1,
+          "assists": 0
+        },
+        "club queretaro|carlo garcia": {
+          "name": "Carlo Garcia",
+          "team": "Club Queretaro",
+          "goals": 0,
+          "assists": 1
+        },
+        "necaxa|julián carranza": {
+          "name": "Julián Carranza",
+          "team": "Necaxa",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1653454": {
+      "fixture_id": 1653454,
+      "date": "2026-12-03T02:00:00+00:00",
+      "home": "Toluca",
+      "away": "Cruz Azul",
+      "players": {
+        "toluca|joão paulo dias fernandes": {
+          "name": "João Paulo Dias Fernandes",
+          "team": "Toluca",
+          "goals": 1,
+          "assists": 1
+        },
+        "toluca|nicolás castro": {
+          "name": "Nicolás Castro",
+          "team": "Toluca",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|nicolás ibañez": {
+          "name": "Nicolás Ibañez",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|andrés montaño": {
+          "name": "Andrés Montaño",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1653453": {
+      "fixture_id": 1653453,
+      "date": "2026-12-04T03:00:00+00:00",
+      "home": "Monterrey",
+      "away": "Guadalajara Chivas",
+      "players": {}
+    },
+    "1653455": {
+      "fixture_id": 1653455,
+      "date": "2026-12-06T03:00:00+00:00",
+      "home": "Cruz Azul",
+      "away": "Toluca",
+      "players": {
+        "cruz azul|gabriel fernández": {
+          "name": "Gabriel Fernández",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|carlos rotondi": {
+          "name": "Carlos Rotondi",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        },
+        "cruz azul|josé paradela": {
+          "name": "José Paradela",
+          "team": "Cruz Azul",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul|carlos rodriguez": {
+          "name": "Carlos Rodriguez",
+          "team": "Cruz Azul",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1653456": {
+      "fixture_id": 1653456,
+      "date": "2026-12-07T02:07:00+00:00",
+      "home": "Guadalajara Chivas",
+      "away": "Monterrey",
+      "players": {
+        "monterrey|stefan medina": {
+          "name": "Stefan Medina",
+          "team": "Monterrey",
+          "goals": 1,
+          "assists": 0
+        },
+        "monterrey|lucas orellano": {
+          "name": "Lucas Orellano",
+          "team": "Monterrey",
+          "goals": 0,
+          "assists": 1
+        },
+        "guadalajara chivas|jose castillo": {
+          "name": "Jose Castillo",
+          "team": "Guadalajara Chivas",
+          "goals": 1,
+          "assists": 0
+        },
+        "guadalajara chivas|ángel sepúlveda": {
+          "name": "Ángel Sepúlveda",
+          "team": "Guadalajara Chivas",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }

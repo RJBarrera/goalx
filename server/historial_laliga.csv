@@ -1628,3 +1628,56 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1570437,2026-11-01 17:30:00+00:00,Luis Bestard,Elche,Valencia,0,1,6,2,8,3,2,5,3,3,13,2,16,5
 1570433,2026-11-01 20:00:00+00:00,Alejandro Hernández,Athletic Club,Real Sociedad,2,1,5,8,13,2,3,5,3,5,10,9,13,14
 1570436,2026-11-02 20:00:00+00:00,Jon Ander González,Deportivo La Coruna,Osasuna,2,1,8,2,10,0,4,4,7,2,11,9,18,11
+1570450,2026-11-06 20:00:00+00:00,Luis Bestard,Sevilla,Alaves,0,0,5,4,9,1,3,4,3,2,10,7,13,9
+1570447,2026-11-07 13:00:00+00:00,Isidro Díaz de Mera,Malaga,Racing Santander,1,2,6,3,9,6,2,8,8,7,8,14,16,21
+1570446,2026-11-07 15:15:00+00:00,Alejandro Quintero,Espanyol,Deportivo La Coruna,0,0,9,5,14,4,4,8,4,1,7,4,11,5
+1570448,2026-11-07 17:30:00+00:00,Miguel Sesma,Osasuna,Athletic Club,1,1,6,4,10,3,1,4,5,4,12,12,17,16
+1570451,2026-11-07 20:00:00+00:00,Francisco Hernández,Valencia,Real Madrid,0,3,2,5,7,6,3,9,2,11,2,8,4,19
+1570445,2026-11-08 13:00:00+00:00,César Soto,Elche,Real Betis,0,2,9,8,17,4,0,4,1,9,12,9,13,18
+1570449,2026-11-08 15:15:00+00:00,Juan Martínez,Real Sociedad,Rayo Vallecano,1,0,7,6,13,2,2,4,3,3,14,8,17,11
+1570452,2026-11-08 17:30:00+00:00,Carlos Muñiz,Villarreal,Getafe,2,0,9,4,13,2,2,4,7,1,15,8,22,9
+1570444,2026-11-08 17:30:00+00:00,Miguel Ortiz,Celta Vigo,Levante,0,0,6,1,7,1,2,3,8,0,15,6,23,6
+1570443,2026-11-08 20:00:00+00:00,Javier Alberola,Atletico Madrid,Barcelona,1,2,4,2,6,4,1,5,4,4,5,15,9,19
+1570454,2026-11-20 20:00:00+00:00,Mateo Busquets,Athletic Club,Espanyol,0,1,9,2,11,3,1,4,6,3,11,3,17,6
+1570453,2026-11-21 13:00:00+00:00,Víctor García,Alaves,Deportivo La Coruna,3,1,8,2,10,4,4,8,8,2,13,5,21,7
+1570460,2026-11-21 15:15:00+00:00,José Munuera,Rayo Vallecano,Valencia,0,1,8,5,13,2,1,3,5,2,16,9,21,11
+1570462,2026-11-21 17:30:00+00:00,José Sánchez,Sevilla,Real Betis,1,1,7,2,9,7,4,11,6,3,19,3,25,6
+1570461,2026-11-21 20:00:00+00:00,Adrián Cordero,Real Madrid,Celta Vigo,2,1,8,3,11,1,2,3,7,4,17,4,24,8
+1570455,2026-11-22 13:00:00+00:00,Alejandro Hernández,Barcelona,Villarreal,3,2,10,0,10,4,6,10,9,2,21,2,30,4
+1570459,2026-11-22 15:15:00+00:00,Manuel Jesús Orellana,Racing Santander,Real Sociedad,3,2,7,14,21,2,2,4,8,7,4,24,12,31
+1570458,2026-11-22 17:30:00+00:00,Ricardo De Burgos,Osasuna,Malaga,1,0,4,1,5,4,0,4,2,0,9,5,11,5
+1570456,2026-11-22 20:00:00+00:00,Jesús Gil,Getafe,Atletico Madrid,0,3,2,7,9,4,2,6,1,10,10,10,11,20
+1570457,2026-11-23 20:00:00+00:00,Francisco Hernández,Levante,Elche,1,1,5,1,6,4,1,5,2,2,16,2,18,4
+1570468,2026-11-27 20:00:00+00:00,Miguel Sesma,Levante,Racing Santander,1,3,9,5,14,2,2,4,3,8,20,7,23,15
+1570463,2026-11-28 13:00:00+00:00,Luis Bestard,Real Betis,Rayo Vallecano,0,1,9,2,11,4,2,6,5,4,9,9,14,13
+1570469,2026-11-28 15:15:00+00:00,Miguel Ortiz,Malaga,Athletic Club,3,4,9,5,14,1,3,4,5,8,13,7,18,15
+1570466,2026-11-28 17:30:00+00:00,Alejandro Quintero,Elche,Atletico Madrid,2,3,5,1,6,3,3,6,5,4,5,10,10,14
+1570470,2026-11-28 20:00:00+00:00,César Soto,Real Madrid,Alaves,1,2,13,1,14,4,3,7,7,2,17,6,24,8
+1570472,2026-11-29 13:00:00+00:00,Javier Alberola,Valencia,Osasuna,1,1,6,5,11,3,2,5,3,5,10,8,13,13
+1570465,2026-11-29 15:15:00+00:00,Isidro Díaz de Mera,Deportivo La Coruna,Barcelona,1,5,4,8,12,1,2,3,5,12,2,11,7,23
+1570464,2026-11-29 17:30:00+00:00,Jon Ander González,Celta Vigo,Villarreal,1,2,3,2,5,1,6,7,3,2,8,3,11,5
+1570471,2026-11-29 20:00:00+00:00,Carlos Muñiz,Real Sociedad,Sevilla,2,4,2,3,5,1,4,5,9,7,11,2,20,9
+1570467,2026-11-30 20:00:00+00:00,Juan Martínez,Espanyol,Getafe,0,0,4,3,7,2,3,5,3,3,9,9,12,12
+1570561,2026-12-02 18:00:00+00:00,José Sánchez,Real Sociedad,Real Madrid,0,4,4,12,16,3,1,4,3,9,5,7,8,16
+1570555,2026-12-02 20:30:00+00:00,José Munuera,Barcelona,Atletico Madrid,2,1,5,7,12,3,1,4,7,5,6,5,13,10
+1570473,2026-12-04 20:00:00+00:00,Alejandro Hernández,Alaves,Espanyol,2,2,9,7,16,4,4,8,5,4,14,11,19,15
+1570479,2026-12-05 13:00:00+00:00,Ricardo De Burgos,Racing Santander,Deportivo La Coruna,1,2,7,11,18,1,2,3,6,5,15,8,21,13
+1570480,2026-12-05 15:15:00+00:00,Jesús Gil,Rayo Vallecano,Levante,2,1,10,6,16,2,0,2,7,4,17,10,24,14
+1570482,2026-12-05 17:30:00+00:00,José Munuera,Villarreal,Real Sociedad,3,1,8,6,14,1,1,2,7,2,12,10,19,12
+1570476,2026-12-05 20:00:00+00:00,José Sánchez,Barcelona,Celta Vigo,4,1,2,3,5,1,5,6,6,5,15,3,21,8
+1570478,2026-12-06 13:00:00+00:00,Mateo Busquets,Osasuna,Elche,2,0,1,11,12,1,1,2,4,4,7,11,11,15
+1570474,2026-12-06 15:15:00+00:00,Víctor García,Athletic Club,Real Madrid,1,1,8,4,12,6,4,10,5,3,13,6,18,9
+1570477,2026-12-06 17:30:00+00:00,Manuel Jesús Orellana,Getafe,Valencia,0,3,6,1,7,4,1,5,4,3,15,2,19,5
+1570475,2026-12-06 20:00:00+00:00,Adrián Cordero,Atletico Madrid,Real Betis,5,6,8,3,11,0,2,2,7,9,8,4,15,13
+1570481,2026-12-07 20:00:00+00:00,Francisco Hernández,Sevilla,Malaga,6,1,5,4,9,2,3,5,9,1,8,8,17,9
+1570410,2026-12-09 19:00:00+00:00,José Sánchez,Rayo Vallecano,Athletic Club,0,5,3,7,10,1,2,3,6,6,9,3,15,9
+1570486,2026-12-11 20:00:00+00:00,Jon Ander González,Elche,Sevilla,0,0,6,1,7,2,1,3,2,3,12,6,14,9
+1570488,2026-12-12 13:00:00+00:00,Mateo Busquets,Levante,Alaves,3,3,2,2,4,6,4,10,5,4,10,5,15,9
+1570492,2026-12-12 15:15:00+00:00,Javier Alberola,Villarreal,Rayo Vallecano,2,0,9,5,14,2,4,6,7,2,16,11,23,13
+1570489,2026-12-12 17:30:00+00:00,Miguel Sesma,Malaga,Barcelona,0,6,2,5,7,4,0,4,2,12,5,9,7,21
+1570484,2026-12-12 20:00:00+00:00,Miguel Ortiz Arias,Real Betis,Racing Santander,1,1,7,2,9,0,1,1,6,4,17,4,23,8
+1570483,2026-12-13 13:00:00+00:00,Isidro Díaz de Mera,Atletico Madrid,Valencia,2,2,3,2,5,3,3,6,2,3,10,1,12,4
+1570485,2026-12-13 15:15:00+00:00,Carlos Muñiz,Deportivo La Coruna,Athletic Club,1,1,2,8,10,2,1,3,1,4,3,21,4,25
+1570491,2026-12-13 17:30:00+00:00,Luis Bestard,Real Sociedad,Getafe,2,0,10,3,13,5,5,10,5,3,8,9,13,12
+1570490,2026-12-13 20:00:00+00:00,Alejandro Quintero,Real Madrid,Osasuna,5,0,10,0,10,1,2,3,10,0,19,7,29,7
+1570487,2026-12-14 20:00:00+00:00,César Soto,Espanyol,Celta Vigo,1,1,11,7,18,2,5,7,6,4,15,9,21,13

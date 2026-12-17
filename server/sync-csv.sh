@@ -4,6 +4,22 @@ echo "=========================================="
 echo "    VERIFICADOR Y SINCRONIZADOR DE CSVs    "
 echo "=========================================="
 
+# Variable global para sincronizar todo sin preguntar de nuevo
+SYNC_ALL=false
+
+# Permitir activar modo automático desde argumentos (ej. ./script.sh -t o --all)
+if [[ "$1" == "-t" || "$1" == "--all" || "$1" == "-y" ]]; then
+    SYNC_ALL=true
+    echo "Modo automático activado por argumento: se sincronizarán todos los archivos."
+else
+    echo ""
+    read -r -p "¿Modo de ejecución? [Enter = Uno por uno | t = Sincronizar TODOS de una vez]: " init_mode
+    if [[ "$init_mode" =~ ^[tT]$ ]]; then
+        SYNC_ALL=true
+        echo "  -> Modo automático activado: procesando todos los CSVs..."
+    fi
+fi
+
 # Agrega o modifica ligas: nombre|origen|destino
 DATASETS=(
     "LIGA MX|/app/server/historial_ligamx_2023.csv|/data/historial_ligamx_2023.csv"
@@ -37,31 +53,39 @@ sync_dataset() {
     echo "  -> Versión App (GitHub): $(wc -l < "$source") saltos de línea"
 
     if [ -f "$destination" ]; then
-    echo "  -> Versión Railway (/data): $(wc -l < "$destination") saltos de línea"
+        echo "  -> Versión Railway (/data): $(wc -l < "$destination") saltos de línea"
         if cmp -s "$source" "$destination"; then
             echo "  -> Los archivos son idénticos."
         else
-        compare_status=$?
-        if [ "$compare_status" -eq 1 ]; then
-            echo "  -> Los archivos tienen diferencias."
-        else
-            echo "  -> ERROR: No se pudieron comparar los archivos."
-            return 1
-        fi
+            compare_status=$?
+            if [ "$compare_status" -eq 1 ]; then
+                echo "  -> Los archivos tienen diferencias."
+            else
+                echo "  -> ERROR: No se pudieron comparar los archivos."
+                return 1
+            fi
         fi
     else
         echo "  -> No existe aún en /data ($destination)"
     fi
 
-    if ! read -r -p "¿Deseas copiar/homologar $name de GitHub a Railway? (s/n): " response; then
-        echo ""
-        echo "  -> No se recibió respuesta; se omite."
-        return 0
-    fi
+    # Si SYNC_ALL no está activo, pregunta con opción 't' para activar todo el resto
+    if [ "$SYNC_ALL" = false ]; then
+        if ! read -r -p "¿Deseas copiar/homologar $name de GitHub a Railway? (s = sí / n = no / t = todos): " response; then
+            echo ""
+            echo "  -> No se recibió respuesta; se omite."
+            return 0
+        fi
 
-    if [[ ! "$response" =~ ^[sS]$ ]]; then
-        echo "  -> Omitido."
-        return 0
+        if [[ "$response" =~ ^[tT]$ ]]; then
+            SYNC_ALL=true
+            echo "  -> Sincronizando este y todos los restantes automáticamente..."
+        elif [[ ! "$response" =~ ^[sS]$ ]]; then
+            echo "  -> Omitido."
+            return 0
+        fi
+    else
+        echo "  -> Copiando automáticamente (modo TODOS)..."
     fi
 
     if ! mkdir -p "$(dirname "$destination")"; then
