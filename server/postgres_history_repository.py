@@ -93,6 +93,25 @@ class PostgresHistoryRepository:
             raise RuntimeError(
                 f"Tabla {self.label} inexistente o sin columnas: {', '.join(missing)}"
             )
+        with self._connect() as conn, conn.cursor() as cur:
+            cur.execute(
+                "SELECT EXISTS ("
+                "SELECT 1 FROM pg_index i "
+                "JOIN pg_class t ON t.oid=i.indrelid "
+                "JOIN pg_namespace n ON n.oid=t.relnamespace "
+                "WHERE n.nspname=%s AND t.relname=%s "
+                "AND i.indisunique AND i.indisvalid AND i.indimmediate "
+                "AND i.indpred IS NULL AND i.indnkeyatts=1 "
+                "AND pg_get_indexdef(i.indexrelid, 1, true)='fixture_id'"
+                ")",
+                (self.schema, self.table),
+            )
+            has_unique_fixture_id = cur.fetchone()[0]
+        if not has_unique_fixture_id:
+            raise RuntimeError(
+                f"Tabla {self.label} requiere un índice único sobre fixture_id "
+                "para guardar partidos sin duplicados."
+            )
 
     def load_history(self):
         query = self.sql.SQL(

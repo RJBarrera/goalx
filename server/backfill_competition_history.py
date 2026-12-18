@@ -762,8 +762,13 @@ def backfill(
 
     runtime_path = history_service.history_path
     seed_path = history_service.seed_history_path
+    postgres_mode = history_service.history_backend == "postgres"
 
-    existing = _load_existing(runtime_path)
+    existing = (
+        history_service.load_history()
+        if postgres_mode
+        else _load_existing(runtime_path)
+    )
     existing_ids = _fixture_ids(existing)
     existing_signatures = _existing_signatures(existing)
 
@@ -960,6 +965,37 @@ def backfill(
             print("   ↩️ Fixture ya existente. Se omite.")
             continue
 
+        if postgres_mode:
+            try:
+                final_fixture_id = int(str(final_fixture_id).strip())
+            except (TypeError, ValueError):
+                summary["pending"] += 1
+                pending.append(
+                    {
+                        "sportsdb_event_id": event_id,
+                        "api_football_fixture_id": api_fixture_id,
+                        "home": home,
+                        "away": away,
+                        "reason": "PostgreSQL requiere un fixture_id numérico.",
+                    }
+                )
+                print("   ⏳ Queda pendiente: fixture_id no numérico para PostgreSQL.")
+                continue
+
+            if final_fixture_id <= 0:
+                summary["pending"] += 1
+                pending.append(
+                    {
+                        "sportsdb_event_id": event_id,
+                        "api_football_fixture_id": api_fixture_id,
+                        "home": home,
+                        "away": away,
+                        "reason": "PostgreSQL requiere un fixture_id positivo.",
+                    }
+                )
+                print("   ⏳ Queda pendiente: fixture_id inválido para PostgreSQL.")
+                continue
+
         row = _build_row(
             event=event,
             stats=stats,
@@ -994,75 +1030,92 @@ def backfill(
         print(f"   💾 Registro preparado ({source}).")
 
     if rows:
-        new_df = pd.DataFrame(
-            rows,
-            columns=HISTORY_COLUMNS,
-        )
+        if postgres_mode:
+            inserted = sum(
+                history_service.postgres_repository.insert_finished_match(row)
+                for row in rows
+            )
+            summary["duplicates"] += len(rows) - inserted
 
-        final_df = pd.concat(
-            [existing, new_df],
-            ignore_index=True,
-        )
+            if inserted:
+                history_service.mark_dataset_dirty()
 
-        # El fixture_id puede provenir de dos proveedores.
-        # La firma fecha+equipos evita duplicados aunque cambie el ID.
-        final_df["_signature"] = final_df.apply(
-            lambda row: "|".join(
-                _event_signature(
-                    row.get("date"),
-                    row.get("home_team"),
-                    row.get("away_team"),
-                )
-            ),
-            axis=1,
-        )
+            total_records = history_service.postgres_repository.revision()[0]
+            print(
+                f"\n✅ Se agregaron {inserted} partidos a PostgreSQL. "
+                f"Total actual: {total_records}."
+            )
+            print(f"🗄️ Tabla: {history_service.postgres_repository.label}")
+        else:
+            new_df = pd.DataFrame(
+                rows,
+                columns=HISTORY_COLUMNS,
+            )
 
-        final_df = final_df.drop_duplicates(
-            subset=["_signature"],
-            keep="last",
-        ).drop(columns=["_signature"])
+            final_df = pd.concat(
+                [existing, new_df],
+                ignore_index=True,
+            )
 
-        final_df["date"] = pd.to_datetime(
-            final_df["date"],
-            errors="coerce",
-            utc=True,
-        )
+            # El fixture_id puede provenir de dos proveedores.
+            # La firma fecha+equipos evita duplicados aunque cambie el ID.
+            final_df["_signature"] = final_df.apply(
+                lambda row: "|".join(
+                    _event_signature(
+                        row.get("date"),
+                        row.get("home_team"),
+                        row.get("away_team"),
+                    )
+                ),
+                axis=1,
+            )
 
-        final_df = final_df.sort_values("date")
+            final_df = final_df.drop_duplicates(
+                subset=["_signature"],
+                keep="last",
+            ).drop(columns=["_signature"])
 
-        final_df["date"] = final_df["date"].apply(
-            lambda value: (value.isoformat() if pd.notna(value) else "")
-        )
+            final_df["date"] = pd.to_datetime(
+                final_df["date"],
+                errors="coerce",
+                utc=True,
+            )
 
-        runtime_path.parent.mkdir(
-            parents=True,
-            exist_ok=True,
-        )
+            final_df = final_df.sort_values("date")
 
-        final_df.to_csv(
-            runtime_path,
-            index=False,
-        )
+            final_df["date"] = final_df["date"].apply(
+                lambda value: (value.isoformat() if pd.notna(value) else "")
+            )
 
-        if seed_path.resolve() != runtime_path.resolve():
-            seed_path.parent.mkdir(
+            runtime_path.parent.mkdir(
                 parents=True,
                 exist_ok=True,
             )
 
             final_df.to_csv(
-                seed_path,
+                runtime_path,
                 index=False,
             )
 
-        history_service.mark_dataset_dirty()
+            if seed_path.resolve() != runtime_path.resolve():
+                seed_path.parent.mkdir(
+                    parents=True,
+                    exist_ok=True,
+                )
 
-        print(
-            f"\n✅ Se agregaron {len(rows)} partidos. "
-            f"Total actual: {len(final_df)}."
-        )
-        print(f"📂 Runtime: {runtime_path}")
-        print(f"📦 Seed: {seed_path}")
+                final_df.to_csv(
+                    seed_path,
+                    index=False,
+                )
+
+            history_service.mark_dataset_dirty()
+
+            print(
+                f"\n✅ Se agregaron {len(rows)} partidos. "
+                f"Total actual: {len(final_df)}."
+            )
+            print(f"📂 Runtime: {runtime_path}")
+            print(f"📦 Seed: {seed_path}")
 
     else:
         print("\nℹ️ No se agregaron nuevos registros.")

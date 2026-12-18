@@ -152,6 +152,13 @@ class CompetitionManager:
 
         return stat.st_mtime_ns, stat.st_size
 
+    @classmethod
+    def _history_revision(cls, history_service):
+        revision = history_service.get_history_revision()
+        if revision is not None:
+            return revision
+        return cls._history_file_signature(history_service.history_path)
+
     def _load_cross_competition_form(self, target_competition):
         target_group = target_competition.get("team_context_group", "men")
         history_frames = []
@@ -167,18 +174,11 @@ class CompetitionManager:
                 continue
 
             source_runtime = self.get_runtime(competition_id)
-            history_path = source_runtime.history_service.history_path
-            signature = self._history_file_signature(history_path)
-            history_sources.append((competition_id, history_path, signature))
+            history_service = source_runtime.history_service
+            revision = self._history_revision(history_service)
+            history_sources.append((competition_id, history_service, revision))
 
-            if signature is None:
-                print(
-                    "⚠️ No se encontró el histórico complementario de "
-                    f"{competition['name']}: {history_path}"
-                )
-                continue
-
-            source_df = pd.read_csv(history_path)
+            source_df = history_service.load_history()
             required = {
                 "date",
                 "home_team",
@@ -220,10 +220,10 @@ class CompetitionManager:
         return CrossCompetitionForm(history), history_sources
 
     def _cross_competition_history_changed(self, runtime):
-        for _, history_path, previous_signature in (
+        for _, history_service, previous_revision in (
             runtime.cross_competition_history_sources
         ):
-            if self._history_file_signature(history_path) != previous_signature:
+            if self._history_revision(history_service) != previous_revision:
                 return True
 
         return False
@@ -343,7 +343,9 @@ class CompetitionManager:
                     f"Faltan {missing_records}."
                 )
                 runtime.initialized = True
-                runtime.history_service.mark_models_clean()
+                runtime.history_service.mark_models_clean(
+                    expected_revision=revision_before_training
+                )
 
                 print(
                     "🟡 MOTOR EN ESPERA:",
@@ -499,7 +501,9 @@ class CompetitionManager:
             )
             runtime.initialized = True
 
-            runtime.history_service.mark_models_clean()
+            runtime.history_service.mark_models_clean(
+                expected_revision=revision_before_training
+            )
 
             print(f"🟢 MOTOR {runtime.competition['name']} LISTO\n")
 

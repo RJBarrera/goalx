@@ -148,7 +148,9 @@ class MatchHistoryService:
 
         # Cambiamos el consumo de CSV a PostgreSQL
         # Selector reversible: csv (anterior) o postgres (Railway).
-        self.history_backend = os.getenv("GOALX_HISTORY_BACKEND", "csv").strip().lower()
+        self.history_backend = (
+            os.getenv("GOALX_HISTORY_BACKEND", "postgres").strip().lower()
+        )
         if self.history_backend not in {"csv", "postgres"}:
             raise ValueError("GOALX_HISTORY_BACKEND debe ser csv o postgres")
         self.postgres_repository = None

@@ -122,8 +122,9 @@ modelos del servidor para conocer contratos y permisos exactos.
   características y modelos, incluidos Dixon-Coles y XGBoost.
 - `match_history_service.py`, `dataset_sync_service.py` y
   `postgres_history_repository.py` gestionan históricos, sincronización y
-  persistencia. `GOALX_HISTORY_BACKEND` selecciona CSV o PostgreSQL; CSV es el
-  predeterminado. PostgreSQL requiere conexión y esquema adecuados.
+  persistencia. PostgreSQL es el backend predeterminado; `GOALX_HISTORY_BACKEND=csv`
+  conserva la alternativa para rollback. PostgreSQL requiere conexión, esquema,
+  columnas y un índice único sobre `fixture_id` en cada tabla.
 - `live_service.py` integra datos de partidos en vivo; `sportsdb_service.py`
   utiliza TheSportsDB; `live_intelligence.py` y `live_ai.py` apoyan el análisis
   en vivo, con integración opcional de OpenAI.
@@ -132,8 +133,10 @@ modelos del servidor para conocer contratos y permisos exactos.
   heredadas como carpetas bajo `server/data/`; no intercambiarlos sin revisar
   la configuración y los servicios.
 - `backfill_competition_history.py` y `verificar_postgres.py` son utilidades
-  para históricos y PostgreSQL. No ejecutarlas sobre datos reales sin conocer
-  su efecto.
+  para históricos y PostgreSQL. El backfill escribe directamente en PostgreSQL
+  cuando ese backend está seleccionado; si un evento no tiene un `fixture_id`
+  numérico, queda pendiente en vez de escribirlo a un CSV ajeno a la BD. No
+  ejecutar estas utilidades sobre datos reales sin conocer su efecto.
 
 El registro manual administrativo usa la sesión de administrador y escribe
 en PostgreSQL para la competición seleccionada, sin modificar los CSV. La
