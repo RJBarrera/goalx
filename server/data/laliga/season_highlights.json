@@ -1,4 +1,1119 @@
 {
   "version": 1,
-  "fixtures": {}
+  "fixtures": {
+    "1570442": {
+      "fixture_id": 1570442,
+      "date": "2026-10-30T20:00:00+00:00",
+      "home": "Villarreal",
+      "away": "Espanyol",
+      "players": {
+        "espanyol|leandro cabrera": {
+          "name": "Leandro Cabrera",
+          "team": "Espanyol",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|bryan zaragoza": {
+          "name": "Bryan Zaragoza",
+          "team": "Espanyol",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570454": {
+      "fixture_id": 1570454,
+      "date": "2026-11-20T20:00:00+00:00",
+      "home": "Athletic Club",
+      "away": "Espanyol",
+      "players": {
+        "espanyol|roberto fernández jaén": {
+          "name": "Roberto Fernández Jaén",
+          "team": "Espanyol",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|tyrhys dolan": {
+          "name": "Tyrhys Dolan",
+          "team": "Espanyol",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570453": {
+      "fixture_id": 1570453,
+      "date": "2026-11-21T13:00:00+00:00",
+      "home": "Alaves",
+      "away": "Deportivo La Coruña",
+      "players": {
+        "alaves|angel pérez hidalgo": {
+          "name": "Angel Pérez Hidalgo",
+          "team": "Alaves",
+          "goals": 1,
+          "assists": 1
+        },
+        "alaves|antonio blanco": {
+          "name": "Antonio Blanco",
+          "team": "Alaves",
+          "goals": 0,
+          "assists": 1
+        },
+        "alaves|lucas boyé": {
+          "name": "Lucas Boyé",
+          "team": "Alaves",
+          "goals": 1,
+          "assists": 1
+        },
+        "alaves|denis suárez": {
+          "name": "Denis Suárez",
+          "team": "Alaves",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570460": {
+      "fixture_id": 1570460,
+      "date": "2026-11-21T15:15:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Valencia",
+      "players": {
+        "valencia|josé copete": {
+          "name": "José Copete",
+          "team": "Valencia",
+          "goals": 1,
+          "assists": 0
+        },
+        "valencia|javi guerra": {
+          "name": "Javi Guerra",
+          "team": "Valencia",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570462": {
+      "fixture_id": 1570462,
+      "date": "2026-11-21T17:30:00+00:00",
+      "home": "Sevilla",
+      "away": "Real Betis",
+      "players": {
+        "real betis|antony matheus dos santos": {
+          "name": "Antony Matheus dos Santos",
+          "team": "Real Betis",
+          "goals": 1,
+          "assists": 0
+        },
+        "real betis|isco": {
+          "name": "Isco",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        },
+        "sevilla|kike salas": {
+          "name": "Kike Salas",
+          "team": "Sevilla",
+          "goals": 1,
+          "assists": 0
+        },
+        "sevilla|isaac romero": {
+          "name": "Isaac Romero",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570461": {
+      "fixture_id": 1570461,
+      "date": "2026-11-21T20:00:00+00:00",
+      "home": "Real Madrid",
+      "away": "Celta Vigo",
+      "players": {
+        "celta vigo|pablo durán fernández": {
+          "name": "Pablo Durán Fernández",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        },
+        "celta vigo|williot swedberg": {
+          "name": "Williot Swedberg",
+          "team": "Celta Vigo",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|jude bellingham": {
+          "name": "Jude Bellingham",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|kylian mbappé": {
+          "name": "Kylian Mbappé",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|carlos espí": {
+          "name": "Carlos Espí",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570455": {
+      "fixture_id": 1570455,
+      "date": "2026-11-22T13:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Villarreal",
+      "players": {
+        "villarreal|tajon buchanan": {
+          "name": "Tajon Buchanan",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|tani oluwaseyi": {
+          "name": "Tani Oluwaseyi",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|alberto moleiro": {
+          "name": "Alberto Moleiro",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|gerard martín": {
+          "name": "Gerard Martín",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|pedri": {
+          "name": "Pedri",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|fermín lópez": {
+          "name": "Fermín López",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|lamine yamal": {
+          "name": "Lamine Yamal",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570459": {
+      "fixture_id": 1570459,
+      "date": "2026-11-22T15:15:00+00:00",
+      "home": "Racing Santander",
+      "away": "Real Sociedad",
+      "players": {
+        "racing santander|yassir zabiri": {
+          "name": "Yassir Zabiri",
+          "team": "Racing Santander",
+          "goals": 2,
+          "assists": 0
+        },
+        "racing santander|iker luque": {
+          "name": "Iker Luque",
+          "team": "Racing Santander",
+          "goals": 0,
+          "assists": 1
+        },
+        "real sociedad|mikel oyarzabal": {
+          "name": "Mikel Oyarzabal",
+          "team": "Real Sociedad",
+          "goals": 1,
+          "assists": 0
+        },
+        "real sociedad|sergio gómez": {
+          "name": "Sergio Gómez",
+          "team": "Real Sociedad",
+          "goals": 0,
+          "assists": 1
+        },
+        "real sociedad|gonçalo guedes": {
+          "name": "Gonçalo Guedes",
+          "team": "Real Sociedad",
+          "goals": 1,
+          "assists": 0
+        },
+        "real sociedad|jon gorrotxategi": {
+          "name": "Jon Gorrotxategi",
+          "team": "Real Sociedad",
+          "goals": 0,
+          "assists": 1
+        },
+        "racing santander|sergio canales": {
+          "name": "Sergio Canales",
+          "team": "Racing Santander",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570458": {
+      "fixture_id": 1570458,
+      "date": "2026-11-22T17:30:00+00:00",
+      "home": "Osasuna",
+      "away": "Malaga",
+      "players": {
+        "osasuna|ante budimir": {
+          "name": "Ante Budimir",
+          "team": "Osasuna",
+          "goals": 1,
+          "assists": 0
+        },
+        "osasuna|valentin rosier": {
+          "name": "Valentin Rosier",
+          "team": "Osasuna",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570456": {
+      "fixture_id": 1570456,
+      "date": "2026-11-22T20:00:00+00:00",
+      "home": "Getafe",
+      "away": "Atletico Madrid",
+      "players": {
+        "atletico madrid|alejandro baena rodríguez": {
+          "name": "Alejandro Baena Rodríguez",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico madrid|julián álvarez": {
+          "name": "Julián Álvarez",
+          "team": "Atletico Madrid",
+          "goals": 0,
+          "assists": 2
+        },
+        "atletico madrid|johnny cardoso": {
+          "name": "Johnny Cardoso",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico madrid|alejandro grimaldo": {
+          "name": "Alejandro Grimaldo",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570457": {
+      "fixture_id": 1570457,
+      "date": "2026-11-23T20:00:00+00:00",
+      "home": "Levante",
+      "away": "Elche",
+      "players": {
+        "elche|roy revivo": {
+          "name": "Roy Revivo",
+          "team": "Elche",
+          "goals": 1,
+          "assists": 0
+        },
+        "elche|germán valera": {
+          "name": "Germán Valera",
+          "team": "Elche",
+          "goals": 0,
+          "assists": 1
+        },
+        "levante|daniel requena sánchez": {
+          "name": "Daniel Requena Sánchez",
+          "team": "Levante",
+          "goals": 1,
+          "assists": 0
+        },
+        "levante|jon ander olasagasti": {
+          "name": "Jon Ander Olasagasti",
+          "team": "Levante",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570467": {
+      "fixture_id": 1570467,
+      "date": "2026-11-30T20:00:00+00:00",
+      "home": "Espanyol",
+      "away": "Getafe",
+      "players": {}
+    },
+    "1570561": {
+      "fixture_id": 1570561,
+      "date": "2026-12-02T18:00:00+00:00",
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "players": {
+        "real madrid|eduardo camavinga": {
+          "name": "Eduardo Camavinga",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|yan diomande": {
+          "name": "Yan Diomande",
+          "team": "Real Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|antonio rüdiger": {
+          "name": "Antonio Rüdiger",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real madrid|arda güler": {
+          "name": "Arda Güler",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 2
+        },
+        "real madrid|vinícius": {
+          "name": "Vinícius",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570555": {
+      "fixture_id": 1570555,
+      "date": "2026-12-02T20:30:00+00:00",
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "players": {
+        "barcelona|raphael dias belloli": {
+          "name": "Raphael Dias Belloli",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|lamine yamal": {
+          "name": "Lamine Yamal",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|daniel olmo carvajal": {
+          "name": "Daniel Olmo Carvajal",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "atletico madrid|jonathan david": {
+          "name": "Jonathan David",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico madrid|julián álvarez": {
+          "name": "Julián Álvarez",
+          "team": "Atletico Madrid",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570473": {
+      "fixture_id": 1570473,
+      "date": "2026-12-04T20:00:00+00:00",
+      "home": "Alaves",
+      "away": "Espanyol",
+      "players": {
+        "alaves|lucas boyé": {
+          "name": "Lucas Boyé",
+          "team": "Alaves",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|clemens riedel": {
+          "name": "Clemens Riedel",
+          "team": "Espanyol",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|pere milla": {
+          "name": "Pere Milla",
+          "team": "Espanyol",
+          "goals": 0,
+          "assists": 1
+        },
+        "espanyol|roberto fernández jaén": {
+          "name": "Roberto Fernández Jaén",
+          "team": "Espanyol",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|francisco javier hernandez coarasa": {
+          "name": "Francisco Javier Hernandez Coarasa",
+          "team": "Espanyol",
+          "goals": 0,
+          "assists": 1
+        },
+        "alaves|toni martínez": {
+          "name": "Toni Martínez",
+          "team": "Alaves",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570479": {
+      "fixture_id": 1570479,
+      "date": "2026-12-05T13:00:00+00:00",
+      "home": "Racing Santander",
+      "away": "Deportivo La Coruña",
+      "players": {
+        "racing santander|sergio canales": {
+          "name": "Sergio Canales",
+          "team": "Racing Santander",
+          "goals": 1,
+          "assists": 0
+        },
+        "racing santander|iker luque": {
+          "name": "Iker Luque",
+          "team": "Racing Santander",
+          "goals": 0,
+          "assists": 1
+        },
+        "deportivo la coruña|giacomo quagliata": {
+          "name": "Giacomo Quagliata",
+          "team": "Deportivo La Coruña",
+          "goals": 1,
+          "assists": 0
+        },
+        "deportivo la coruña|marc casadó": {
+          "name": "Marc Casadó",
+          "team": "Deportivo La Coruña",
+          "goals": 0,
+          "assists": 1
+        },
+        "deportivo la coruña|pierre-emerick aubameyang": {
+          "name": "Pierre-Emerick Aubameyang",
+          "team": "Deportivo La Coruña",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570480": {
+      "fixture_id": 1570480,
+      "date": "2026-12-05T15:15:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Levante",
+      "players": {
+        "rayo vallecano|jorge de frutos": {
+          "name": "Jorge De Frutos",
+          "team": "Rayo Vallecano",
+          "goals": 1,
+          "assists": 0
+        },
+        "rayo vallecano|andrei rațiu": {
+          "name": "Andrei Rațiu",
+          "team": "Rayo Vallecano",
+          "goals": 0,
+          "assists": 1
+        },
+        "rayo vallecano|álvaro garcía": {
+          "name": "Álvaro García",
+          "team": "Rayo Vallecano",
+          "goals": 1,
+          "assists": 0
+        },
+        "levante|karl etta eyong": {
+          "name": "Karl Etta Eyong",
+          "team": "Levante",
+          "goals": 1,
+          "assists": 0
+        },
+        "levante|adrián de la fuente barquilla": {
+          "name": "Adrián de la Fuente Barquilla",
+          "team": "Levante",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570482": {
+      "fixture_id": 1570482,
+      "date": "2026-12-05T17:30:00+00:00",
+      "home": "Villarreal",
+      "away": "Real Sociedad",
+      "players": {
+        "villarreal|carlos romero": {
+          "name": "Carlos Romero",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|georges mikautadze": {
+          "name": "Georges Mikautadze",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|alberto moleiro": {
+          "name": "Alberto Moleiro",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        },
+        "real sociedad|luka sučić": {
+          "name": "Luka Sučić",
+          "team": "Real Sociedad",
+          "goals": 1,
+          "assists": 0
+        },
+        "real sociedad|mikel oyarzabal": {
+          "name": "Mikel Oyarzabal",
+          "team": "Real Sociedad",
+          "goals": 0,
+          "assists": 1
+        },
+        "villarreal|ayoze pérez": {
+          "name": "Ayoze Pérez",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|pape gueye": {
+          "name": "Pape Gueye",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570476": {
+      "fixture_id": 1570476,
+      "date": "2026-12-05T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Celta Vigo",
+      "players": {
+        "barcelona|pablo martín páez gavira": {
+          "name": "Pablo Martín Páez Gavira",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|anthony gordon": {
+          "name": "Anthony Gordon",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 0
+        },
+        "barcelona|joão cancelo": {
+          "name": "João Cancelo",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|raphael dias belloli": {
+          "name": "Raphael Dias Belloli",
+          "team": "Barcelona",
+          "goals": 2,
+          "assists": 0
+        },
+        "barcelona|fermín lópez": {
+          "name": "Fermín López",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|karim adeyemi": {
+          "name": "Karim Adeyemi",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "celta vigo|williot swedberg": {
+          "name": "Williot Swedberg",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570478": {
+      "fixture_id": 1570478,
+      "date": "2026-12-06T13:00:00+00:00",
+      "home": "Osasuna",
+      "away": "Elche",
+      "players": {
+        "osasuna|aimar oroz": {
+          "name": "Aimar Oroz",
+          "team": "Osasuna",
+          "goals": 1,
+          "assists": 0
+        },
+        "osasuna|raul moro": {
+          "name": "Raul Moro",
+          "team": "Osasuna",
+          "goals": 0,
+          "assists": 1
+        },
+        "osasuna|ante budimir": {
+          "name": "Ante Budimir",
+          "team": "Osasuna",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570474": {
+      "fixture_id": 1570474,
+      "date": "2026-12-06T15:15:00+00:00",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "players": {
+        "athletic club|aymeric laporte": {
+          "name": "Aymeric Laporte",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 0
+        },
+        "athletic club|alex berenguer": {
+          "name": "Alex Berenguer",
+          "team": "Athletic Club",
+          "goals": 0,
+          "assists": 1
+        },
+        "real madrid|dean huijsen": {
+          "name": "Dean Huijsen",
+          "team": "Real Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570477": {
+      "fixture_id": 1570477,
+      "date": "2026-12-06T17:30:00+00:00",
+      "home": "Getafe",
+      "away": "Valencia",
+      "players": {
+        "valencia|josé luis garcía vayá": {
+          "name": "José Luis García Vayá",
+          "team": "Valencia",
+          "goals": 1,
+          "assists": 0
+        },
+        "valencia|arnaut danjuma": {
+          "name": "Arnaut Danjuma",
+          "team": "Valencia",
+          "goals": 2,
+          "assists": 0
+        },
+        "valencia|javi guerra": {
+          "name": "Javi Guerra",
+          "team": "Valencia",
+          "goals": 0,
+          "assists": 2
+        }
+      }
+    },
+    "1570475": {
+      "fixture_id": 1570475,
+      "date": "2026-12-06T20:00:00+00:00",
+      "home": "Atletico Madrid",
+      "away": "Real Betis",
+      "players": {
+        "atletico madrid|marc pubill": {
+          "name": "Marc Pubill",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico madrid|lee kang-in": {
+          "name": "Lee Kang-In",
+          "team": "Atletico Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "atletico madrid|giuliano simeone baldini": {
+          "name": "Giuliano Simeone Baldini",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 1
+        },
+        "atletico madrid|jonathan david": {
+          "name": "Jonathan David",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 1
+        },
+        "real betis|isco": {
+          "name": "Isco",
+          "team": "Real Betis",
+          "goals": 1,
+          "assists": 0
+        },
+        "real betis|héctor bellerín": {
+          "name": "Héctor Bellerín",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        },
+        "real betis|abde ezzalzouli": {
+          "name": "Abde Ezzalzouli",
+          "team": "Real Betis",
+          "goals": 2,
+          "assists": 0
+        },
+        "real betis|nelson deossa": {
+          "name": "Nelson Deossa",
+          "team": "Real Betis",
+          "goals": 1,
+          "assists": 1
+        },
+        "real betis|cucho hernández": {
+          "name": "Cucho Hernández",
+          "team": "Real Betis",
+          "goals": 1,
+          "assists": 0
+        },
+        "real betis|pablo fornals": {
+          "name": "Pablo Fornals",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 2
+        },
+        "atletico madrid|alejandro baena rodríguez": {
+          "name": "Alejandro Baena Rodríguez",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "atletico madrid|julián álvarez": {
+          "name": "Julián Álvarez",
+          "team": "Atletico Madrid",
+          "goals": 0,
+          "assists": 1
+        },
+        "atletico madrid|alejandro grimaldo": {
+          "name": "Alejandro Grimaldo",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "real betis|troy parrott": {
+          "name": "Troy Parrott",
+          "team": "Real Betis",
+          "goals": 1,
+          "assists": 0
+        },
+        "real betis|dani ceballos": {
+          "name": "Dani Ceballos",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        },
+        "real betis|antony matheus dos santos": {
+          "name": "Antony Matheus dos Santos",
+          "team": "Real Betis",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570481": {
+      "fixture_id": 1570481,
+      "date": "2026-12-07T20:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Malaga",
+      "players": {
+        "sevilla|rubén vargas": {
+          "name": "Rubén Vargas",
+          "team": "Sevilla",
+          "goals": 2,
+          "assists": 0
+        },
+        "sevilla|lucas stassin": {
+          "name": "Lucas Stassin",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 1
+        },
+        "sevilla|gabriel suazo": {
+          "name": "Gabriel Suazo",
+          "team": "Sevilla",
+          "goals": 1,
+          "assists": 0
+        },
+        "sevilla|juan antonio iglesias sánchez": {
+          "name": "Juan Antonio Iglesias Sánchez",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 1
+        },
+        "sevilla|youssouf fofana": {
+          "name": "Youssouf Fofana",
+          "team": "Sevilla",
+          "goals": 1,
+          "assists": 0
+        },
+        "sevilla|felix correia": {
+          "name": "Felix Correia",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 1
+        },
+        "sevilla|chidera ejuke": {
+          "name": "Chidera Ejuke",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 2
+        },
+        "sevilla|peque fernández": {
+          "name": "Peque Fernández",
+          "team": "Sevilla",
+          "goals": 1,
+          "assists": 0
+        },
+        "sevilla|isaac romero": {
+          "name": "Isaac Romero",
+          "team": "Sevilla",
+          "goals": 1,
+          "assists": 0
+        },
+        "sevilla|kike salas": {
+          "name": "Kike Salas",
+          "team": "Sevilla",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570410": {
+      "fixture_id": 1570410,
+      "date": "2026-12-09T19:00:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Athletic Club",
+      "players": {
+        "athletic club|beñat gerenabarrena": {
+          "name": "Beñat Gerenabarrena",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 0
+        },
+        "athletic club|oihan sancet": {
+          "name": "Oihan Sancet",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 1
+        },
+        "athletic club|iñaki williams": {
+          "name": "Iñaki Williams",
+          "team": "Athletic Club",
+          "goals": 0,
+          "assists": 1
+        },
+        "athletic club|iñigo ruiz de galarreta": {
+          "name": "Iñigo Ruiz De Galarreta",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 0
+        },
+        "athletic club|alejandro rego mora": {
+          "name": "Alejandro Rego Mora",
+          "team": "Athletic Club",
+          "goals": 0,
+          "assists": 1
+        },
+        "athletic club|aymeric laporte": {
+          "name": "Aymeric Laporte",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 0
+        },
+        "athletic club|alex berenguer": {
+          "name": "Alex Berenguer",
+          "team": "Athletic Club",
+          "goals": 1,
+          "assists": 1
+        },
+        "athletic club|nico serrano": {
+          "name": "Nico Serrano",
+          "team": "Athletic Club",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570486": {
+      "fixture_id": 1570486,
+      "date": "2026-12-11T20:00:00+00:00",
+      "home": "Elche",
+      "away": "Sevilla",
+      "players": {}
+    },
+    "1570488": {
+      "fixture_id": 1570488,
+      "date": "2026-12-12T13:00:00+00:00",
+      "home": "Levante",
+      "away": "Alaves",
+      "players": {
+        "levante|petar ratkov": {
+          "name": "Petar Ratkov",
+          "team": "Levante",
+          "goals": 3,
+          "assists": 0
+        },
+        "levante|adrián de la fuente barquilla": {
+          "name": "Adrián de la Fuente Barquilla",
+          "team": "Levante",
+          "goals": 0,
+          "assists": 1
+        },
+        "levante|nacho pérez gómez": {
+          "name": "Nacho Pérez Gómez",
+          "team": "Levante",
+          "goals": 0,
+          "assists": 1
+        },
+        "alaves|toni martínez": {
+          "name": "Toni Martínez",
+          "team": "Alaves",
+          "goals": 3,
+          "assists": 0
+        },
+        "alaves|angel pérez hidalgo": {
+          "name": "Angel Pérez Hidalgo",
+          "team": "Alaves",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570492": {
+      "fixture_id": 1570492,
+      "date": "2026-12-12T15:15:00+00:00",
+      "home": "Villarreal",
+      "away": "Rayo Vallecano",
+      "players": {
+        "villarreal|nicolas pépé": {
+          "name": "Nicolas Pépé",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|alberto moleiro": {
+          "name": "Alberto Moleiro",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        },
+        "villarreal|pape gueye": {
+          "name": "Pape Gueye",
+          "team": "Villarreal",
+          "goals": 1,
+          "assists": 0
+        },
+        "villarreal|alex freeman": {
+          "name": "Alex Freeman",
+          "team": "Villarreal",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570489": {
+      "fixture_id": 1570489,
+      "date": "2026-12-12T17:30:00+00:00",
+      "home": "Malaga",
+      "away": "Barcelona",
+      "players": {
+        "barcelona|fermín lópez": {
+          "name": "Fermín López",
+          "team": "Barcelona",
+          "goals": 2,
+          "assists": 0
+        },
+        "barcelona|raphael dias belloli": {
+          "name": "Raphael Dias Belloli",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 1
+        },
+        "barcelona|gerard martín": {
+          "name": "Gerard Martín",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|gabriel jesus": {
+          "name": "Gabriel Jesus",
+          "team": "Barcelona",
+          "goals": 2,
+          "assists": 0
+        },
+        "barcelona|joão cancelo": {
+          "name": "João Cancelo",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        },
+        "barcelona|karim adeyemi": {
+          "name": "Karim Adeyemi",
+          "team": "Barcelona",
+          "goals": 1,
+          "assists": 1
+        },
+        "barcelona|alejandro balde": {
+          "name": "Alejandro Balde",
+          "team": "Barcelona",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1570487": {
+      "fixture_id": 1570487,
+      "date": "2026-12-14T20:00:00+00:00",
+      "home": "Espanyol",
+      "away": "Celta Vigo",
+      "players": {
+        "espanyol|francisco javier hernandez coarasa": {
+          "name": "Francisco Javier Hernandez Coarasa",
+          "team": "Espanyol",
+          "goals": 1,
+          "assists": 0
+        },
+        "espanyol|roberto fernández jaén": {
+          "name": "Roberto Fernández Jaén",
+          "team": "Espanyol",
+          "goals": 0,
+          "assists": 1
+        },
+        "celta vigo|ilaix moriba": {
+          "name": "Ilaix Moriba",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        },
+        "celta vigo|williot swedberg": {
+          "name": "Williot Swedberg",
+          "team": "Celta Vigo",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    }
+  }
 }

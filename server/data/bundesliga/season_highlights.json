@@ -1,4 +1,311 @@
 {
   "version": 1,
-  "fixtures": {}
+  "fixtures": {
+    "1575221": {
+      "fixture_id": 1575221,
+      "date": "2026-11-20T19:30:00+00:00",
+      "home": "Bayern München",
+      "away": "FC Köln",
+      "players": {
+        "fc köln|mikey moore": {
+          "name": "Mikey Moore",
+          "team": "FC Köln",
+          "goals": 1,
+          "assists": 0
+        },
+        "fc köln|said el mala": {
+          "name": "Said El Mala",
+          "team": "FC Köln",
+          "goals": 0,
+          "assists": 1
+        },
+        "bayern münchen|nathaniel brown": {
+          "name": "Nathaniel Brown",
+          "team": "Bayern München",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayern münchen|tom bischof": {
+          "name": "Tom Bischof",
+          "team": "Bayern München",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575222": {
+      "fixture_id": 1575222,
+      "date": "2026-11-21T14:30:00+00:00",
+      "home": "Bayer Leverkusen",
+      "away": "Paderborn",
+      "players": {
+        "bayer leverkusen|afonso moreira": {
+          "name": "Afonso Moreira",
+          "team": "Bayer Leverkusen",
+          "goals": 2,
+          "assists": 1
+        },
+        "bayer leverkusen|malik tillman": {
+          "name": "Malik Tillman",
+          "team": "Bayer Leverkusen",
+          "goals": 0,
+          "assists": 1
+        },
+        "bayer leverkusen|nathan tella": {
+          "name": "Nathan Tella",
+          "team": "Bayer Leverkusen",
+          "goals": 0,
+          "assists": 2
+        },
+        "bayer leverkusen|patrik schick": {
+          "name": "Patrik Schick",
+          "team": "Bayer Leverkusen",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayer leverkusen|equi fernández": {
+          "name": "Equi Fernández",
+          "team": "Bayer Leverkusen",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1575223": {
+      "fixture_id": 1575223,
+      "date": "2026-11-21T14:30:00+00:00",
+      "home": "Eintracht Frankfurt",
+      "away": "Hoffenheim",
+      "players": {
+        "eintracht frankfurt|jonathan burkardt": {
+          "name": "Jonathan Burkardt",
+          "team": "Eintracht Frankfurt",
+          "goals": 1,
+          "assists": 0
+        },
+        "eintracht frankfurt|ansgar knauff": {
+          "name": "Ansgar Knauff",
+          "team": "Eintracht Frankfurt",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575225": {
+      "fixture_id": 1575225,
+      "date": "2026-11-21T14:30:00+00:00",
+      "home": "Union Berlin",
+      "away": "RB Leipzig",
+      "players": {
+        "rb leipzig|antonio nusa": {
+          "name": "Antonio Nusa",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "union berlin|michel aebischer": {
+          "name": "Michel Aebischer",
+          "team": "Union Berlin",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|rômulo josé cardoso da cruz": {
+          "name": "Rômulo José Cardoso da Cruz",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|brajan gruda": {
+          "name": "Brajan Gruda",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 1
+        },
+        "rb leipzig|christopher nkunku": {
+          "name": "Christopher Nkunku",
+          "team": "RB Leipzig",
+          "goals": 0,
+          "assists": 1
+        },
+        "rb leipzig|rocco reitz": {
+          "name": "Rocco Reitz",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|david raum": {
+          "name": "David Raum",
+          "team": "RB Leipzig",
+          "goals": 0,
+          "assists": 1
+        },
+        "rb leipzig|ridle baku": {
+          "name": "Ridle Baku",
+          "team": "RB Leipzig",
+          "goals": 1,
+          "assists": 0
+        },
+        "rb leipzig|tidiam gomis": {
+          "name": "Tidiam Gomis",
+          "team": "RB Leipzig",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575226": {
+      "fixture_id": 1575226,
+      "date": "2026-11-21T14:30:00+00:00",
+      "home": "Borussia Mönchengladbach",
+      "away": "Borussia Dortmund",
+      "players": {
+        "borussia dortmund|felix nmecha": {
+          "name": "Felix Nmecha",
+          "team": "Borussia Dortmund",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1575229": {
+      "fixture_id": 1575229,
+      "date": "2026-11-21T14:30:00+00:00",
+      "home": "SV Elversberg",
+      "away": "Freiburg",
+      "players": {
+        "freiburg|igor matanović": {
+          "name": "Igor Matanović",
+          "team": "Freiburg",
+          "goals": 1,
+          "assists": 0
+        },
+        "freiburg|jan-niklas beste": {
+          "name": "Jan-Niklas Beste",
+          "team": "Freiburg",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575224": {
+      "fixture_id": 1575224,
+      "date": "2026-11-22T14:30:00+00:00",
+      "home": "FC Augsburg",
+      "away": "Mainz 05",
+      "players": {
+        "fc augsburg|michael gregoritsch": {
+          "name": "Michael Gregoritsch",
+          "team": "FC Augsburg",
+          "goals": 2,
+          "assists": 0
+        },
+        "fc augsburg|juma bah": {
+          "name": "Juma Bah",
+          "team": "FC Augsburg",
+          "goals": 1,
+          "assists": 0
+        },
+        "mainz 05|ransford königsdörffer": {
+          "name": "Ransford Königsdörffer",
+          "team": "Mainz 05",
+          "goals": 1,
+          "assists": 0
+        },
+        "mainz 05|danny da costa": {
+          "name": "Danny da Costa",
+          "team": "Mainz 05",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575227": {
+      "fixture_id": 1575227,
+      "date": "2026-11-22T16:30:00+00:00",
+      "home": "Werder Bremen",
+      "away": "Hamburger",
+      "players": {
+        "werder bremen|marco friedl": {
+          "name": "Marco Friedl",
+          "team": "Werder Bremen",
+          "goals": 1,
+          "assists": 0
+        },
+        "werder bremen|justin njinmah": {
+          "name": "Justin Njinmah",
+          "team": "Werder Bremen",
+          "goals": 2,
+          "assists": 0
+        },
+        "werder bremen|niclas füllkrug": {
+          "name": "Niclas Füllkrug",
+          "team": "Werder Bremen",
+          "goals": 1,
+          "assists": 1
+        },
+        "werder bremen|ludovit reis": {
+          "name": "Ludovit Reis",
+          "team": "Werder Bremen",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1575253": {
+      "fixture_id": 1575253,
+      "date": "2026-12-11T19:30:00+00:00",
+      "home": "Hamburger",
+      "away": "Schalke 04",
+      "players": {
+        "schalke 04|kenan karaman": {
+          "name": "Kenan Karaman",
+          "team": "Schalke 04",
+          "goals": 1,
+          "assists": 0
+        },
+        "schalke 04|nikola katić": {
+          "name": "Nikola Katić",
+          "team": "Schalke 04",
+          "goals": 0,
+          "assists": 1
+        },
+        "schalke 04|moussa sylla": {
+          "name": "Moussa Sylla",
+          "team": "Schalke 04",
+          "goals": 1,
+          "assists": 0
+        },
+        "schalke 04|robin gosens": {
+          "name": "Robin Gosens",
+          "team": "Schalke 04",
+          "goals": 0,
+          "assists": 1
+        },
+        "schalke 04|hwang hee-chan": {
+          "name": "Hwang Hee-Chan",
+          "team": "Schalke 04",
+          "goals": 1,
+          "assists": 0
+        },
+        "schalke 04|soufiane el-faouzi": {
+          "name": "Soufiane El-Faouzi",
+          "team": "Schalke 04",
+          "goals": 0,
+          "assists": 1
+        },
+        "hamburger|sebastiaan bornauw": {
+          "name": "Sebastiaan Bornauw",
+          "team": "Hamburger",
+          "goals": 1,
+          "assists": 0
+        },
+        "hamburger|fábio vieira": {
+          "name": "Fábio Vieira",
+          "team": "Hamburger",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    }
+  }
 }

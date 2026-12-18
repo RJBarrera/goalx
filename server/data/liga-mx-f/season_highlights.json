@@ -50,6 +50,811 @@
           "assists": 1
         }
       }
+    },
+    "1603412": {
+      "fixture_id": 1603412,
+      "date": "2026-10-31T21:40:00+00:00",
+      "home": "Querétaro W",
+      "away": "Pachuca W",
+      "players": {
+        "pachuca w|eudimilla": {
+          "name": "Eudimilla",
+          "team": "Pachuca W",
+          "goals": 1,
+          "assists": 2
+        },
+        "pachuca w|n. nicosia": {
+          "name": "N. Nicosia",
+          "team": "Pachuca W",
+          "goals": 0,
+          "assists": 1
+        },
+        "pachuca w|v. corral": {
+          "name": "V. Corral",
+          "team": "Pachuca W",
+          "goals": 2,
+          "assists": 0
+        },
+        "pachuca w|b. ibarra": {
+          "name": "B. Ibarra",
+          "team": "Pachuca W",
+          "goals": 0,
+          "assists": 1
+        },
+        "pachuca w|aline gomes": {
+          "name": "Aline Gomes",
+          "team": "Pachuca W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pachuca w|k. nieto": {
+          "name": "K. Nieto",
+          "team": "Pachuca W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603411": {
+      "fixture_id": 1603411,
+      "date": "2026-10-31T23:45:00+00:00",
+      "home": "Tijuana W",
+      "away": "Cruz Azul W",
+      "players": {
+        "cruz azul w|d. garcia": {
+          "name": "D. Garcia",
+          "team": "Cruz Azul W",
+          "goals": 2,
+          "assists": 0
+        },
+        "cruz azul w|t. sanchez": {
+          "name": "T. Sanchez",
+          "team": "Cruz Azul W",
+          "goals": 0,
+          "assists": 1
+        },
+        "tijuana w|a. m. marroquin": {
+          "name": "A. M. Marroquin",
+          "team": "Tijuana W",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul w|l. rodriguez": {
+          "name": "L. Rodriguez",
+          "team": "Cruz Azul W",
+          "goals": 0,
+          "assists": 1
+        },
+        "cruz azul w|a. martinez": {
+          "name": "A. Martinez",
+          "team": "Cruz Azul W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603413": {
+      "fixture_id": 1603413,
+      "date": "2026-11-01T03:10:00+00:00",
+      "home": "Necaxa W",
+      "away": "Santos Laguna W",
+      "players": {
+        "necaxa w|t. lizeth quiroz tinoco": {
+          "name": "T. Lizeth Quiroz Tinoco",
+          "team": "Necaxa W",
+          "goals": 1,
+          "assists": 0
+        },
+        "santos laguna w|h. ibarra": {
+          "name": "H. Ibarra",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 0
+        },
+        "santos laguna w|n. diaz": {
+          "name": "N. Diaz",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 1
+        },
+        "santos laguna w|c. guevara ortega": {
+          "name": "C. Guevara Ortega",
+          "team": "Santos Laguna W",
+          "goals": 0,
+          "assists": 1
+        },
+        "santos laguna w|a. dorantes": {
+          "name": "A. Dorantes",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603414": {
+      "fixture_id": 1603414,
+      "date": "2026-11-01T18:00:00+00:00",
+      "home": "Puebla W",
+      "away": "Juárez W",
+      "players": {
+        "juárez w|a. kaci": {
+          "name": "A. Kaci",
+          "team": "Juárez W",
+          "goals": 1,
+          "assists": 0
+        },
+        "juárez w|m. herrera monge": {
+          "name": "M. Herrera Monge",
+          "team": "Juárez W",
+          "goals": 0,
+          "assists": 1
+        },
+        "juárez w|n. granados": {
+          "name": "N. Granados",
+          "team": "Juárez W",
+          "goals": 1,
+          "assists": 0
+        },
+        "juárez w|d. martin": {
+          "name": "D. Martin",
+          "team": "Juárez W",
+          "goals": 0,
+          "assists": 1
+        },
+        "puebla w|k. terrell": {
+          "name": "K. Terrell",
+          "team": "Puebla W",
+          "goals": 1,
+          "assists": 0
+        },
+        "puebla w|a. lopez": {
+          "name": "A. Lopez",
+          "team": "Puebla W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603415": {
+      "fixture_id": 1603415,
+      "date": "2026-11-01T21:45:00+00:00",
+      "home": "América W",
+      "away": "Atlante W",
+      "players": {
+        "américa w|priscila": {
+          "name": "Priscila",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|g. garcia": {
+          "name": "G. Garcia",
+          "team": "América W",
+          "goals": 1,
+          "assists": 1
+        },
+        "américa w|m. saldivar": {
+          "name": "M. Saldivar",
+          "team": "América W",
+          "goals": 2,
+          "assists": 1
+        },
+        "américa w|geyse": {
+          "name": "Geyse",
+          "team": "América W",
+          "goals": 1,
+          "assists": 3
+        },
+        "américa w|m. ramos": {
+          "name": "M. Ramos",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        },
+        "américa w|j. gutierrez": {
+          "name": "J. Gutierrez",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603416": {
+      "fixture_id": 1603416,
+      "date": "2026-11-03T01:06:00+00:00",
+      "home": "León W",
+      "away": "Atlético San Luis W",
+      "players": {
+        "león w|s. lemos": {
+          "name": "S. Lemos",
+          "team": "León W",
+          "goals": 1,
+          "assists": 0
+        },
+        "león w|v. bolanos": {
+          "name": "V. Bolanos",
+          "team": "León W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603417": {
+      "fixture_id": 1603417,
+      "date": "2026-11-05T21:45:00+00:00",
+      "home": "Atlante W",
+      "away": "Tigres UANL W",
+      "players": {
+        "tigres uanl w|d. ordonez": {
+          "name": "D. Ordonez",
+          "team": "Tigres UANL W",
+          "goals": 1,
+          "assists": 1
+        },
+        "tigres uanl w|t. kgatlana": {
+          "name": "T. Kgatlana",
+          "team": "Tigres UANL W",
+          "goals": 0,
+          "assists": 1
+        },
+        "tigres uanl w|s. mayor": {
+          "name": "S. Mayor",
+          "team": "Tigres UANL W",
+          "goals": 3,
+          "assists": 0
+        },
+        "tigres uanl w|m. sanchez": {
+          "name": "M. Sanchez",
+          "team": "Tigres UANL W",
+          "goals": 0,
+          "assists": 1
+        },
+        "tigres uanl w|d. castellanos": {
+          "name": "D. Castellanos",
+          "team": "Tigres UANL W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603418": {
+      "fixture_id": 1603418,
+      "date": "2026-11-05T23:00:00+00:00",
+      "home": "Necaxa W",
+      "away": "Atlas W",
+      "players": {
+        "necaxa w|a. y. navarro vargas": {
+          "name": "A. Y. Navarro Vargas",
+          "team": "Necaxa W",
+          "goals": 1,
+          "assists": 0
+        },
+        "necaxa w|z. cervantes": {
+          "name": "Z. Cervantes",
+          "team": "Necaxa W",
+          "goals": 0,
+          "assists": 1
+        },
+        "atlas w|s. munoz": {
+          "name": "S. Munoz",
+          "team": "Atlas W",
+          "goals": 1,
+          "assists": 0
+        },
+        "atlas w|e. vlassopoulos": {
+          "name": "E. Vlassopoulos",
+          "team": "Atlas W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603419": {
+      "fixture_id": 1603419,
+      "date": "2026-11-06T01:06:00+00:00",
+      "home": "Querétaro W",
+      "away": "Toluca W",
+      "players": {
+        "querétaro w|m. limon": {
+          "name": "M. Limon",
+          "team": "Querétaro W",
+          "goals": 1,
+          "assists": 0
+        },
+        "toluca w|f. robert": {
+          "name": "F. Robert",
+          "team": "Toluca W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603420": {
+      "fixture_id": 1603420,
+      "date": "2026-11-06T03:10:00+00:00",
+      "home": "Santos Laguna W",
+      "away": "Tijuana W",
+      "players": {
+        "santos laguna w|l. vaka": {
+          "name": "L. Vaka",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 0
+        },
+        "santos laguna w|s. pickard": {
+          "name": "S. Pickard",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 0
+        },
+        "santos laguna w|i. a. gonzalez rendon": {
+          "name": "I. A. Gonzalez Rendon",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 0
+        },
+        "santos laguna w|a. dorantes": {
+          "name": "A. Dorantes",
+          "team": "Santos Laguna W",
+          "goals": 1,
+          "assists": 1
+        },
+        "santos laguna w|n. diaz": {
+          "name": "N. Diaz",
+          "team": "Santos Laguna W",
+          "goals": 0,
+          "assists": 1
+        },
+        "tijuana w|j. enrigue": {
+          "name": "J. Enrigue",
+          "team": "Tijuana W",
+          "goals": 1,
+          "assists": 0
+        },
+        "tijuana w|k. diaz": {
+          "name": "K. Diaz",
+          "team": "Tijuana W",
+          "goals": 1,
+          "assists": 0
+        },
+        "tijuana w|l. moran": {
+          "name": "L. Moran",
+          "team": "Tijuana W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603421": {
+      "fixture_id": 1603421,
+      "date": "2026-11-06T23:00:00+00:00",
+      "home": "Pachuca W",
+      "away": "Puebla W",
+      "players": {
+        "pachuca w|b. ibarra": {
+          "name": "B. Ibarra",
+          "team": "Pachuca W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pachuca w|k. nieto": {
+          "name": "K. Nieto",
+          "team": "Pachuca W",
+          "goals": 0,
+          "assists": 1
+        },
+        "pachuca w|aline gomes": {
+          "name": "Aline Gomes",
+          "team": "Pachuca W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pachuca w|m. vance": {
+          "name": "M. Vance",
+          "team": "Pachuca W",
+          "goals": 0,
+          "assists": 1
+        },
+        "puebla w|m. peraza": {
+          "name": "M. Peraza",
+          "team": "Puebla W",
+          "goals": 1,
+          "assists": 0
+        },
+        "puebla w|a. lopez": {
+          "name": "A. Lopez",
+          "team": "Puebla W",
+          "goals": 0,
+          "assists": 1
+        },
+        "pachuca w|v. corral": {
+          "name": "V. Corral",
+          "team": "Pachuca W",
+          "goals": 2,
+          "assists": 0
+        },
+        "pachuca w|eudimilla": {
+          "name": "Eudimilla",
+          "team": "Pachuca W",
+          "goals": 0,
+          "assists": 2
+        },
+        "puebla w|k. terrell": {
+          "name": "K. Terrell",
+          "team": "Puebla W",
+          "goals": 1,
+          "assists": 0
+        },
+        "puebla w|l. herrera": {
+          "name": "L. Herrera",
+          "team": "Puebla W",
+          "goals": 1,
+          "assists": 0
+        },
+        "puebla w|b. micheels": {
+          "name": "B. Micheels",
+          "team": "Puebla W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603422": {
+      "fixture_id": 1603422,
+      "date": "2026-11-06T23:00:00+00:00",
+      "home": "Pumas UNAM W",
+      "away": "Atlético San Luis W",
+      "players": {
+        "pumas unam w|p. chinchilla": {
+          "name": "P. Chinchilla",
+          "team": "Pumas UNAM W",
+          "goals": 2,
+          "assists": 0
+        },
+        "atlético san luis w|e. higuera": {
+          "name": "E. Higuera",
+          "team": "Atlético San Luis W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pumas unam w|a. pereira": {
+          "name": "A. Pereira",
+          "team": "Pumas UNAM W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pumas unam w|s. ribeiro": {
+          "name": "S. Ribeiro",
+          "team": "Pumas UNAM W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603425": {
+      "fixture_id": 1603425,
+      "date": "2026-11-07T01:06:00+00:00",
+      "home": "Guadalajara W",
+      "away": "América W",
+      "players": {
+        "américa w|g. garcia": {
+          "name": "G. Garcia",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|n. antonio": {
+          "name": "N. Antonio",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        },
+        "américa w|a. soto": {
+          "name": "A. Soto",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|s. camberos": {
+          "name": "S. Camberos",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|m. saldivar": {
+          "name": "M. Saldivar",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        },
+        "guadalajara w|a. cervantes": {
+          "name": "A. Cervantes",
+          "team": "Guadalajara W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1603423": {
+      "fixture_id": 1603423,
+      "date": "2026-11-07T01:10:00+00:00",
+      "home": "Cruz Azul W",
+      "away": "León W",
+      "players": {
+        "cruz azul w|b. ceren": {
+          "name": "B. Ceren",
+          "team": "Cruz Azul W",
+          "goals": 1,
+          "assists": 0
+        },
+        "cruz azul w|a. frias": {
+          "name": "A. Frias",
+          "team": "Cruz Azul W",
+          "goals": 0,
+          "assists": 1
+        },
+        "león w|v. bolanos": {
+          "name": "V. Bolanos",
+          "team": "León W",
+          "goals": 2,
+          "assists": 0
+        },
+        "león w|s. arteaga": {
+          "name": "S. Arteaga",
+          "team": "León W",
+          "goals": 0,
+          "assists": 1
+        },
+        "león w|c. lien le": {
+          "name": "C. Lien Le",
+          "team": "León W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1603424": {
+      "fixture_id": 1603424,
+      "date": "2026-11-07T03:10:00+00:00",
+      "home": "Juárez W",
+      "away": "Monterrey W",
+      "players": {
+        "juárez w|n. palafox": {
+          "name": "N. Palafox",
+          "team": "Juárez W",
+          "goals": 1,
+          "assists": 0
+        },
+        "juárez w|d. martin": {
+          "name": "D. Martin",
+          "team": "Juárez W",
+          "goals": 0,
+          "assists": 1
+        },
+        "monterrey w|c. cazares": {
+          "name": "C. Cazares",
+          "team": "Monterrey W",
+          "goals": 1,
+          "assists": 0
+        },
+        "monterrey w|a. soto": {
+          "name": "A. Soto",
+          "team": "Monterrey W",
+          "goals": 0,
+          "assists": 1
+        },
+        "monterrey w|l. thomas": {
+          "name": "L. Thomas",
+          "team": "Monterrey W",
+          "goals": 1,
+          "assists": 0
+        },
+        "monterrey w|m. restrepo": {
+          "name": "M. Restrepo",
+          "team": "Monterrey W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1649463": {
+      "fixture_id": 1649463,
+      "date": "2026-11-11T01:00:00+00:00",
+      "home": "Pumas UNAM W",
+      "away": "Tigres UANL W",
+      "players": {
+        "tigres uanl w|m. reyes": {
+          "name": "M. Reyes",
+          "team": "Tigres UANL W",
+          "goals": 2,
+          "assists": 0
+        },
+        "pumas unam w|s. ribeiro": {
+          "name": "S. Ribeiro",
+          "team": "Pumas UNAM W",
+          "goals": 2,
+          "assists": 0
+        },
+        "tigres uanl w|t. kgatlana": {
+          "name": "T. Kgatlana",
+          "team": "Tigres UANL W",
+          "goals": 0,
+          "assists": 2
+        },
+        "tigres uanl w|d. ordonez": {
+          "name": "D. Ordonez",
+          "team": "Tigres UANL W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1649464": {
+      "fixture_id": 1649464,
+      "date": "2026-11-11T03:00:00+00:00",
+      "home": "Juárez W",
+      "away": "Guadalajara W",
+      "players": {}
+    },
+    "1649467": {
+      "fixture_id": 1649467,
+      "date": "2026-11-14T23:00:00+00:00",
+      "home": "Tigres UANL W",
+      "away": "Pumas UNAM W",
+      "players": {
+        "pumas unam w|s. ribeiro": {
+          "name": "S. Ribeiro",
+          "team": "Pumas UNAM W",
+          "goals": 2,
+          "assists": 1
+        },
+        "pumas unam w|m. hernandez": {
+          "name": "M. Hernandez",
+          "team": "Pumas UNAM W",
+          "goals": 1,
+          "assists": 1
+        },
+        "pumas unam w|p. chinchilla": {
+          "name": "P. Chinchilla",
+          "team": "Pumas UNAM W",
+          "goals": 1,
+          "assists": 1
+        },
+        "pumas unam w|e. sainz": {
+          "name": "E. Sainz",
+          "team": "Pumas UNAM W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pumas unam w|x. rios": {
+          "name": "X. Rios",
+          "team": "Pumas UNAM W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1649468": {
+      "fixture_id": 1649468,
+      "date": "2026-11-15T03:06:00+00:00",
+      "home": "Guadalajara W",
+      "away": "Juárez W",
+      "players": {
+        "juárez w|f. caicedo": {
+          "name": "F. Caicedo",
+          "team": "Juárez W",
+          "goals": 1,
+          "assists": 0
+        },
+        "guadalajara w|a. cervantes": {
+          "name": "A. Cervantes",
+          "team": "Guadalajara W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1650224": {
+      "fixture_id": 1650224,
+      "date": "2026-12-10T02:07:00+00:00",
+      "home": "Guadalajara W",
+      "away": "Monterrey W",
+      "players": {
+        "monterrey w|marcela restrepo": {
+          "name": "Marcela Restrepo",
+          "team": "Monterrey W",
+          "goals": 1,
+          "assists": 0
+        },
+        "guadalajara w|alicia cervantes herrera": {
+          "name": "Alicia Cervantes Herrera",
+          "team": "Guadalajara W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1650225": {
+      "fixture_id": 1650225,
+      "date": "2026-12-12T01:00:00+00:00",
+      "home": "Pumas UNAM W",
+      "away": "América W",
+      "players": {
+        "américa w|geyse": {
+          "name": "Geyse",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|s. camberos": {
+          "name": "S. Camberos",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        },
+        "pumas unam w|s. ribeiro": {
+          "name": "S. Ribeiro",
+          "team": "Pumas UNAM W",
+          "goals": 2,
+          "assists": 0
+        },
+        "pumas unam w|a. guerrero": {
+          "name": "A. Guerrero",
+          "team": "Pumas UNAM W",
+          "goals": 0,
+          "assists": 1
+        },
+        "américa w|x. pineda": {
+          "name": "X. Pineda",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "pumas unam w|p. chinchilla": {
+          "name": "P. Chinchilla",
+          "team": "Pumas UNAM W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1655319": {
+      "fixture_id": 1655319,
+      "date": "2026-12-15T01:00:00+00:00",
+      "home": "América W",
+      "away": "Pumas UNAM W",
+      "players": {
+        "américa w|nancy antonio": {
+          "name": "Nancy Antonio",
+          "team": "América W",
+          "goals": 1,
+          "assists": 1
+        },
+        "américa w|geyse": {
+          "name": "Geyse",
+          "team": "América W",
+          "goals": 2,
+          "assists": 0
+        },
+        "américa w|irene guerrero sanmartín": {
+          "name": "Irene Guerrero Sanmartín",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        },
+        "américa w|isadora haas gehlen": {
+          "name": "Isadora Haas Gehlen",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|karol esthefany bernal castañeda": {
+          "name": "Karol Esthefany Bernal Castañeda",
+          "team": "América W",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }

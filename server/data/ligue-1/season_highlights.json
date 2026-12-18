@@ -1,4 +1,422 @@
 {
   "version": 1,
-  "fixtures": {}
+  "fixtures": {
+    "1552801": {
+      "fixture_id": 1552801,
+      "date": "2026-10-30T18:00:00+00:00",
+      "home": "Le Havre",
+      "away": "PSG",
+      "players": {
+        "le havre|josh maja": {
+          "name": "Josh Maja",
+          "team": "Le Havre",
+          "goals": 1,
+          "assists": 0
+        },
+        "le havre|rayan fofana": {
+          "name": "Rayan Fofana",
+          "team": "Le Havre",
+          "goals": 0,
+          "assists": 1
+        },
+        "psg|mika godts": {
+          "name": "Mika Godts",
+          "team": "PSG",
+          "goals": 1,
+          "assists": 0
+        },
+        "psg|achraf hakimi": {
+          "name": "Achraf Hakimi",
+          "team": "PSG",
+          "goals": 3,
+          "assists": 2
+        },
+        "psg|senny mayulu": {
+          "name": "Senny Mayulu",
+          "team": "PSG",
+          "goals": 1,
+          "assists": 1
+        }
+      }
+    },
+    "1552806": {
+      "fixture_id": 1552806,
+      "date": "2026-10-30T18:00:00+00:00",
+      "home": "Nice",
+      "away": "Rennes",
+      "players": {
+        "nice|sepe elye wahi": {
+          "name": "Sepe Elye Wahi",
+          "team": "Nice",
+          "goals": 3,
+          "assists": 1
+        },
+        "rennes|sebastian szymański": {
+          "name": "Sebastian Szymański",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        },
+        "rennes|mahamadou nagida": {
+          "name": "Mahamadou Nagida",
+          "team": "Rennes",
+          "goals": 0,
+          "assists": 1
+        },
+        "nice|jonathan clauss": {
+          "name": "Jonathan Clauss",
+          "team": "Nice",
+          "goals": 1,
+          "assists": 0
+        },
+        "nice|mohamed amoura": {
+          "name": "Mohamed Amoura",
+          "team": "Nice",
+          "goals": 1,
+          "assists": 0
+        },
+        "nice|sofiane diop": {
+          "name": "Sofiane Diop",
+          "team": "Nice",
+          "goals": 0,
+          "assists": 1
+        },
+        "rennes|boulaye dia": {
+          "name": "Boulaye Dia",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        },
+        "nice|gauthier hein": {
+          "name": "Gauthier Hein",
+          "team": "Nice",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1552802": {
+      "fixture_id": 1552802,
+      "date": "2026-10-30T20:05:00+00:00",
+      "home": "Lille",
+      "away": "Lens",
+      "players": {
+        "lille|olivier giroud": {
+          "name": "Olivier Giroud",
+          "team": "Lille",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1552827": {
+      "fixture_id": 1552827,
+      "date": "2026-11-20T19:45:00+00:00",
+      "home": "Troyes",
+      "away": "Le Havre",
+      "players": {
+        "le havre|josh maja": {
+          "name": "Josh Maja",
+          "team": "Le Havre",
+          "goals": 1,
+          "assists": 0
+        },
+        "troyes|antoine mille": {
+          "name": "Antoine Mille",
+          "team": "Troyes",
+          "goals": 2,
+          "assists": 0
+        },
+        "troyes|kandet diawara": {
+          "name": "Kandet Diawara",
+          "team": "Troyes",
+          "goals": 0,
+          "assists": 1
+        },
+        "troyes|anis ouzenadji": {
+          "name": "Anis Ouzenadji",
+          "team": "Troyes",
+          "goals": 0,
+          "assists": 1
+        },
+        "troyes|renaud ripart": {
+          "name": "Renaud Ripart",
+          "team": "Troyes",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1552838": {
+      "fixture_id": 1552838,
+      "date": "2026-12-05T16:15:00+00:00",
+      "home": "Lille",
+      "away": "Auxerre",
+      "players": {
+        "auxerre|cameron archer": {
+          "name": "Cameron Archer",
+          "team": "Auxerre",
+          "goals": 1,
+          "assists": 0
+        },
+        "lille|ayase ueda": {
+          "name": "Ayase Ueda",
+          "team": "Lille",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1552837": {
+      "fixture_id": 1552837,
+      "date": "2026-12-05T19:45:00+00:00",
+      "home": "Lens",
+      "away": "Le Havre",
+      "players": {
+        "le havre|vincent sasso": {
+          "name": "Vincent Sasso",
+          "team": "Le Havre",
+          "goals": 1,
+          "assists": 0
+        },
+        "le havre|kaito mizuta": {
+          "name": "Kaito Mizuta",
+          "team": "Le Havre",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1552840": {
+      "fixture_id": 1552840,
+      "date": "2026-12-05T19:45:00+00:00",
+      "home": "Monaco",
+      "away": "Angers",
+      "players": {
+        "angers|amine el ouazzani": {
+          "name": "Amine El Ouazzani",
+          "team": "Angers",
+          "goals": 1,
+          "assists": 0
+        },
+        "angers|branco van den boomen": {
+          "name": "Branco Van den Boomen",
+          "team": "Angers",
+          "goals": 0,
+          "assists": 1
+        },
+        "monaco|matthis abline": {
+          "name": "Matthis Abline",
+          "team": "Monaco",
+          "goals": 2,
+          "assists": 0
+        },
+        "monaco|vanderson": {
+          "name": "Vanderson",
+          "team": "Monaco",
+          "goals": 0,
+          "assists": 1
+        },
+        "monaco|stanis idumbo": {
+          "name": "Stanis Idumbo",
+          "team": "Monaco",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1552841": {
+      "fixture_id": 1552841,
+      "date": "2026-12-05T19:45:00+00:00",
+      "home": "Paris FC",
+      "away": "Le Mans",
+      "players": {}
+    },
+    "1552843": {
+      "fixture_id": 1552843,
+      "date": "2026-12-05T19:45:00+00:00",
+      "home": "Strasbourg",
+      "away": "Lorient",
+      "players": {
+        "lorient|mamadou kone": {
+          "name": "Mamadou Kone",
+          "team": "Lorient",
+          "goals": 2,
+          "assists": 0
+        },
+        "lorient|dembo sylla": {
+          "name": "Dembo Sylla",
+          "team": "Lorient",
+          "goals": 0,
+          "assists": 2
+        }
+      }
+    },
+    "1552845": {
+      "fixture_id": 1552845,
+      "date": "2026-12-06T14:00:00+00:00",
+      "home": "Troyes",
+      "away": "Lyon",
+      "players": {
+        "lyon|alejandro gomes rodríguez": {
+          "name": "Alejandro Gomes Rodríguez",
+          "team": "Lyon",
+          "goals": 1,
+          "assists": 0
+        },
+        "lyon|corentin tolisso": {
+          "name": "Corentin Tolisso",
+          "team": "Lyon",
+          "goals": 0,
+          "assists": 1
+        },
+        "lyon|remi himbert": {
+          "name": "Remi Himbert",
+          "team": "Lyon",
+          "goals": 1,
+          "assists": 0
+        },
+        "lyon|keito nakamura": {
+          "name": "Keito Nakamura",
+          "team": "Lyon",
+          "goals": 0,
+          "assists": 1
+        },
+        "troyes|lucas maronnier": {
+          "name": "Lucas Maronnier",
+          "team": "Troyes",
+          "goals": 1,
+          "assists": 0
+        },
+        "troyes|anis ouzenadji": {
+          "name": "Anis Ouzenadji",
+          "team": "Troyes",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1552842": {
+      "fixture_id": 1552842,
+      "date": "2026-12-06T16:15:00+00:00",
+      "home": "Rennes",
+      "away": "Brest",
+      "players": {
+        "brest|giovani versini": {
+          "name": "Giovani Versini",
+          "team": "Brest",
+          "goals": 1,
+          "assists": 0
+        },
+        "brest|ludovic ajorque": {
+          "name": "Ludovic Ajorque",
+          "team": "Brest",
+          "goals": 1,
+          "assists": 1
+        },
+        "rennes|esteban lepaul": {
+          "name": "Esteban Lepaul",
+          "team": "Rennes",
+          "goals": 2,
+          "assists": 1
+        },
+        "rennes|sebastian szymański": {
+          "name": "Sebastian Szymański",
+          "team": "Rennes",
+          "goals": 0,
+          "assists": 1
+        },
+        "rennes|eliezer mayenda": {
+          "name": "Eliezer Mayenda",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        },
+        "rennes|adrien thomasson": {
+          "name": "Adrien Thomasson",
+          "team": "Rennes",
+          "goals": 0,
+          "assists": 1
+        },
+        "brest|luck zogbe": {
+          "name": "Luck Zogbe",
+          "team": "Brest",
+          "goals": 0,
+          "assists": 1
+        },
+        "rennes|arnaud nordin": {
+          "name": "Arnaud Nordin",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        },
+        "brest|gautier lloris": {
+          "name": "Gautier Lloris",
+          "team": "Brest",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1552847": {
+      "fixture_id": 1552847,
+      "date": "2026-12-11T19:45:00+00:00",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "players": {
+        "toulouse|ismaïl diallo": {
+          "name": "Ismaïl Diallo",
+          "team": "Toulouse",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1552852": {
+      "fixture_id": 1552852,
+      "date": "2026-12-12T16:15:00+00:00",
+      "home": "PSG",
+      "away": "Paris FC",
+      "players": {
+        "psg|vitinha": {
+          "name": "Vitinha",
+          "team": "PSG",
+          "goals": 1,
+          "assists": 0
+        },
+        "psg|quentin ndjantou": {
+          "name": "Quentin Ndjantou",
+          "team": "PSG",
+          "goals": 1,
+          "assists": 0
+        },
+        "psg|ferrán torres": {
+          "name": "Ferrán Torres",
+          "team": "PSG",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1552846": {
+      "fixture_id": 1552846,
+      "date": "2026-12-12T19:45:00+00:00",
+      "home": "Angers",
+      "away": "Strasbourg",
+      "players": {
+        "angers|amine el ouazzani": {
+          "name": "Amine El Ouazzani",
+          "team": "Angers",
+          "goals": 1,
+          "assists": 0
+        },
+        "angers|amine sbaï": {
+          "name": "Amine Sbaï",
+          "team": "Angers",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    }
+  }
 }

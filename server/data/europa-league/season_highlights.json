@@ -1,4 +1,1159 @@
 {
   "version": 1,
-  "fixtures": {}
+  "fixtures": {
+    "1636254": {
+      "fixture_id": 1636254,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Hoffenheim",
+      "players": {
+        "hoffenheim|alexander prass": {
+          "name": "Alexander Prass",
+          "team": "Hoffenheim",
+          "goals": 1,
+          "assists": 0
+        },
+        "hoffenheim|tim lemperle": {
+          "name": "Tim Lemperle",
+          "team": "Hoffenheim",
+          "goals": 0,
+          "assists": 1
+        },
+        "crystal palace|daichi kamada": {
+          "name": "Daichi Kamada",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636302": {
+      "fixture_id": 1636302,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "NEC Nijmegen",
+      "away": "Omonia Nicosia",
+      "players": {
+        "omonia nicosia|loïs diony": {
+          "name": "Loïs Diony",
+          "team": "Omonia Nicosia",
+          "goals": 1,
+          "assists": 0
+        },
+        "omonia nicosia|panagiotis andreou": {
+          "name": "panagiotis andreou",
+          "team": "Omonia Nicosia",
+          "goals": 0,
+          "assists": 1
+        },
+        "nec nijmegen|bryan linssen": {
+          "name": "Bryan Linssen",
+          "team": "NEC Nijmegen",
+          "goals": 2,
+          "assists": 0
+        },
+        "nec nijmegen|tjaronn chery": {
+          "name": "Tjaronn Chery",
+          "team": "NEC Nijmegen",
+          "goals": 0,
+          "assists": 1
+        },
+        "nec nijmegen|clement bischoff": {
+          "name": "Clement Bischoff",
+          "team": "NEC Nijmegen",
+          "goals": 1,
+          "assists": 0
+        },
+        "nec nijmegen|dušan tadić": {
+          "name": "Dušan Tadić",
+          "team": "NEC Nijmegen",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636208": {
+      "fixture_id": 1636208,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Milan",
+      "away": "Ferencvaros",
+      "players": {
+        "ferencvaros|lenny joseph": {
+          "name": "Lenny Joseph",
+          "team": "Ferencvaros",
+          "goals": 2,
+          "assists": 0
+        },
+        "ferencvaros|kristoffer zachariassen": {
+          "name": "Kristoffer Zachariassen",
+          "team": "Ferencvaros",
+          "goals": 0,
+          "assists": 2
+        }
+      }
+    },
+    "1636211": {
+      "fixture_id": 1636211,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Anderlecht",
+      "away": "Red Bull Salzburg",
+      "players": {
+        "anderlecht|ludwig augustinsson": {
+          "name": "Ludwig Augustinsson",
+          "team": "Anderlecht",
+          "goals": 1,
+          "assists": 0
+        },
+        "anderlecht|marten winkler": {
+          "name": "Marten Winkler",
+          "team": "Anderlecht",
+          "goals": 1,
+          "assists": 0
+        },
+        "anderlecht|oliver antman": {
+          "name": "Oliver Antman",
+          "team": "Anderlecht",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636286": {
+      "fixture_id": 1636286,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Levski Sofia",
+      "away": "Jagiellonia",
+      "players": {
+        "levski sofia|steven stoyanchov": {
+          "name": "Steven Stoyanchov",
+          "team": "Levski Sofia",
+          "goals": 1,
+          "assists": 0
+        },
+        "levski sofia|david kusso": {
+          "name": "David Kusso",
+          "team": "Levski Sofia",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636289": {
+      "fixture_id": 1636289,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Lillestrom",
+      "away": "Plzen",
+      "players": {
+        "plzen|prince kwabena adu": {
+          "name": "Prince Kwabena Adu",
+          "team": "Plzen",
+          "goals": 1,
+          "assists": 0
+        },
+        "plzen|patrik hrošovský": {
+          "name": "Patrik Hrošovský",
+          "team": "Plzen",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636319": {
+      "fixture_id": 1636319,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Real Sociedad",
+      "away": "Lyon",
+      "players": {
+        "real sociedad|orri steinn óskarsson": {
+          "name": "Orri Steinn Óskarsson",
+          "team": "Real Sociedad",
+          "goals": 1,
+          "assists": 0
+        },
+        "real sociedad|ander barrenetxea": {
+          "name": "Ander Barrenetxea",
+          "team": "Real Sociedad",
+          "goals": 0,
+          "assists": 1
+        },
+        "lyon|corentin tolisso": {
+          "name": "Corentin Tolisso",
+          "team": "Lyon",
+          "goals": 1,
+          "assists": 0
+        },
+        "lyon|tanner tessmann": {
+          "name": "Tanner Tessmann",
+          "team": "Lyon",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636337": {
+      "fixture_id": 1636337,
+      "date": "2026-11-05T17:45:00+00:00",
+      "home": "Sparta Praha",
+      "away": "Bournemouth",
+      "players": {
+        "sparta praha|ebrima singhateh": {
+          "name": "Ebrima Singhateh",
+          "team": "Sparta Praha",
+          "goals": 1,
+          "assists": 0
+        },
+        "sparta praha|jakub surovcik": {
+          "name": "Jakub Surovcik",
+          "team": "Sparta Praha",
+          "goals": 0,
+          "assists": 1
+        },
+        "bournemouth|tyler adams": {
+          "name": "Tyler Adams",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        },
+        "bournemouth|francisco evanilson": {
+          "name": "Francisco Evanilson",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 1
+        },
+        "bournemouth|ryan christie": {
+          "name": "Ryan Christie",
+          "team": "Bournemouth",
+          "goals": 0,
+          "assists": 1
+        },
+        "bournemouth|rayan vitor simplício rocha": {
+          "name": "Rayan Vitor Simplício Rocha",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636219": {
+      "fixture_id": 1636219,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "AZ Alkmaar",
+      "away": "Juventus",
+      "players": {
+        "juventus|teun koopmeiners": {
+          "name": "Teun Koopmeiners",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 0
+        },
+        "juventus|randal kolo muani": {
+          "name": "Randal Kolo Muani",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 1
+        },
+        "juventus|nick woltemade": {
+          "name": "Nick Woltemade",
+          "team": "Juventus",
+          "goals": 0,
+          "assists": 1
+        },
+        "az alkmaar|mexx meerdink": {
+          "name": "Mexx Meerdink",
+          "team": "AZ Alkmaar",
+          "goals": 1,
+          "assists": 0
+        },
+        "az alkmaar|elijah dijkstra": {
+          "name": "Elijah Dijkstra",
+          "team": "AZ Alkmaar",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636223": {
+      "fixture_id": 1636223,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Bayer Leverkusen",
+      "away": "Marseille",
+      "players": {
+        "marseille|amine gouiri": {
+          "name": "Amine Gouiri",
+          "team": "Marseille",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636229": {
+      "fixture_id": 1636229,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Benfica",
+      "away": "Lech Poznan",
+      "players": {
+        "benfica|rafa silva": {
+          "name": "Rafa Silva",
+          "team": "Benfica",
+          "goals": 1,
+          "assists": 0
+        },
+        "benfica|gianluca prestianni": {
+          "name": "Gianluca Prestianni",
+          "team": "Benfica",
+          "goals": 1,
+          "assists": 0
+        },
+        "benfica|heorhii sudakov": {
+          "name": "Heorhii Sudakov",
+          "team": "Benfica",
+          "goals": 1,
+          "assists": 1
+        },
+        "lech poznan|leo bengtsson": {
+          "name": "Leo Bengtsson",
+          "team": "Lech Poznan",
+          "goals": 1,
+          "assists": 0
+        },
+        "benfica|enzo barrenechea": {
+          "name": "Enzo Barrenechea",
+          "team": "Benfica",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636245": {
+      "fixture_id": 1636245,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Celta Vigo",
+      "away": "Union Saint-Gilloise",
+      "players": {
+        "celta vigo|pablo durán fernández": {
+          "name": "Pablo Durán Fernández",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        },
+        "celta vigo|sergio carreira vilarino": {
+          "name": "Sergio Carreira Vilarino",
+          "team": "Celta Vigo",
+          "goals": 0,
+          "assists": 1
+        },
+        "union saint-gilloise|besfort zeneli": {
+          "name": "Besfort Zeneli",
+          "team": "Union Saint-Gilloise",
+          "goals": 2,
+          "assists": 0
+        },
+        "union saint-gilloise|adem zorgane": {
+          "name": "Adem Zorgane",
+          "team": "Union Saint-Gilloise",
+          "goals": 0,
+          "assists": 1
+        },
+        "union saint-gilloise|kevin rodriguez": {
+          "name": "Kevin Rodriguez",
+          "team": "Union Saint-Gilloise",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636250": {
+      "fixture_id": 1636250,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Celtic",
+      "away": "Besiktas",
+      "players": {
+        "besiktas|junior olaitan": {
+          "name": "Junior Olaitan",
+          "team": "Besiktas",
+          "goals": 1,
+          "assists": 0
+        },
+        "celtic|callum osmand": {
+          "name": "Callum Osmand",
+          "team": "Celtic",
+          "goals": 1,
+          "assists": 1
+        },
+        "celtic|callum mcgregor": {
+          "name": "Callum McGregor",
+          "team": "Celtic",
+          "goals": 0,
+          "assists": 1
+        },
+        "celtic|camilo duran": {
+          "name": "Camilo Duran",
+          "team": "Celtic",
+          "goals": 2,
+          "assists": 0
+        },
+        "besiktas|orkun kökçü": {
+          "name": "Orkun Kökçü",
+          "team": "Besiktas",
+          "goals": 1,
+          "assists": 0
+        },
+        "besiktas|ernest poku": {
+          "name": "Ernest Poku",
+          "team": "Besiktas",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636264": {
+      "fixture_id": 1636264,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Hapoel Beer Sheva",
+      "away": "OFI",
+      "players": {
+        "ofi|achilleas poungouras": {
+          "name": "Achilleas Poungouras",
+          "team": "OFI",
+          "goals": 1,
+          "assists": 0
+        },
+        "ofi|taxiarchis fountas": {
+          "name": "Taxiarchis Fountas",
+          "team": "OFI",
+          "goals": 1,
+          "assists": 0
+        },
+        "ofi|nikolaos athanasiou": {
+          "name": "Nikolaos Athanasiou",
+          "team": "OFI",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636339": {
+      "fixture_id": 1636339,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Sturm Graz",
+      "away": "Celje",
+      "players": {
+        "celje|svit seslar": {
+          "name": "Svit Seslar",
+          "team": "Celje",
+          "goals": 2,
+          "assists": 0
+        },
+        "sturm graz|oumar diakité": {
+          "name": "Oumar Diakité",
+          "team": "Sturm Graz",
+          "goals": 2,
+          "assists": 0
+        },
+        "celje|benjamin verbič": {
+          "name": "Benjamin Verbič",
+          "team": "Celje",
+          "goals": 1,
+          "assists": 0
+        },
+        "celje|milot avdyli": {
+          "name": "Milot Avdyli",
+          "team": "Celje",
+          "goals": 0,
+          "assists": 1
+        },
+        "sturm graz|gizo mamageishvili": {
+          "name": "Gizo Mamageishvili",
+          "team": "Sturm Graz",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636345": {
+      "fixture_id": 1636345,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Sunderland",
+      "away": "Dinamo Zagreb",
+      "players": {
+        "dinamo zagreb|luka stojkovic": {
+          "name": "Luka Stojkovic",
+          "team": "Dinamo Zagreb",
+          "goals": 1,
+          "assists": 1
+        },
+        "dinamo zagreb|dion drena beljo": {
+          "name": "Dion Drena Beljo",
+          "team": "Dinamo Zagreb",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636347": {
+      "fixture_id": 1636347,
+      "date": "2026-11-05T20:00:00+00:00",
+      "home": "Torreense",
+      "away": "Ararat Armenia",
+      "players": {
+        "torreense|jorge aguirre de céspedes": {
+          "name": "Jorge Aguirre de Céspedes",
+          "team": "Torreense",
+          "goals": 1,
+          "assists": 0
+        },
+        "torreense|javi vazquez": {
+          "name": "Javi Vazquez",
+          "team": "Torreense",
+          "goals": 1,
+          "assists": 1
+        },
+        "ararat armenia|karen muradyan": {
+          "name": "Karen Muradyan",
+          "team": "Ararat Armenia",
+          "goals": 1,
+          "assists": 0
+        },
+        "ararat armenia|zhirayr shaghoyan": {
+          "name": "Zhirayr Shaghoyan",
+          "team": "Ararat Armenia",
+          "goals": 0,
+          "assists": 1
+        },
+        "ararat armenia|bruno wilson": {
+          "name": "Bruno Wilson",
+          "team": "Ararat Armenia",
+          "goals": 1,
+          "assists": 0
+        },
+        "ararat armenia|artur serobyan": {
+          "name": "Artur Serobyan",
+          "team": "Ararat Armenia",
+          "goals": 0,
+          "assists": 1
+        },
+        "torreense|david bruno": {
+          "name": "David Bruno",
+          "team": "Torreense",
+          "goals": 0,
+          "assists": 1
+        },
+        "torreense|musa drammeh": {
+          "name": "musa drammeh",
+          "team": "Torreense",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636244": {
+      "fixture_id": 1636244,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Celta Vigo",
+      "away": "Bournemouth",
+      "players": {
+        "celta vigo|iago aspas": {
+          "name": "Iago Aspas",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        },
+        "celta vigo|javier rueda garcía": {
+          "name": "Javier Rueda García",
+          "team": "Celta Vigo",
+          "goals": 0,
+          "assists": 1
+        },
+        "bournemouth|álvaro rodríguez": {
+          "name": "Álvaro Rodríguez",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        },
+        "bournemouth|amine adli": {
+          "name": "Amine Adli",
+          "team": "Bournemouth",
+          "goals": 0,
+          "assists": 1
+        },
+        "bournemouth|rayan vitor simplício rocha": {
+          "name": "Rayan Vitor Simplício Rocha",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        },
+        "bournemouth|marcus tavernier": {
+          "name": "Marcus Tavernier",
+          "team": "Bournemouth",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636255": {
+      "fixture_id": 1636255,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Dinamo Zagreb",
+      "away": "Bayer Leverkusen",
+      "players": {
+        "bayer leverkusen|malik tillman": {
+          "name": "Malik Tillman",
+          "team": "Bayer Leverkusen",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayer leverkusen|jarell quansah": {
+          "name": "Jarell Quansah",
+          "team": "Bayer Leverkusen",
+          "goals": 1,
+          "assists": 0
+        },
+        "bayer leverkusen|moussa diaby": {
+          "name": "Moussa Diaby",
+          "team": "Bayer Leverkusen",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636298": {
+      "fixture_id": 1636298,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Marseille",
+      "away": "Levski Sofia",
+      "players": {
+        "marseille|amine gouiri": {
+          "name": "Amine Gouiri",
+          "team": "Marseille",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636307": {
+      "fixture_id": 1636307,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Olympiacos",
+      "away": "Milan",
+      "players": {
+        "olympiacos|jota silva": {
+          "name": "Jota Silva",
+          "team": "Olympiacos",
+          "goals": 1,
+          "assists": 0
+        },
+        "olympiacos|remo freuler": {
+          "name": "Remo Freuler",
+          "team": "Olympiacos",
+          "goals": 0,
+          "assists": 1
+        },
+        "milan|omari hutchinson": {
+          "name": "Omari Hutchinson",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 2
+        },
+        "milan|alphadjo cissè": {
+          "name": "Alphadjo Cissè",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        },
+        "milan|christian pulisic": {
+          "name": "Christian Pulisic",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 1
+        },
+        "milan|diego moreira": {
+          "name": "Diego Moreira",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636315": {
+      "fixture_id": 1636315,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Plzen",
+      "away": "Benfica",
+      "players": {
+        "plzen|patrik hrošovský": {
+          "name": "Patrik Hrošovský",
+          "team": "Plzen",
+          "goals": 1,
+          "assists": 1
+        },
+        "plzen|lukáš červ": {
+          "name": "Lukáš Červ",
+          "team": "Plzen",
+          "goals": 0,
+          "assists": 1
+        },
+        "plzen|prince kwabena adu": {
+          "name": "Prince Kwabena Adu",
+          "team": "Plzen",
+          "goals": 1,
+          "assists": 0
+        },
+        "plzen|christopher kabongo": {
+          "name": "Christopher Kabongo",
+          "team": "Plzen",
+          "goals": 2,
+          "assists": 1
+        }
+      }
+    },
+    "1636329": {
+      "fixture_id": 1636329,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Union Saint-Gilloise",
+      "away": "Lech Poznan",
+      "players": {
+        "lech poznan|y. agnero": {
+          "name": "Y. Agnero",
+          "team": "Lech Poznan",
+          "goals": 1,
+          "assists": 0
+        },
+        "lech poznan|luis palma": {
+          "name": "Luis Palma",
+          "team": "Lech Poznan",
+          "goals": 1,
+          "assists": 1
+        },
+        "union saint-gilloise|raul florucz": {
+          "name": "Raul Florucz",
+          "team": "Union Saint-Gilloise",
+          "goals": 1,
+          "assists": 0
+        },
+        "union saint-gilloise|louis patris": {
+          "name": "Louis Patris",
+          "team": "Union Saint-Gilloise",
+          "goals": 0,
+          "assists": 2
+        },
+        "union saint-gilloise|kevin rodriguez": {
+          "name": "Kevin Rodriguez",
+          "team": "Union Saint-Gilloise",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636334": {
+      "fixture_id": 1636334,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Red Bull Salzburg",
+      "away": "Ararat Armenia",
+      "players": {
+        "red bull salzburg|bartosz mazurek": {
+          "name": "Bartosz Mazurek",
+          "team": "Red Bull Salzburg",
+          "goals": 2,
+          "assists": 0
+        },
+        "red bull salzburg|leandro morgalla": {
+          "name": "Leandro Morgalla",
+          "team": "Red Bull Salzburg",
+          "goals": 0,
+          "assists": 1
+        },
+        "red bull salzburg|soumaila diabate": {
+          "name": "Soumaila Diabate",
+          "team": "Red Bull Salzburg",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636231": {
+      "fixture_id": 1636231,
+      "date": "2026-11-26T17:45:00+00:00",
+      "home": "Besiktas",
+      "away": "Hapoel Beer Sheva",
+      "players": {
+        "besiktas|junior olaitan": {
+          "name": "Junior Olaitan",
+          "team": "Besiktas",
+          "goals": 1,
+          "assists": 0
+        },
+        "besiktas|orkun kökçü": {
+          "name": "Orkun Kökçü",
+          "team": "Besiktas",
+          "goals": 1,
+          "assists": 0
+        },
+        "besiktas|dušan vlahović": {
+          "name": "Dušan Vlahović",
+          "team": "Besiktas",
+          "goals": 0,
+          "assists": 1
+        },
+        "hapoel beer sheva|javon east": {
+          "name": "Javon East",
+          "team": "Hapoel Beer Sheva",
+          "goals": 1,
+          "assists": 0
+        },
+        "hapoel beer sheva|joão victor": {
+          "name": "João Victor",
+          "team": "Hapoel Beer Sheva",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636214": {
+      "fixture_id": 1636214,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Anderlecht",
+      "away": "Hoffenheim",
+      "players": {
+        "hoffenheim|adam hložek": {
+          "name": "Adam Hložek",
+          "team": "Hoffenheim",
+          "goals": 1,
+          "assists": 1
+        },
+        "hoffenheim|fisnik asllani": {
+          "name": "Fisnik Asllani",
+          "team": "Hoffenheim",
+          "goals": 3,
+          "assists": 1
+        },
+        "hoffenheim|alexander prass": {
+          "name": "Alexander Prass",
+          "team": "Hoffenheim",
+          "goals": 0,
+          "assists": 2
+        },
+        "anderlecht|ali maamar": {
+          "name": "Ali Maamar",
+          "team": "Anderlecht",
+          "goals": 1,
+          "assists": 0
+        },
+        "anderlecht|marco kana": {
+          "name": "Marco Kana",
+          "team": "Anderlecht",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636216": {
+      "fixture_id": 1636216,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Ararat Armenia",
+      "away": "NEC Nijmegen",
+      "players": {
+        "ararat armenia|carlos henrique frança freires": {
+          "name": "Carlos Henrique França Freires",
+          "team": "Ararat Armenia",
+          "goals": 2,
+          "assists": 0
+        },
+        "ararat armenia|sandro lima": {
+          "name": "Sandro Lima",
+          "team": "Ararat Armenia",
+          "goals": 0,
+          "assists": 1
+        },
+        "nec nijmegen|noe lebreton": {
+          "name": "Noe Lebreton",
+          "team": "NEC Nijmegen",
+          "goals": 1,
+          "assists": 0
+        },
+        "nec nijmegen|tjaronn chery": {
+          "name": "Tjaronn Chery",
+          "team": "NEC Nijmegen",
+          "goals": 0,
+          "assists": 1
+        },
+        "nec nijmegen|kaj sierhuis": {
+          "name": "Kaj Sierhuis",
+          "team": "NEC Nijmegen",
+          "goals": 1,
+          "assists": 0
+        },
+        "nec nijmegen|jamiro monteiro": {
+          "name": "Jamiro Monteiro",
+          "team": "NEC Nijmegen",
+          "goals": 0,
+          "assists": 1
+        },
+        "nec nijmegen|bryan linssen": {
+          "name": "Bryan Linssen",
+          "team": "NEC Nijmegen",
+          "goals": 1,
+          "assists": 0
+        },
+        "nec nijmegen|kevin kers": {
+          "name": "Kevin Kers",
+          "team": "NEC Nijmegen",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636221": {
+      "fixture_id": 1636221,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "AZ Alkmaar",
+      "away": "Sturm Graz",
+      "players": {
+        "az alkmaar|bendegúz kovács": {
+          "name": "Bendegúz Kovács",
+          "team": "AZ Alkmaar",
+          "goals": 1,
+          "assists": 0
+        },
+        "az alkmaar|peer koopmeiners": {
+          "name": "Peer Koopmeiners",
+          "team": "AZ Alkmaar",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636240": {
+      "fixture_id": 1636240,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Celje",
+      "away": "Olympiacos",
+      "players": {
+        "celje|benjamin verbič": {
+          "name": "Benjamin Verbič",
+          "team": "Celje",
+          "goals": 1,
+          "assists": 0
+        },
+        "celje|svit seslar": {
+          "name": "Svit Seslar",
+          "team": "Celje",
+          "goals": 0,
+          "assists": 1
+        },
+        "olympiacos|jota silva": {
+          "name": "Jota Silva",
+          "team": "Olympiacos",
+          "goals": 1,
+          "assists": 0
+        },
+        "olympiacos|roman yaremchuk": {
+          "name": "Roman Yaremchuk",
+          "team": "Olympiacos",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636263": {
+      "fixture_id": 1636263,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Hapoel Beer Sheva",
+      "away": "Juventus",
+      "players": {
+        "juventus|jeff ekhator": {
+          "name": "Jeff Ekhator",
+          "team": "Juventus",
+          "goals": 2,
+          "assists": 2
+        },
+        "juventus|randal kolo muani": {
+          "name": "Randal Kolo Muani",
+          "team": "Juventus",
+          "goals": 2,
+          "assists": 1
+        },
+        "juventus|nicolás iván gonzalez": {
+          "name": "Nicolás Iván Gonzalez",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 0
+        },
+        "juventus|zeki çelik": {
+          "name": "Zeki Çelik",
+          "team": "Juventus",
+          "goals": 0,
+          "assists": 1
+        },
+        "hapoel beer sheva|joão victor": {
+          "name": "João Victor",
+          "team": "Hapoel Beer Sheva",
+          "goals": 1,
+          "assists": 0
+        },
+        "hapoel beer sheva|zahi ahmed": {
+          "name": "zahi ahmed",
+          "team": "Hapoel Beer Sheva",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636271": {
+      "fixture_id": 1636271,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Jagiellonia",
+      "away": "Crystal Palace",
+      "players": {
+        "crystal palace|jörgen strand larsen": {
+          "name": "Jörgen Strand Larsen",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|quinten timber": {
+          "name": "Quinten Timber",
+          "team": "Crystal Palace",
+          "goals": 0,
+          "assists": 1
+        },
+        "jagiellonia|ousmane sow": {
+          "name": "Ousmane Sow",
+          "team": "Jagiellonia",
+          "goals": 1,
+          "assists": 0
+        },
+        "jagiellonia|kamil jóźwiak": {
+          "name": "Kamil Jóźwiak",
+          "team": "Jagiellonia",
+          "goals": 0,
+          "assists": 1
+        },
+        "jagiellonia|kajetan·szmyt": {
+          "name": "Kajetan·Szmyt",
+          "team": "Jagiellonia",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|eddie nketiah": {
+          "name": "Eddie Nketiah",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|jean-philippe mateta": {
+          "name": "Jean-Philippe Mateta",
+          "team": "Crystal Palace",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1636297": {
+      "fixture_id": 1636297,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Marseille",
+      "away": "Celta Vigo",
+      "players": {
+        "celta vigo|hugo alvarez antunez": {
+          "name": "Hugo Alvarez Antunez",
+          "team": "Celta Vigo",
+          "goals": 1,
+          "assists": 0
+        },
+        "celta vigo|pablo durán fernández": {
+          "name": "Pablo Durán Fernández",
+          "team": "Celta Vigo",
+          "goals": 0,
+          "assists": 1
+        },
+        "marseille|igor paixão": {
+          "name": "Igor Paixão",
+          "team": "Marseille",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636313": {
+      "fixture_id": 1636313,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Omonia Nicosia",
+      "away": "Celtic",
+      "players": {
+        "omonia nicosia|muamer tanković": {
+          "name": "Muamer Tanković",
+          "team": "Omonia Nicosia",
+          "goals": 1,
+          "assists": 0
+        },
+        "celtic|camilo duran": {
+          "name": "Camilo Duran",
+          "team": "Celtic",
+          "goals": 1,
+          "assists": 0
+        },
+        "celtic|benjamin nygren": {
+          "name": "Benjamin Nygren",
+          "team": "Celtic",
+          "goals": 0,
+          "assists": 1
+        },
+        "omonia nicosia|ewandro": {
+          "name": "Ewandro",
+          "team": "Omonia Nicosia",
+          "goals": 1,
+          "assists": 0
+        },
+        "celtic|yang hyun-jun": {
+          "name": "Yang Hyun-Jun",
+          "team": "Celtic",
+          "goals": 1,
+          "assists": 0
+        },
+        "celtic|kieran tierney": {
+          "name": "Kieran Tierney",
+          "team": "Celtic",
+          "goals": 0,
+          "assists": 1
+        },
+        "celtic|kasper hogh": {
+          "name": "Kasper Hogh",
+          "team": "Celtic",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1636323": {
+      "fixture_id": 1636323,
+      "date": "2026-12-10T17:45:00+00:00",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb",
+      "players": {
+        "dinamo zagreb|dani rodríguez": {
+          "name": "Dani Rodríguez",
+          "team": "Dinamo Zagreb",
+          "goals": 1,
+          "assists": 0
+        },
+        "rennes|sebastian szymański": {
+          "name": "Sebastian Szymański",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        },
+        "rennes|mahamadou nagida": {
+          "name": "Mahamadou Nagida",
+          "team": "Rennes",
+          "goals": 0,
+          "assists": 1
+        },
+        "rennes|esteban lepaul": {
+          "name": "Esteban Lepaul",
+          "team": "Rennes",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    }
+  }
 }

@@ -1,4 +1,375 @@
 {
   "version": 1,
-  "fixtures": {}
+  "fixtures": {
+    "1550201": {
+      "fixture_id": 1550201,
+      "date": "2026-11-22T11:30:00+00:00",
+      "home": "Juventus",
+      "away": "Venezia",
+      "players": {
+        "juventus|nick woltemade": {
+          "name": "Nick Woltemade",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 1
+        },
+        "juventus|teun koopmeiners": {
+          "name": "Teun Koopmeiners",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 0
+        },
+        "juventus|juan cabal": {
+          "name": "Juan Cabal",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 0
+        },
+        "juventus|edon zhegrova": {
+          "name": "Edon Zhegrova",
+          "team": "Juventus",
+          "goals": 0,
+          "assists": 1
+        },
+        "juventus|randal kolo muani": {
+          "name": "Randal Kolo Muani",
+          "team": "Juventus",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1550199": {
+      "fixture_id": 1550199,
+      "date": "2026-11-22T14:00:00+00:00",
+      "home": "Bologna",
+      "away": "Udinese",
+      "players": {
+        "bologna|nadir zortea": {
+          "name": "Nadir Zortea",
+          "team": "Bologna",
+          "goals": 1,
+          "assists": 0
+        },
+        "bologna|jens odgaard": {
+          "name": "Jens Odgaard",
+          "team": "Bologna",
+          "goals": 0,
+          "assists": 1
+        },
+        "udinese|nicolo zaniolo": {
+          "name": "Nicolo Zaniolo",
+          "team": "Udinese",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1550206": {
+      "fixture_id": 1550206,
+      "date": "2026-11-22T14:00:00+00:00",
+      "home": "Sassuolo",
+      "away": "Genoa",
+      "players": {
+        "genoa|milutin osmajić": {
+          "name": "Milutin Osmajić",
+          "team": "Genoa",
+          "goals": 2,
+          "assists": 0
+        },
+        "genoa|hamed junior traorè": {
+          "name": "Hamed Junior Traorè",
+          "team": "Genoa",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1550197": {
+      "fixture_id": 1550197,
+      "date": "2026-11-22T17:00:00+00:00",
+      "home": "Milan",
+      "away": "Frosinone",
+      "players": {
+        "milan|gonçalo ramos": {
+          "name": "Gonçalo Ramos",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        },
+        "milan|adrien rabiot": {
+          "name": "Adrien Rabiot",
+          "team": "Milan",
+          "goals": 0,
+          "assists": 2
+        },
+        "frosinone|patrizio masini": {
+          "name": "Patrizio Masini",
+          "team": "Frosinone",
+          "goals": 1,
+          "assists": 0
+        },
+        "milan|ardon jashari": {
+          "name": "Ardon Jashari",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        },
+        "milan|alphadjo cissè": {
+          "name": "Alphadjo Cissè",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        },
+        "milan|diego moreira": {
+          "name": "Diego Moreira",
+          "team": "Milan",
+          "goals": 0,
+          "assists": 1
+        },
+        "milan|christian pulisic": {
+          "name": "Christian Pulisic",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1550212": {
+      "fixture_id": 1550212,
+      "date": "2026-11-30T17:30:00+00:00",
+      "home": "Lecce",
+      "away": "Atalanta",
+      "players": {
+        "atalanta|elif  elmas": {
+          "name": "Elif  Elmas",
+          "team": "Atalanta",
+          "goals": 1,
+          "assists": 0
+        },
+        "atalanta|nicola zalewski": {
+          "name": "Nicola Zalewski",
+          "team": "Atalanta",
+          "goals": 0,
+          "assists": 2
+        },
+        "atalanta|nikola krstović": {
+          "name": "Nikola Krstović",
+          "team": "Atalanta",
+          "goals": 1,
+          "assists": 0
+        },
+        "lecce|medon berisha": {
+          "name": "Medon Berisha",
+          "team": "Lecce",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1550208": {
+      "fixture_id": 1550208,
+      "date": "2026-11-30T19:45:00+00:00",
+      "home": "Cagliari",
+      "away": "Milan",
+      "players": {
+        "milan|adrien rabiot": {
+          "name": "Adrien Rabiot",
+          "team": "Milan",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1550224": {
+      "fixture_id": 1550224,
+      "date": "2026-12-05T14:00:00+00:00",
+      "home": "Monza",
+      "away": "Como",
+      "players": {
+        "monza|gustavo varela": {
+          "name": "Gustavo Varela",
+          "team": "Monza",
+          "goals": 1,
+          "assists": 0
+        },
+        "monza|ricardo mangas": {
+          "name": "Ricardo Mangas",
+          "team": "Monza",
+          "goals": 1,
+          "assists": 1
+        },
+        "monza|dany mota": {
+          "name": "Dany Mota",
+          "team": "Monza",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1550220": {
+      "fixture_id": 1550220,
+      "date": "2026-12-05T17:00:00+00:00",
+      "home": "Frosinone",
+      "away": "Inter",
+      "players": {
+        "frosinone|farès ghedjemis": {
+          "name": "Farès Ghedjemis",
+          "team": "Frosinone",
+          "goals": 1,
+          "assists": 0
+        },
+        "frosinone|alessio zerbin": {
+          "name": "Alessio Zerbin",
+          "team": "Frosinone",
+          "goals": 1,
+          "assists": 2
+        },
+        "inter|marcus thuram": {
+          "name": "Marcus Thuram",
+          "team": "Inter",
+          "goals": 1,
+          "assists": 0
+        },
+        "inter|federico dimarco": {
+          "name": "Federico Dimarco",
+          "team": "Inter",
+          "goals": 0,
+          "assists": 1
+        },
+        "frosinone|anthony oyono": {
+          "name": "Anthony Oyono",
+          "team": "Frosinone",
+          "goals": 1,
+          "assists": 0
+        },
+        "frosinone|tomas bobcek": {
+          "name": "Tomas Bobcek",
+          "team": "Frosinone",
+          "goals": 1,
+          "assists": 1
+        },
+        "inter|pio esposito": {
+          "name": "Pio Esposito",
+          "team": "Inter",
+          "goals": 2,
+          "assists": 0
+        },
+        "inter|lautaro martínez": {
+          "name": "Lautaro Martínez",
+          "team": "Inter",
+          "goals": 0,
+          "assists": 1
+        },
+        "inter|luis henrique": {
+          "name": "Luis Henrique",
+          "team": "Inter",
+          "goals": 1,
+          "assists": 0
+        },
+        "inter|curtis jones": {
+          "name": "Curtis Jones",
+          "team": "Inter",
+          "goals": 0,
+          "assists": 1
+        },
+        "inter|andy diouf": {
+          "name": "Andy Diouf",
+          "team": "Inter",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1550225": {
+      "fixture_id": 1550225,
+      "date": "2026-12-05T19:45:00+00:00",
+      "home": "Napoli",
+      "away": "Lecce",
+      "players": {
+        "lecce|willem geubbels": {
+          "name": "Willem Geubbels",
+          "team": "Lecce",
+          "goals": 1,
+          "assists": 0
+        },
+        "lecce|jamil siebert": {
+          "name": "Jamil Siebert",
+          "team": "Lecce",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1550226": {
+      "fixture_id": 1550226,
+      "date": "2026-12-07T17:30:00+00:00",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "players": {
+        "sassuolo|kieron bowie": {
+          "name": "Kieron Bowie",
+          "team": "Sassuolo",
+          "goals": 1,
+          "assists": 0
+        },
+        "venezia|andrea adorante": {
+          "name": "Andrea Adorante",
+          "team": "Venezia",
+          "goals": 2,
+          "assists": 0
+        },
+        "venezia|antoine hainaut": {
+          "name": "Antoine Hainaut",
+          "team": "Venezia",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1550219": {
+      "fixture_id": 1550219,
+      "date": "2026-12-07T19:45:00+00:00",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "players": {
+        "cagliari|michel adopo": {
+          "name": "Michel Adopo",
+          "team": "Cagliari",
+          "goals": 1,
+          "assists": 0
+        },
+        "cagliari|daniel maldini": {
+          "name": "Daniel Maldini",
+          "team": "Cagliari",
+          "goals": 0,
+          "assists": 1
+        },
+        "fiorentina|mateo pellegrino": {
+          "name": "Mateo Pellegrino",
+          "team": "Fiorentina",
+          "goals": 2,
+          "assists": 0
+        },
+        "fiorentina|álex jiménez": {
+          "name": "Álex Jiménez",
+          "team": "Fiorentina",
+          "goals": 0,
+          "assists": 1
+        },
+        "fiorentina|christ inao oulaï": {
+          "name": "Christ Inao Oulaï",
+          "team": "Fiorentina",
+          "goals": 1,
+          "assists": 0
+        },
+        "fiorentina|beto": {
+          "name": "Beto",
+          "team": "Fiorentina",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    }
+  }
 }
