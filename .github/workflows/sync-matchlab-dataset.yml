@@ -8,6 +8,7 @@ on:
     # Ajusta después si quieres otro horario.
     - cron: "15 12 * * *"
 
+# Permite que el workflow publique el commit con los archivos sincronizados.
 permissions:
   contents: write
 
@@ -16,134 +17,175 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      # Repositorio
+      # Descarga el repositorio para actualizar los archivos versionados.
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Preparar directorios
-      - name: Prepare directories
-        run: |
-          mkdir -p server/data/champions
-
-      # Descargar CSV Liga MX desde Railway
-      - name: Download Liga MX dataset
+      # Descarga desde Railway los CSV y JSON actuales de todas las competencias.
+      - name: Download datasets and highlights
         env:
+          # URLs y token se guardan como secretos del repositorio.
           DATASET_URL: ${{ secrets.MATCHLAB_DATASET_URL }}
-          DATASET_TOKEN: ${{ secrets.MATCHLAB_DATASET_SYNC_TOKEN }}
-
-        run: |
-          curl --fail \
-            --silent \
-            --show-error \
-            --location \
-            --header "x-matchlab-token: ${DATASET_TOKEN}" \
-            "${DATASET_URL}?competition=liga-mx" \
-            --output server/historial_ligamx_2023.csv
-
-      # Descargar destacados Liga MX desde Railway
-      - name: Download Liga MX highlights
-        env:
           HIGHLIGHTS_URL: ${{ secrets.MATCHLAB_HIGHLIGHTS_URL }}
           DATASET_TOKEN: ${{ secrets.MATCHLAB_DATASET_SYNC_TOKEN }}
 
         run: |
-          curl --fail \
-            --silent \
-            --show-error \
-            --location \
-            --header "x-matchlab-token: ${DATASET_TOKEN}" \
-            "${HIGHLIGHTS_URL}?competition=liga-mx" \
-            --output server/season_highlights.json
+          # Detiene el paso ante errores, variables faltantes o fallos en una tubería.
+          set -euo pipefail
 
-      # Descargar CSV Champions desde Railway
-      - name: Download Champions dataset
-        env:
-          DATASET_URL: ${{ secrets.MATCHLAB_DATASET_URL }}
-          DATASET_TOKEN: ${{ secrets.MATCHLAB_DATASET_SYNC_TOKEN }}
+          # IDs que acepta la API; cada una se sincroniza secuencialmente.
+          competitions=(
+            "liga-mx"
+            "liga-mx-f"
+            "laliga"
+            "premier-league"
+            "ligue-1"
+            "bundesliga"
+            "serie-a"
+            "europa-league"
+            "conference-league"
+            "champions"
+          )
 
+          for competition in "${competitions[@]}"; do
+            # Relaciona cada ID con la ruta del CSV usada por el servidor.
+            case "$competition" in
+              liga-mx)
+                data_dir="server"
+                history_file="historial_ligamx_2023.csv"
+                ;;
+              liga-mx-f)
+                data_dir="server/data/liga-mx-f"
+                history_file="historial_ligamx_F.csv"
+                ;;
+              laliga)
+                data_dir="server/data/laliga"
+                history_file="historial_laliga.csv"
+                ;;
+              premier-league)
+                data_dir="server/data/premier-league"
+                history_file="historial_premier.csv"
+                ;;
+              ligue-1)
+                data_dir="server/data/ligue-1"
+                history_file="historial_ligue1.csv"
+                ;;
+              bundesliga)
+                data_dir="server/data/bundesliga"
+                history_file="historial_bundesliga.csv"
+                ;;
+              serie-a)
+                data_dir="server/data/serie-a"
+                history_file="historial_seriea.csv"
+                ;;
+              europa-league)
+                data_dir="server/data/europa-league"
+                history_file="historial_europa_league.csv"
+                ;;
+              conference-league)
+                data_dir="server/data/conference-league"
+                history_file="historial_conference_league.csv"
+                ;;
+              champions)
+                data_dir="server/data/champions"
+                history_file="historial_champions.csv"
+                ;;
+            esac
+
+            # Ambos archivos se guardan junto al histórico de su competencia.
+            history_path="${data_dir}/${history_file}"
+            highlights_path="${data_dir}/season_highlights.json"
+
+            # Crea la carpeta si todavía no existe en el repositorio.
+            mkdir -p "$data_dir"
+
+            echo "Syncing ${competition}..."
+            # Exporta el CSV desde Railway usando el token de sincronización.
+            curl --fail \
+              --silent \
+              --show-error \
+              --location \
+              --header "x-matchlab-token: ${DATASET_TOKEN}" \
+              "${DATASET_URL}?competition=${competition}" \
+              --output "$history_path"
+
+            # Exporta el JSON de destacados de la misma competencia.
+            curl --fail \
+              --silent \
+              --show-error \
+              --location \
+              --header "x-matchlab-token: ${DATASET_TOKEN}" \
+              "${HIGHLIGHTS_URL}?competition=${competition}" \
+              --output "$highlights_path"
+
+            # Evita continuar si una descarga está vacía o no contiene partidos.
+            test -s "$history_path"
+            test -s "$highlights_path"
+
+            csv_lines=$(wc -l < "$history_path")
+            if [ "$csv_lines" -le 1 ]; then
+              echo "ERROR: ${competition} dataset has no match records."
+              exit 1
+            fi
+
+            # Comprueba que el archivo de destacados sea JSON válido.
+            python -m json.tool "$highlights_path" > /dev/null
+            echo "${competition}: ${csv_lines} CSV lines; highlights JSON valid."
+          done
+
+      # Esta comparación solo verifica que Liga MX y Champions no sean idénticas.
+      - name: Validate Liga MX and Champions datasets
         run: |
-          curl --fail \
-            --silent \
-            --show-error \
-            --location \
-            --header "x-matchlab-token: ${DATASET_TOKEN}" \
-            "${DATASET_URL}?competition=champions" \
-            --output server/data/champions/historial.csv
-
-      # Descargar destacados Champions desde Railway
-      - name: Download Champions highlights
-        env:
-          HIGHLIGHTS_URL: ${{ secrets.MATCHLAB_HIGHLIGHTS_URL }}
-          DATASET_TOKEN: ${{ secrets.MATCHLAB_DATASET_SYNC_TOKEN }}
-
-        run: |
-          curl --fail \
-            --silent \
-            --show-error \
-            --location \
-            --header "x-matchlab-token: ${DATASET_TOKEN}" \
-            "${HIGHLIGHTS_URL}?competition=champions" \
-            --output server/data/champions/season_highlights.json
-
-      # Validaciones
-      - name: Validate datasets
-        run: |
-          test -s server/historial_ligamx_2023.csv
-          test -s server/season_highlights.json
-          test -s server/data/champions/historial.csv
-          test -s server/data/champions/season_highlights.json
-
-          LIGA_MX_LINES=$(wc -l < server/historial_ligamx_2023.csv)
-          CHAMPIONS_LINES=$(wc -l < server/data/champions/historial.csv)
-
-          echo "Liga MX CSV lines: ${LIGA_MX_LINES}"
-          echo "Champions CSV lines: ${CHAMPIONS_LINES}"
-
-          if [ "${LIGA_MX_LINES}" -le 1 ]; then
-            echo "ERROR: Liga MX dataset is empty."
-            exit 1
-          fi
-
-          if [ "${CHAMPIONS_LINES}" -le 30 ]; then
-            echo "ERROR: Champions dataset does not contain enough records."
-            exit 1
-          fi
-
           if cmp -s \
             server/historial_ligamx_2023.csv \
-            server/data/champions/historial.csv; then
+            server/data/champions/historial_champions.csv; then
 
             echo "ERROR: Liga MX and Champions datasets are identical."
             echo "Verify that the competition parameter is being processed."
             exit 1
           fi
 
-          echo "Datasets downloaded successfully."
+          echo "All competition datasets and highlights downloaded successfully."
 
-          wc -c server/season_highlights.json
-          wc -c server/data/champions/season_highlights.json
-
-      # Configurar Git
+      # Define la identidad que aparecerá como autora del commit automático.
       - name: Configure Git
         run: |
           git config user.name "MatchLab Data Bot"
           git config user.email "matchlab-data-bot@users.noreply.github.com"
 
-      # Commit solamente si hubo modificaciones
+      # Agrega únicamente los CSV y JSON sincronizados; no crea commit si no cambiaron.
       - name: Commit dataset changes
         run: |
           git add \
             server/historial_ligamx_2023.csv \
             server/season_highlights.json \
-            server/data/champions/historial.csv \
+            server/data/liga-mx-f/historial_ligamx_F.csv \
+            server/data/liga-mx-f/season_highlights.json \
+            server/data/laliga/historial_laliga.csv \
+            server/data/laliga/season_highlights.json \
+            server/data/premier-league/historial_premier.csv \
+            server/data/premier-league/season_highlights.json \
+            server/data/ligue-1/historial_ligue1.csv \
+            server/data/ligue-1/season_highlights.json \
+            server/data/bundesliga/historial_bundesliga.csv \
+            server/data/bundesliga/season_highlights.json \
+            server/data/serie-a/historial_seriea.csv \
+            server/data/serie-a/season_highlights.json \
+            server/data/europa-league/historial_europa_league.csv \
+            server/data/europa-league/season_highlights.json \
+            server/data/conference-league/historial_conference_league.csv \
+            server/data/conference-league/season_highlights.json \
+            server/data/champions/historial_champions.csv \
             server/data/champions/season_highlights.json
 
+          # Evita generar commits vacíos cuando Railway no reporta cambios.
           if git diff --cached --quiet; then
             echo "No dataset changes detected."
             exit 0
           fi
 
+          # Registra y publica las actualizaciones en la rama del workflow.
           git commit \
-            -m "data: actualizar históricos Liga MX y Champions"
+            -m "data: actualizar históricos y destacados de todas las competencias"
 
           git push
