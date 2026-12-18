@@ -79,4 +79,4 @@ también la interfaz en tamaños móvil y escritorio cuando sea posible.
 Para cambios exclusivamente documentales no se requiere compilación.
 
 `python build_release.py` limpia y regenera `release/MatchLab`; no lo ejecutes
-para una comprobación ordinaria sin considerar su efecto sobre ese directorio.
+para una comprobación ordinaria.
