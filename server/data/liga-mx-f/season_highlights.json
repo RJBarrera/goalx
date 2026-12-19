@@ -855,6 +855,56 @@
           "assists": 1
         }
       }
+    },
+    "1657652": {
+      "fixture_id": 1657652,
+      "date": "2026-12-19T02:00:00+00:00",
+      "home": "Monterrey W",
+      "away": "América W",
+      "players": {
+        "monterrey w|diana laura garcía castillo": {
+          "name": "Diana Laura García Castillo",
+          "team": "Monterrey W",
+          "goals": 1,
+          "assists": 0
+        },
+        "monterrey w|jermaine seoposenwe": {
+          "name": "Jermaine Seoposenwe",
+          "team": "Monterrey W",
+          "goals": 0,
+          "assists": 1
+        },
+        "monterrey w|lucía garcía": {
+          "name": "Lucía García",
+          "team": "Monterrey W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|irene guerrero sanmartín": {
+          "name": "Irene Guerrero Sanmartín",
+          "team": "América W",
+          "goals": 2,
+          "assists": 1
+        },
+        "américa w|scarlett nefer camberos becerra": {
+          "name": "Scarlett Nefer Camberos Becerra",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        },
+        "américa w|geyse": {
+          "name": "Geyse",
+          "team": "América W",
+          "goals": 0,
+          "assists": 2
+        },
+        "américa w|angelique montserrat saldívar pavón": {
+          "name": "Angelique Montserrat Saldívar Pavón",
+          "team": "América W",
+          "goals": 1,
+          "assists": 0
+        }
+      }
     }
   }
 }
