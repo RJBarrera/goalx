@@ -1346,3 +1346,12 @@ fixture_id,date,referee,home_team,away_team,home_goals,away_goals,home_corners,a
 1575252,2026-12-13T14:30:00+00:00,Sascha Stegemann,FSV Mainz 05,SC Freiburg,1,4,6,3,9,4,1,5,6,9,5,5,11,14
 1575248,2026-12-13T16:30:00+00:00,Felix Zwayer,1899 Hoffenheim,Bayern München,3,1,4,3,7,3,0,3,9,2,10,6,19,8
 1575255,2026-12-13T18:30:00+00:00,Sören Storks,Werder Bremen,Bayer Leverkusen,0,3,3,6,9,3,2,5,3,5,7,13,10,18
+1575257,2026-12-18T19:30:00+00:00,Timo Gerach,Bayern München,Werder Bremen,2,0,8,1,9,0,0,0,9,4,10,3,19,7
+1575259,2026-12-19T14:30:00+00:00,Daniel Siebert,Bayer Leverkusen,Eintracht Frankfurt,4,1,7,5,12,1,4,5,7,3,8,13,15,16
+1575261,2026-12-19T14:30:00+00:00,Harm Osmers,FC Augsburg,SC Paderborn 07,3,2,6,0,6,2,2,4,6,7,11,2,17,9
+1575264,2026-12-19T14:30:00+00:00,Daniel Schlager,SV Elversberg,Hamburger SV,1,1,7,5,12,2,5,7,7,3,12,2,19,5
+1575265,2026-12-19T14:30:00+00:00,Max Burda,FSV Mainz 05,1. FC Köln,2,2,10,4,14,1,2,3,6,4,13,6,19,10
+1575258,2026-12-19T17:30:00+00:00,Robert Schröder,RB Leipzig,Borussia Dortmund,2,0,7,3,10,2,4,6,8,0,17,7,25,7
+1575260,2026-12-20T14:30:00+00:00,Sven Jablonski,SC Freiburg,VfB Stuttgart,2,1,5,9,14,0,2,2,8,5,12,9,20,14
+1575262,2026-12-20T16:30:00+00:00,Florian Exner,Union Berlin,1899 Hoffenheim,1,5,5,4,9,3,2,5,4,11,9,8,13,19
+1575263,2026-12-20T18:30:00+00:00,Benjamin Brand,FC Schalke 04,Borussia Mönchengladbach,2,1,6,8,14,2,2,4,4,6,8,16,12,22
