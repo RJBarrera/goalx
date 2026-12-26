@@ -1012,6 +1012,117 @@
           "assists": 0
         }
       }
+    },
+    "1557527": {
+      "fixture_id": 1557527,
+      "date": "2026-12-26T12:30:00+00:00",
+      "home": "Aston Villa",
+      "away": "Leeds",
+      "players": {
+        "aston villa|nicolas jackson": {
+          "name": "Nicolas Jackson",
+          "team": "Aston Villa",
+          "goals": 1,
+          "assists": 0
+        },
+        "aston villa|johan manzambi": {
+          "name": "Johan Manzambi",
+          "team": "Aston Villa",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557530": {
+      "fixture_id": 1557530,
+      "date": "2026-12-26T15:00:00+00:00",
+      "home": "Everton",
+      "away": "Sunderland",
+      "players": {
+        "sunderland|nilson angulo": {
+          "name": "Nilson Angulo",
+          "team": "Sunderland",
+          "goals": 1,
+          "assists": 0
+        },
+        "sunderland|luke o'nien": {
+          "name": "Luke O'Nien",
+          "team": "Sunderland",
+          "goals": 0,
+          "assists": 1
+        },
+        "sunderland|noah sadiki": {
+          "name": "Noah Sadiki",
+          "team": "Sunderland",
+          "goals": 1,
+          "assists": 0
+        },
+        "sunderland|timur tutierov": {
+          "name": "Timur Tutierov",
+          "team": "Sunderland",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557531": {
+      "fixture_id": 1557531,
+      "date": "2026-12-26T15:00:00+00:00",
+      "home": "Fulham",
+      "away": "Brighton",
+      "players": {
+        "brighton|jack hinshelwood": {
+          "name": "Jack Hinshelwood",
+          "team": "Brighton",
+          "goals": 2,
+          "assists": 0
+        },
+        "brighton|maxim de cuyper": {
+          "name": "Maxim De Cuyper",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|charalampos kostoulas": {
+          "name": "Charalampos Kostoulas",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        },
+        "brighton|olivier boscagli": {
+          "name": "Olivier Boscagli",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|yasin ayari": {
+          "name": "Yasin Ayari",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557533": {
+      "fixture_id": 1557533,
+      "date": "2026-12-26T15:00:00+00:00",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "players": {}
+    },
+    "1557536": {
+      "fixture_id": 1557536,
+      "date": "2026-12-26T15:00:00+00:00",
+      "home": "Tottenham",
+      "away": "Bournemouth",
+      "players": {
+        "tottenham|james maddison": {
+          "name": "James Maddison",
+          "team": "Tottenham",
+          "goals": 1,
+          "assists": 0
+        }
+      }
     }
   }
 }
