@@ -1123,6 +1123,114 @@
           "assists": 0
         }
       }
+    },
+    "1557532": {
+      "fixture_id": 1557532,
+      "date": "2026-12-26T17:30:00+00:00",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "players": {
+        "liverpool|alexis mac allister": {
+          "name": "Alexis Mac Allister",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|dominik szoboszlai": {
+          "name": "Dominik Szoboszlai",
+          "team": "Liverpool",
+          "goals": 0,
+          "assists": 1
+        },
+        "hull city|john egan": {
+          "name": "John Egan",
+          "team": "Hull City",
+          "goals": 1,
+          "assists": 0
+        },
+        "hull city|sorba thomas": {
+          "name": "Sorba Thomas",
+          "team": "Hull City",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557535": {
+      "fixture_id": 1557535,
+      "date": "2026-12-26T20:00:00+00:00",
+      "home": "Newcastle",
+      "away": "Manchester City",
+      "players": {
+        "manchester city|erling haaland": {
+          "name": "Erling Haaland",
+          "team": "Manchester City",
+          "goals": 1,
+          "assists": 1
+        },
+        "manchester city|josko gvardiol": {
+          "name": "Josko Gvardiol",
+          "team": "Manchester City",
+          "goals": 0,
+          "assists": 1
+        },
+        "newcastle|jacob murphy": {
+          "name": "Jacob Murphy",
+          "team": "Newcastle",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester city|jeremy doku": {
+          "name": "Jeremy Doku",
+          "team": "Manchester City",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557528": {
+      "fixture_id": 1557528,
+      "date": "2026-12-27T14:00:00+00:00",
+      "home": "Coventry",
+      "away": "Chelsea",
+      "players": {
+        "chelsea|joão pedro": {
+          "name": "João Pedro",
+          "team": "Chelsea",
+          "goals": 3,
+          "assists": 0
+        },
+        "chelsea|malo gusto": {
+          "name": "Malo Gusto",
+          "team": "Chelsea",
+          "goals": 0,
+          "assists": 1
+        },
+        "chelsea|cole palmer": {
+          "name": "Cole Palmer",
+          "team": "Chelsea",
+          "goals": 0,
+          "assists": 1
+        },
+        "chelsea|morgan rogers": {
+          "name": "Morgan Rogers",
+          "team": "Chelsea",
+          "goals": 0,
+          "assists": 1
+        },
+        "coventry|ephron mason-clark": {
+          "name": "Ephron Mason-Clark",
+          "team": "Coventry",
+          "goals": 1,
+          "assists": 0
+        },
+        "coventry|brandon thomas-asante": {
+          "name": "Brandon Thomas-Asante",
+          "team": "Coventry",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
