@@ -1231,6 +1231,64 @@
           "assists": 1
         }
       }
+    },
+    "1557534": {
+      "fixture_id": 1557534,
+      "date": "2026-12-27T16:30:00+00:00",
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "players": {
+        "manchester united|youri tielemans": {
+          "name": "Youri Tielemans",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester united|marcus rashford": {
+          "name": "Marcus Rashford",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester united|bruno fernandes": {
+          "name": "Bruno Fernandes",
+          "team": "Manchester United",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557529": {
+      "fixture_id": 1557529,
+      "date": "2026-12-27T19:00:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "players": {
+        "arsenal|kai havertz": {
+          "name": "Kai Havertz",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|martin odegaard": {
+          "name": "Martin Odegaard",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        },
+        "crystal palace|axel disasi": {
+          "name": "Axel Disasi",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|daichi kamada": {
+          "name": "Daichi Kamada",
+          "team": "Crystal Palace",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
