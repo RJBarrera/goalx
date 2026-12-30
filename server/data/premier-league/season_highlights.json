@@ -1289,6 +1289,337 @@
           "assists": 1
         }
       }
+    },
+    "1557542": {
+      "fixture_id": 1557542,
+      "date": "2026-12-29T19:30:00+00:00",
+      "home": "Hull City",
+      "away": "Leeds",
+      "players": {
+        "leeds|dominic calvert-lewin": {
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 0
+        },
+        "leeds|james justin": {
+          "name": "James Justin",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 0
+        },
+        "leeds|nico elvedi": {
+          "name": "Nico Elvedi",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 0
+        },
+        "leeds|sean longstaff": {
+          "name": "Sean Longstaff",
+          "team": "Leeds",
+          "goals": 0,
+          "assists": 2
+        },
+        "leeds|anton stach": {
+          "name": "Anton Stach",
+          "team": "Leeds",
+          "goals": 2,
+          "assists": 0
+        },
+        "leeds|harry wilson": {
+          "name": "Harry Wilson",
+          "team": "Leeds",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557546": {
+      "fixture_id": 1557546,
+      "date": "2026-12-29T19:30:00+00:00",
+      "home": "Tottenham",
+      "away": "Brighton",
+      "players": {
+        "tottenham|omar marmoush": {
+          "name": "Omar Marmoush",
+          "team": "Tottenham",
+          "goals": 1,
+          "assists": 0
+        },
+        "tottenham|mathys tel": {
+          "name": "Mathys Tel",
+          "team": "Tottenham",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|charalampos kostoulas": {
+          "name": "Charalampos Kostoulas",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        },
+        "brighton|pascal gross": {
+          "name": "Pascal Groß",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557540": {
+      "fixture_id": 1557540,
+      "date": "2026-12-29T20:15:00+00:00",
+      "home": "Everton",
+      "away": "Manchester City",
+      "players": {}
+    },
+    "1557538": {
+      "fixture_id": 1557538,
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Coventry",
+      "away": "Brentford",
+      "players": {
+        "brentford|jaidon anthony": {
+          "name": "Jaidon Anthony",
+          "team": "Brentford",
+          "goals": 1,
+          "assists": 0
+        },
+        "brentford|igor thiago": {
+          "name": "Igor Thiago",
+          "team": "Brentford",
+          "goals": 1,
+          "assists": 1
+        },
+        "coventry|jack rudoni": {
+          "name": "Jack Rudoni",
+          "team": "Coventry",
+          "goals": 1,
+          "assists": 0
+        },
+        "coventry|milan van ewijk": {
+          "name": "Milan van Ewijk",
+          "team": "Coventry",
+          "goals": 0,
+          "assists": 1
+        },
+        "brentford|fabio carvalho": {
+          "name": "Fabio Carvalho",
+          "team": "Brentford",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557539": {
+      "fixture_id": 1557539,
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "players": {
+        "bournemouth|david brooks": {
+          "name": "David Brooks",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        },
+        "bournemouth|justin kluivert": {
+          "name": "Justin Kluivert",
+          "team": "Bournemouth",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557541": {
+      "fixture_id": 1557541,
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "players": {
+        "fulham|calvin bassey": {
+          "name": "Calvin Bassey",
+          "team": "Fulham",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|piero hincapié": {
+          "name": "Piero Hincapié",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|noni madueke": {
+          "name": "Noni Madueke",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        },
+        "arsenal|christos tzolis": {
+          "name": "Christos Tzolis",
+          "team": "Arsenal",
+          "goals": 1,
+          "assists": 0
+        },
+        "arsenal|kai havertz": {
+          "name": "Kai Havertz",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557544": {
+      "fixture_id": 1557544,
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Manchester United",
+      "away": "Sunderland",
+      "players": {
+        "manchester united|marcus rashford": {
+          "name": "Marcus Rashford",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 1
+        },
+        "manchester united|bryan mbeumo": {
+          "name": "Bryan Mbeumo",
+          "team": "Manchester United",
+          "goals": 0,
+          "assists": 1
+        },
+        "manchester united|bruno fernandes": {
+          "name": "Bruno Fernandes",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557545": {
+      "fixture_id": 1557545,
+      "date": "2026-12-30T19:30:00+00:00",
+      "home": "Newcastle",
+      "away": "Nottingham Forest",
+      "players": {
+        "newcastle|harvey barnes": {
+          "name": "Harvey Barnes",
+          "team": "Newcastle",
+          "goals": 2,
+          "assists": 0
+        },
+        "newcastle|malick thiaw": {
+          "name": "Malick Thiaw",
+          "team": "Newcastle",
+          "goals": 0,
+          "assists": 1
+        },
+        "nottingham forest|liam delap": {
+          "name": "Liam Delap",
+          "team": "Nottingham Forest",
+          "goals": 1,
+          "assists": 0
+        },
+        "nottingham forest|morgan gibbs-white": {
+          "name": "Morgan Gibbs-White",
+          "team": "Nottingham Forest",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557537": {
+      "fixture_id": 1557537,
+      "date": "2026-12-30T20:15:00+00:00",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "players": {
+        "aston villa|pau torres": {
+          "name": "Pau Torres",
+          "team": "Aston Villa",
+          "goals": 1,
+          "assists": 0
+        },
+        "aston villa|john mcginn": {
+          "name": "John McGinn",
+          "team": "Aston Villa",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|treymaurice nyoni": {
+          "name": "Treymaurice Nyoni",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|florian wirtz": {
+          "name": "Florian Wirtz",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 2
+        },
+        "liverpool|alexis mac allister": {
+          "name": "Alexis Mac Allister",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|dominik szoboszlai": {
+          "name": "Dominik Szoboszlai",
+          "team": "Liverpool",
+          "goals": 0,
+          "assists": 2
+        },
+        "liverpool|federico chiesa": {
+          "name": "Federico Chiesa",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|lewis koumas": {
+          "name": "Lewis Koumas",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557543": {
+      "fixture_id": 1557543,
+      "date": "2026-12-30T20:15:00+00:00",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "players": {
+        "chelsea|moises caicedo": {
+          "name": "Moises Caicedo",
+          "team": "Chelsea",
+          "goals": 2,
+          "assists": 0
+        },
+        "chelsea|malo gusto": {
+          "name": "Malo Gusto",
+          "team": "Chelsea",
+          "goals": 0,
+          "assists": 1
+        },
+        "chelsea|morgan rogers": {
+          "name": "Morgan Rogers",
+          "team": "Chelsea",
+          "goals": 1,
+          "assists": 1
+        },
+        "chelsea|romeo lavia": {
+          "name": "Romeo Lavia",
+          "team": "Chelsea",
+          "goals": 0,
+          "assists": 1
+        },
+        "chelsea|joão pedro": {
+          "name": "João Pedro",
+          "team": "Chelsea",
+          "goals": 1,
+          "assists": 0
+        }
+      }
     }
   }
 }
