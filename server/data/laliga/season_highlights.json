@@ -1114,6 +1114,45 @@
           "assists": 1
         }
       }
+    },
+    "1570509": {
+      "fixture_id": 1570509,
+      "date": "2027-01-02T13:00:00+00:00",
+      "home": "Rayo Vallecano",
+      "away": "Atletico Madrid",
+      "players": {
+        "atletico madrid|julián álvarez": {
+          "name": "Julián Álvarez",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        },
+        "rayo vallecano|álvaro garcía": {
+          "name": "Álvaro García",
+          "team": "Rayo Vallecano",
+          "goals": 1,
+          "assists": 0
+        },
+        "rayo vallecano|adrià pedrosa": {
+          "name": "Adrià Pedrosa",
+          "team": "Rayo Vallecano",
+          "goals": 0,
+          "assists": 1
+        },
+        "atletico madrid|giuliano simeone baldini": {
+          "name": "Giuliano Simeone Baldini",
+          "team": "Atletico Madrid",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1570506": {
+      "fixture_id": 1570506,
+      "date": "2027-01-02T15:15:00+00:00",
+      "home": "Levante",
+      "away": "Valencia",
+      "players": {}
     }
   }
 }

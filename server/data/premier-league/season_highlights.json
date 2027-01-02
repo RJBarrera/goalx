@@ -1620,6 +1620,278 @@
           "assists": 0
         }
       }
+    },
+    "1557552": {
+      "fixture_id": 1557552,
+      "date": "2027-01-01T20:00:00+00:00",
+      "home": "Leeds",
+      "away": "Everton",
+      "players": {
+        "leeds|noah okafor": {
+          "name": "Noah Okafor",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 0
+        },
+        "leeds|dominic calvert-lewin": {
+          "name": "Dominic Calvert-Lewin",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 1
+        },
+        "leeds|sean longstaff": {
+          "name": "Sean Longstaff",
+          "team": "Leeds",
+          "goals": 1,
+          "assists": 0
+        },
+        "leeds|ao tanaka": {
+          "name": "Ao Tanaka",
+          "team": "Leeds",
+          "goals": 0,
+          "assists": 1
+        },
+        "everton|charly alcaraz": {
+          "name": "Charly Alcaraz",
+          "team": "Everton",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557550": {
+      "fixture_id": 1557550,
+      "date": "2027-01-02T12:30:00+00:00",
+      "home": "Brighton",
+      "away": "Manchester United",
+      "players": {
+        "brighton|maxim de cuyper": {
+          "name": "Maxim De Cuyper",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 1
+        },
+        "brighton|chema andrés": {
+          "name": "Chema Andrés",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|jack hinshelwood": {
+          "name": "Jack Hinshelwood",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        },
+        "brighton|ferdi kadıoğlu": {
+          "name": "Ferdi Kadıoğlu",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        },
+        "manchester united|bryan mbeumo": {
+          "name": "Bryan Mbeumo",
+          "team": "Manchester United",
+          "goals": 1,
+          "assists": 0
+        },
+        "manchester united|patrick dorgu": {
+          "name": "Patrick Dorgu",
+          "team": "Manchester United",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|diego gomez": {
+          "name": "Diego Gomez",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        },
+        "brighton|georginio rutter": {
+          "name": "Georginio Rutter",
+          "team": "Brighton",
+          "goals": 0,
+          "assists": 1
+        },
+        "brighton|pascal gross": {
+          "name": "Pascal Groß",
+          "team": "Brighton",
+          "goals": 1,
+          "assists": 0
+        }
+      }
+    },
+    "1557547": {
+      "fixture_id": 1557547,
+      "date": "2027-01-02T15:00:00+00:00",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "players": {
+        "arsenal|martin odegaard": {
+          "name": "Martin Odegaard",
+          "team": "Arsenal",
+          "goals": 2,
+          "assists": 0
+        },
+        "arsenal|max dowman": {
+          "name": "Max Dowman",
+          "team": "Arsenal",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557553": {
+      "fixture_id": 1557553,
+      "date": "2027-01-02T15:00:00+00:00",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "players": {
+        "coventry|victor torp": {
+          "name": "Victor Torp",
+          "team": "Coventry",
+          "goals": 1,
+          "assists": 0
+        },
+        "coventry|jay dasilva": {
+          "name": "Jay Dasilva",
+          "team": "Coventry",
+          "goals": 0,
+          "assists": 1
+        },
+        "liverpool|treymaurice nyoni": {
+          "name": "Treymaurice Nyoni",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|florian wirtz": {
+          "name": "Florian Wirtz",
+          "team": "Liverpool",
+          "goals": 0,
+          "assists": 1
+        },
+        "liverpool|alexis mac allister": {
+          "name": "Alexis Mac Allister",
+          "team": "Liverpool",
+          "goals": 1,
+          "assists": 0
+        },
+        "liverpool|dominik szoboszlai": {
+          "name": "Dominik Szoboszlai",
+          "team": "Liverpool",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557555": {
+      "fixture_id": 1557555,
+      "date": "2027-01-02T15:00:00+00:00",
+      "home": "Nottingham Forest",
+      "away": "Fulham",
+      "players": {
+        "nottingham forest|neco williams": {
+          "name": "Neco Williams",
+          "team": "Nottingham Forest",
+          "goals": 1,
+          "assists": 0
+        },
+        "nottingham forest|james mcatee": {
+          "name": "James Mcatee",
+          "team": "Nottingham Forest",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557556": {
+      "fixture_id": 1557556,
+      "date": "2027-01-02T15:00:00+00:00",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "players": {
+        "hull city|semi ajayi": {
+          "name": "Semi Ajayi",
+          "team": "Hull City",
+          "goals": 1,
+          "assists": 0
+        },
+        "hull city|sorba thomas": {
+          "name": "Sorba Thomas",
+          "team": "Hull City",
+          "goals": 0,
+          "assists": 1
+        }
+      }
+    },
+    "1557549": {
+      "fixture_id": 1557549,
+      "date": "2027-01-02T15:00:00+00:00",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "players": {
+        "crystal palace|dario osorio": {
+          "name": "Dario Osorio",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 1
+        },
+        "crystal palace|adam wharton": {
+          "name": "Adam Wharton",
+          "team": "Crystal Palace",
+          "goals": 0,
+          "assists": 1
+        },
+        "brentford|igor thiago": {
+          "name": "Igor Thiago",
+          "team": "Brentford",
+          "goals": 2,
+          "assists": 1
+        },
+        "brentford|dango ouattara": {
+          "name": "Dango Ouattara",
+          "team": "Brentford",
+          "goals": 0,
+          "assists": 1
+        },
+        "crystal palace|yeremy pino": {
+          "name": "Yeremy Pino",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "brentford|vitaly janelt": {
+          "name": "Vitaly Janelt",
+          "team": "Brentford",
+          "goals": 1,
+          "assists": 0
+        },
+        "brentford|jaidon anthony": {
+          "name": "Jaidon Anthony",
+          "team": "Brentford",
+          "goals": 1,
+          "assists": 1
+        },
+        "crystal palace|dwight mcneil": {
+          "name": "Dwight McNeil",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|axel disasi": {
+          "name": "Axel Disasi",
+          "team": "Crystal Palace",
+          "goals": 1,
+          "assists": 0
+        },
+        "crystal palace|evann guessand": {
+          "name": "Evann Guessand",
+          "team": "Crystal Palace",
+          "goals": 0,
+          "assists": 1
+        }
+      }
     }
   }
 }
